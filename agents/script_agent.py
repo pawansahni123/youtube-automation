@@ -3,7 +3,7 @@ Script Agent
 ------------
 Purpose: Take the research notes (database/research.json, latest entry) and write
 two full, word-for-word, ready-to-narrate video scripts:
-  1. A Short (under 60 seconds, ~140-160 words)
+  1. A Short about one observable fact, opening with action and a close-up replay
   2. A Long-form video (8-10 minutes, ~1200-1500 words)
 
 Both scripts are broken into labeled sections (Hook, Body beats, CTA) so the
@@ -14,7 +14,8 @@ Run standalone for testing:
 """
 
 import os
-from _pipeline_utils import safe_run, call_json
+from _content_guard import normalize_title
+from _pipeline_utils import safe_run, call_ai, call_json, parse_json_response
 import sys
 import json
 import time
@@ -50,9 +51,16 @@ def load_latest_research():
 def build_prompt(topic_info, research, script_type):
     if script_type == "short":
         length_instruction = (
-            "Write a Short script for a 45-60 second YouTube Short. "
-            "Target 140-160 spoken words total. Extremely punchy, no filler words, "
-            "every sentence must earn its place."
+            "Write a 25–45 second Short, about 65–100 words, built around only the core fact. "
+            "When a reference excerpt is provided, make factual claims it supports. "
+            "The first section must be labeled Hook. Its footage starts at frame one, showing "
+            "the subject doing the action. Write at most six spoken words for Hook. "
+            "Write a second section labeled Payoff to explain what the viewer sees in the close-up "
+            "replay. Use at most fourteen words across Hook and Payoff together. "
+            "For Hook's visual_suggestion, write a short stock-footage query naming the exact "
+            "animal or subject and its observable action, with no style adjectives. "
+            "Follow with one or two short sections that explain the same fact and its consequence. "
+            "End on the payoff or a new detail about it."
         )
     else:
         length_instruction = (
@@ -61,6 +69,11 @@ def build_prompt(topic_info, research, script_type):
             "transitions between facts, and moments that re-hook the viewer "
             "(pattern interrupts) every 45-60 seconds to maintain retention."
         )
+        if research.get("long_plan"):
+            length_instruction += (
+                " Develop the distinct question in the long plan and use the planned footage "
+                "searches as visual suggestions where relevant."
+            )
 
     return f"""You are a professional YouTube scriptwriter for a faceless channel (US audience).
 
@@ -69,6 +82,9 @@ Working title: {topic_info.get("suggested_title")}
 Unique angle: {topic_info.get("unique_angle")}
 
 Research to use (do not invent new facts beyond this):
+Core fact: {json.dumps(research.get("core_fact"))}
+Reference excerpt: {json.dumps(research.get("source_excerpt"))}
+Long plan: {json.dumps(research.get("long_plan") if script_type == "long" else None)}
 Hook ideas: {json.dumps(research.get("hook_ideas"))}
 Key facts: {json.dumps(research.get("key_facts"))}
 Supporting points: {json.dumps(research.get("supporting_points"))}
@@ -90,12 +106,58 @@ Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:
   ]
 }}
 
-Use as many section objects as the structure needs (Hook, then one section per fact/beat, then CTA as the last section)."""
+Use one section object per beat. For the Short the first two labels must be Hook and Payoff."""
 
 
 def generate_script(topic_info, research, script_type):
     prompt = build_prompt(topic_info, research, script_type)
-    return call_json(prompt)
+    if script_type == "long":
+        return call_json(prompt)
+
+    def parse_short(value):
+        script = parse_json_response(value)
+        sections = script.get("sections")
+        if not isinstance(sections, list) or len(sections) < 3:
+            raise ValueError("Short needs a Hook, Payoff, and explanation.")
+        for section in sections:
+            if not isinstance(section, dict) or not all(
+                isinstance(section.get(key), str) and section[key].strip()
+                for key in ("label", "narration", "visual_suggestion")
+            ):
+                raise ValueError("Each Short beat needs a label, narration and a visual suggestion.")
+        hook, payoff = sections[:2]
+        if [hook["label"], payoff["label"]] != ["Hook", "Payoff"]:
+            raise ValueError("The Short must start with Hook and Payoff.")
+        hook_words = len(hook["narration"].split())
+        if hook_words > 6 or hook_words + len(payoff["narration"].split()) > 14:
+            raise ValueError("The Short's Hook and Payoff must fit in the opening.")
+        script["action_opening"] = True
+        return script
+
+    return call_ai(prompt, response_parser=parse_short)
+
+
+def long_plan_queries(topic, research):
+    from media_agent import search_pexels_video
+
+    plan = research.get("long_plan")
+    if not topic.get("related_short_title") or not isinstance(plan, dict):
+        return []
+    angle = plan.get("angle")
+    queries = plan.get("footage_queries")
+    if not isinstance(angle, str) or not angle.strip() or not isinstance(queries, list):
+        return []
+    if normalize_title(angle) in {
+        normalize_title(topic.get("unique_angle", "")), normalize_title(research.get("core_fact", "")),
+    }:
+        return []
+    if not all(isinstance(query, str) and query.strip() for query in queries):
+        return []
+    distinct_queries = list(dict.fromkeys(query.strip().lower() for query in queries))[:3]
+    if len(distinct_queries) != 3:
+        return []
+    clips = {search_pexels_video(query, orientation="landscape") for query in distinct_queries}
+    return distinct_queries if None not in clips and len(clips) == 3 else []
 
 
 def script_to_plain_text(script):
@@ -149,7 +211,7 @@ def run():
     #   python agents/script_agent.py short    -> only the Short
     #   python agents/script_agent.py long     -> only the Long-form
     format_mode = sys.argv[1].lower() if len(sys.argv) > 1 else "both"
-    if format_mode not in ("both", "short", "long"):
+    if format_mode not in ("both", "short", "long", "long-if-ready"):
         print(f"[Script Agent] Unknown format arg '{format_mode}', defaulting to 'both'.")
         format_mode = "both"
 
@@ -158,6 +220,13 @@ def run():
     topic_info = record["topic"]
     research = record["research"]
 
+    required_footage = []
+    if format_mode == "long-if-ready":
+        required_footage = long_plan_queries(topic_info, research)
+        if not required_footage:
+            print("[Script Agent] No separate Long plan with audience evidence and matching footage.")
+            return None
+
     short_script = None
     long_script = None
 
@@ -165,11 +234,19 @@ def run():
         print(f"[Script Agent] Writing SHORT script for: {topic_info.get('chosen_topic')}")
         short_script = generate_script(topic_info, research, "short")
 
-    if format_mode in ("both", "long"):
+    if format_mode in ("both", "long", "long-if-ready"):
         print("[Script Agent] Writing LONG-FORM script...")
         long_script = generate_script(topic_info, research, "long")
+        if required_footage:
+            sections = long_script.get("sections")
+            if not isinstance(sections, list) or len(sections) < len(required_footage):
+                raise ValueError("Long script needs a section for each planned shot.")
+            long_script["required_footage_queries"] = required_footage
 
     saved = save_result(topic_info, research, short_script, long_script)
+    if format_mode == "long-if-ready" and os.getenv("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as outputs:
+            outputs.write("selected=true\n")
 
     print(f"\n[Script Agent] Done (mode: {format_mode}). Scripts saved to database/scripts.json")
     if short_script:

@@ -183,8 +183,37 @@ def fetch_media_for_script(script, script_type, orientation, anchor_keywords):
     out_dir = os.path.join(MEDIA_DIR, script_type)
     os.makedirs(out_dir, exist_ok=True)
 
+    action_opening = script_type == "short" and script.get("action_opening")
+    required_queries = script.get("required_footage_queries", []) if script_type == "long" else []
+    if action_opening:
+        hook = script["sections"][0]
+        required_queries = [clean_query(hook["visual_suggestion"], hook["narration"])]
+    required_framings = (orientation, "landscape") if action_opening else (orientation,)
+    required_urls = set()
     manifest = []
     for i, section in enumerate(script["sections"], start=1):
+        if action_opening and i == 2:
+            manifest.append({**manifest[0], "section": i, "label": section["label"], "zoom": 1.2})
+            continue
+        if i <= len(required_queries):
+            query = required_queries[i - 1]
+            file_path = os.path.join(out_dir, f"section_{i:02d}.mp4")
+            for framing in required_framings:
+                video_url = search_pexels_video(query, orientation=framing)
+                if not video_url or video_url in required_urls:
+                    continue
+                try:
+                    download_file(video_url, file_path)
+                except requests.RequestException:
+                    continue
+                manifest.append({"section": i, "label": section["label"], "type": "video",
+                                 "file": file_path, "query": query})
+                required_urls.add(video_url)
+                break
+            else:
+                raise ValueError(f"No distinct required footage found for {script_type} shot {i} ({query!r}).")
+            continue
+
         query = clean_query(section.get("visual_suggestion", ""), section.get("narration", ""), anchor_keywords)
         print(f"[Media Agent] ({script_type}) Section {i} [{section['label']}] -> searching: \"{query}\"")
 

@@ -6,19 +6,20 @@ and gather well-organized research: key facts, a strong hook, supporting points,
 and a suggested narrative structure -- everything the Script Agent will need to
 write the actual video script.
 
-Produces draft research using the configured language model. The shared caller
-does not currently enable web-search grounding. Verify claims against sources
-before publication; generated notes are not evidence of factual verification.
+For newly selected topics, supplies a public reference passage and checks
+that the quoted support for the main fact is present in that passage.
 
 Run standalone for testing:
     python agents/research_agent.py
 """
 
 import os
-from _pipeline_utils import safe_run, call_json
+from _pipeline_utils import safe_run, call_ai, parse_json_response
 import json
 import time
 import datetime
+import re
+from urllib.parse import quote
 import requests
 from dotenv import load_dotenv
 
@@ -44,8 +45,57 @@ def load_latest_topic():
     return history[-1]["chosen"]  # most recent run
 
 
+def find_reference(topic_info):
+    subject = topic_info.get("source_subject")
+    if not subject:
+        return None
+    try:
+        response = requests.get(
+            "https://en.wikipedia.org/w/api.php",
+            params={
+                "action": "query", "titles": subject, "redirects": 1,
+                "prop": "extracts", "explaintext": 1, "format": "json", "formatversion": 2,
+            },
+            headers={"User-Agent": "WildFactsDailyTV/1.0 (https://www.youtube.com/@WildFactsDailyTV)"},
+            timeout=12,
+        )
+        response.raise_for_status()
+        page = response.json()["query"]["pages"][0]
+        article = page.get("extract", "")
+        if not article.strip():
+            raise ValueError("No article text")
+    except (requests.RequestException, ValueError, KeyError, IndexError):
+        raise ValueError("Could not retrieve a reference for this topic. Select a documented subject.") from None
+
+    angle = f"{topic_info.get('chosen_topic', '')} {topic_info.get('unique_angle', '')}"
+    keywords = set(re.findall(r"[a-z]{4,}", angle.lower()))
+    paragraphs = [paragraph.strip() for paragraph in article.splitlines() if len(paragraph.strip()) >= 80]
+    ranked = sorted(paragraphs[1:], key=lambda paragraph: len(
+        keywords.intersection(re.findall(r"[a-z]{4,}", paragraph.lower()))
+    ), reverse=True)
+    evidence = "\n\n".join(paragraphs[:1] + ranked[:6])[:6500] or article[:6500]
+    title = page["title"]
+    return {"title": title, "url": f"https://en.wikipedia.org/wiki/{quote(title.replace(' ', '_'), safe='')}",
+            "evidence": evidence}
+
+
 def research_topic(topic_info):
     """Ask Gemini to produce structured research notes for the chosen topic."""
+    reference = find_reference(topic_info)
+    source_instruction = (
+        "Use this public reference as factual evidence. Choose one observable core_fact directly "
+        "supported by it and copy one complete supporting sentence verbatim into source_excerpt. "
+        "If necessary, adjust the angle to a behavior the article actually describes. Do not add "
+        "precise claims the reference does not support.\n" + json.dumps(reference, ensure_ascii=False)
+        if reference else "Use established factual claims. source_excerpt may be null for legacy topic records."
+    )
+    long_instruction = (
+        "A related Short showed audience interest. Suggest a long_plan only if you can explain a "
+        "different question in depth with three distinct real shots. footage_queries must be "
+        "short stock searches, each naming the animal and specific action. Use null if there is "
+        "insufficient material."
+        if topic_info.get("related_short_title") else "Set long_plan to null."
+    )
     prompt = f"""You are a research assistant for a faceless YouTube channel (US audience).
 
 Chosen topic: {topic_info.get("chosen_topic")}
@@ -53,22 +103,39 @@ Suggested title: {topic_info.get("suggested_title")}
 Unique angle: {topic_info.get("unique_angle")}
 Format: {topic_info.get("format")}
 
-Research this topic thoroughly and return well-organized notes the scriptwriter can use directly.
+Keep the Short focused on one fact the viewer can see in real footage.
+{source_instruction}
+{long_instruction}
 
 Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:
 {{
+  "core_fact": "one specific visual fact",
+  "source_excerpt": "one verbatim supporting sentence from the supplied reference",
+  "long_plan": {{"angle": "a distinct explanatory question", "footage_queries": ["three specific stock search queries"]}},
   "hook_ideas": ["3 strong opening lines/hooks under 15 words each"],
   "key_facts": [
     {{"fact": "a specific, accurate, interesting fact", "why_it_matters": "why this grabs attention"}}
   ],
   "supporting_points": ["3-6 additional points or examples that build the narrative"],
-  "suggested_structure": ["ordered list of narrative beats, e.g. Hook -> Fact 1 -> Twist -> Fact 2 -> CTA"],
+  "suggested_structure": ["ordered list of beats: Hook, Payoff, Explanation"],
   "cta_suggestion": "a natural call-to-action line for the end of the video"
 }}
 
-Include at least 5 key_facts. Keep facts accurate -- do not invent statistics or studies."""
+Keep supporting points tied to the same mechanism. Do not invent statistics or studies."""
 
-    return call_json(prompt)
+    def parse_notes(value):
+        notes = parse_json_response(value)
+        if reference:
+            fact = notes.get("core_fact")
+            excerpt = notes.get("source_excerpt")
+            passage = " ".join(reference["evidence"].split())
+            if (not isinstance(fact, str) or not fact.strip() or not isinstance(excerpt, str)
+                    or len(excerpt.strip()) < 20 or " ".join(excerpt.split()) not in passage):
+                raise ValueError("Research must quote a supporting sentence from the supplied reference.")
+            notes["reference"] = {"title": reference["title"], "url": reference["url"]}
+        return notes
+
+    return call_ai(prompt, response_parser=parse_notes)
 
 
 def save_result(topic_info, research):

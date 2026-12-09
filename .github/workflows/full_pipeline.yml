@@ -1,10 +1,16 @@
-name: YouTube Full Pipeline (Short + Long)
+name: YouTube Shorts with Selective Long Follow-ups
 
 on:
   schedule:
-    - cron: '30 2 * * *'   # 8:00 AM IST
+    - cron: '30 2 * * 0,2-6' # 8:00 AM IST, except Monday
+    - cron: '30 2 * * 1'     # Monday 8:00 AM IST, with a possible Long
     - cron: '30 14 * * *'  # 8:00 PM IST
-  workflow_dispatch:  # allows manual "Run workflow" button too
+  workflow_dispatch:
+    inputs:
+      allow_long:
+        description: Allow a Long if the topic has a distinct plan and matching footage
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -50,11 +56,27 @@ jobs:
           echo "NICHE_KEYWORDS=${{ secrets.NICHE_KEYWORDS }}" >> .env
           echo "UPLOAD_PRIVACY_STATUS=${{ secrets.UPLOAD_PRIVACY_STATUS }}" >> .env
 
-      - name: Run pipeline
+      - name: Produce the scheduled Short
         run: |
           python agents/topic_agent.py
           python agents/research_agent.py
-          python agents/script_agent.py
+          python agents/script_agent.py short
+          python agents/voice_agent.py
+          python agents/media_agent.py
+          python agents/editor_agent.py
+          python agents/qa_agent.py
+          python agents/thumbnail_agent.py
+          python agents/seo_agent.py
+          python agents/upload_agent.py
+
+      - name: Select a Long follow-up
+        id: long_selection
+        if: github.event.schedule == '30 2 * * 1' || inputs.allow_long
+        run: python agents/script_agent.py long-if-ready
+
+      - name: Produce the selected Long
+        if: steps.long_selection.outputs.selected == 'true'
+        run: |
           python agents/voice_agent.py
           python agents/media_agent.py
           python agents/editor_agent.py

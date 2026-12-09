@@ -77,6 +77,17 @@ def compute_section_durations(sections, total_duration):
     return durations
 
 
+def opening_visual_durations(durations):
+    """Start the replay at 1.5 seconds and keep it on screen through second six."""
+    total = sum(durations)
+    if total <= 6:
+        raise ValueError("The Short needs enough runtime for its opening and explanation.")
+    opening_end = max(6.0, sum(durations[:2]))
+    remaining = total - opening_end
+    scale = remaining / sum(durations[2:])
+    return [1.5, opening_end - 1.5] + [duration * scale for duration in durations[2:]]
+
+
 def format_srt_time(seconds):
     seconds = max(seconds, 0)
     h = int(seconds // 3600)
@@ -124,7 +135,11 @@ def build_section_clip(media_item, duration, resolution, temp_dir, index):
     width, height = resolution
     output_path = os.path.join(temp_dir, f"clip_{index:02d}.mp4")
 
-    scale_filter = f"scale={width}:{height}:force_original_aspect_ratio=increase,crop={width}:{height}"
+    zoom = media_item.get("zoom", 1)
+    zoom_width = round(width * zoom / 2) * 2
+    zoom_height = round(height * zoom / 2) * 2
+    scale_filter = (f"scale={zoom_width}:{zoom_height}:force_original_aspect_ratio=increase,"
+                    f"crop={width}:{height}")
 
     if media_item["type"] == "video" and media_item["file"]:
         cmd = [
@@ -217,10 +232,17 @@ def assemble_video(script, media_manifest, audio_path, script_type):
     durations = compute_section_durations(sections, total_duration)
 
     media_by_section = {m["section"]: m for m in media_manifest}
+    visual_durations = durations
+    if script_type == "short" and script.get("action_opening"):
+        for index in (1, 2):
+            clip = media_by_section.get(index, {})
+            if clip.get("type") != "video" or not clip.get("file"):
+                raise ValueError("The Short opening needs a video and its close-up replay.")
+        visual_durations = opening_visual_durations(durations)
 
     with tempfile.TemporaryDirectory() as temp_dir:
         clip_paths = []
-        for i, (section, duration) in enumerate(zip(sections, durations), start=1):
+        for i, (section, duration) in enumerate(zip(sections, visual_durations), start=1):
             media_item = media_by_section.get(i, {"type": None, "file": None})
             print(f"[Editor Agent] ({script_type}) Building clip {i}/{len(sections)} "
                   f"[{section['label']}] -- {duration:.1f}s...")

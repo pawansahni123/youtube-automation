@@ -32,5 +32,6 @@ AGENTS.md
 BUSINESS_PLAN.md
 config/business_goals.json
 reports/growth_report.md
+/reports/private/
 token_*.backup*.pickle
 token_*.new.pickle

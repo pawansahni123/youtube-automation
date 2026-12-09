@@ -145,15 +145,16 @@ def check_black_screen_ratio(path, format_name, total_duration, issues):
         )
 
 
-def extract_sample_frames(path, total_duration, count=AI_SAMPLE_FRAME_COUNT):
-    """Extract `count` evenly-spaced frames as base64 JPEG strings."""
+def extract_sample_frames(path, total_duration, count=AI_SAMPLE_FRAME_COUNT, *, timestamps=None):
+    """Extract evenly spaced or explicitly timed frames as base64 JPEG strings."""
     frames = []
     if total_duration <= 0:
         return frames
 
+    if timestamps is None:
+        timestamps = [total_duration * (i + 1) / (count + 1) for i in range(count)]
     with tempfile.TemporaryDirectory() as temp_dir:
-        for i in range(count):
-            timestamp = total_duration * (i + 1) / (count + 1)
+        for i, timestamp in enumerate(timestamps):
             frame_path = os.path.join(temp_dir, f"frame_{i}.jpg")
             subprocess.run(
                 ["ffmpeg", "-y", "-ss", str(timestamp), "-i", path, "-frames:v", "1", frame_path],
@@ -166,7 +167,7 @@ def extract_sample_frames(path, total_duration, count=AI_SAMPLE_FRAME_COUNT):
     return frames
 
 
-def ai_visual_spot_check(path, format_name, total_duration, issues):
+def ai_visual_spot_check(path, format_name, total_duration, issues, opening_shot=None):
     """Optional: ask Gemini Vision whether sampled frames look like normal,
     intentional content. Skips silently if no Gemini key is configured or
     the vision call fails for any reason -- this check is a bonus, not a
@@ -176,20 +177,29 @@ def ai_visual_spot_check(path, format_name, total_duration, issues):
         return
 
     try:
-        frames_b64 = extract_sample_frames(path, total_duration)
+        timestamps = [0.3, 4.5, total_duration * 0.7] if opening_shot else None
+        frames_b64 = extract_sample_frames(path, total_duration, timestamps=timestamps)
         if not frames_b64:
             return
 
+        opening_instruction = (
+            f"The first two images are the opening shot and replay. Expected subject and action: "
+            f"{json.dumps(opening_shot)}. Set opening_matches to false if those pictures clearly "
+            "show a different subject or unrelated action. A still frame alone may not prove motion.\n"
+            if opening_shot and len(frames_b64) == len(timestamps) else ""
+        )
         parts = [{
             "text": (
-                "These are sample frames from a YouTube video, evenly spaced through its "
-                "duration. For EACH frame, judge whether it looks like normal, intentional "
+                "These are sample frames from a YouTube video. For EACH frame, judge whether "
+                "it looks like normal, intentional "
                 "video content (any real photo/video footage, with or without text captions) "
                 "versus a broken frame (solid black, solid color, heavy visual glitches/corruption, "
                 "or completely blank). Minor captions overlapping the edge of the frame is fine "
                 "and should NOT count as broken.\n\n"
+                f"{opening_instruction}"
                 "Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:\n"
-                '{"all_frames_look_normal": true or false, "notes": "brief explanation, '
+                '{"all_frames_look_normal": true or false, "opening_matches": true or false, '
+                '"notes": "brief explanation, '
                 'especially if any frame looks broken"}'
             )
         }]
@@ -209,15 +219,17 @@ def ai_visual_spot_check(path, format_name, total_duration, issues):
         clean_text = text.replace("```json", "").replace("```", "").strip()
         result = json.loads(clean_text)
 
+        if opening_instruction and result.get("opening_matches") is False:
+            issues.append(f"[{format_name}] Visual review found that the opening doesn't match the intended shot.")
         if not result.get("all_frames_look_normal", True):
             issues.append(f"[{format_name}] AI visual check flagged a problem: {result.get('notes')}")
 
     except Exception as e:
-        print(f"[QA Agent] ({format_name}) AI visual check skipped due to an error ({e}). "
+        print(f"[QA Agent] ({format_name}) AI visual check skipped ({type(e).__name__}). "
               f"Relying on technical checks only.")
 
 
-def check_video(format_name):
+def check_video(format_name, opening_shot=None):
     """Run all checks for one format (short/long). Returns (issues, checked: bool)."""
     path = os.path.join(FINAL_VIDEOS_DIR, f"final_{format_name}.mp4")
     if not os.path.exists(path):
@@ -232,7 +244,7 @@ def check_video(format_name):
         print(f"[QA Agent] Checking {format_name} video: black-screen ratio...")
         check_black_screen_ratio(path, format_name, duration, issues)
         print(f"[QA Agent] Checking {format_name} video: AI visual spot-check...")
-        ai_visual_spot_check(path, format_name, duration, issues)
+        ai_visual_spot_check(path, format_name, duration, issues, opening_shot)
 
     return issues, True
 
@@ -265,7 +277,11 @@ def run():
     hashes = {}
 
     for format_name in active_formats(script_record):
-        issues, was_checked = check_video(format_name)
+        script = script_record[f"{format_name}_script"]
+        opening_shot = script["sections"][0]["visual_suggestion"] if (
+            format_name == "short" and script.get("action_opening")
+        ) else None
+        issues, was_checked = check_video(format_name, opening_shot)
         if was_checked:
             checked_formats.append(format_name)
             path = os.path.join(FINAL_VIDEOS_DIR, f'final_{format_name}.mp4')

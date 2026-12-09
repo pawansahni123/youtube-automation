@@ -20,8 +20,9 @@ Run standalone for testing:
 """
 
 import os
-from _pipeline_utils import safe_run, call_json
+from _pipeline_utils import safe_run, call_ai, parse_json_response
 from _content_guard import load_history, normalize_title
+from _shorts_feedback import load_short_examples
 import json
 import time
 import datetime
@@ -149,7 +150,7 @@ def load_recent_chosen_topics():
     return topics
 
 
-def ask_gemini_to_pick_best_topic(candidates):
+def ask_gemini_to_pick_best_topic(candidates, short_examples=()):
     """Send the top trending videos to Gemini and get back one recommended topic + angle."""
     titles_block = "\n".join(
         f"- \"{c['title']}\" (channel: {c['channel']}, velocity: {c['velocity_score']} views/hr, "
@@ -162,6 +163,7 @@ def ask_gemini_to_pick_best_topic(candidates):
         "\n".join(f"- {t['chosen_topic']} (niche: {t['matched_keyword']}; title: {t.get('title', '')})" for t in recent_topics)
         if recent_topics else "(no recent history yet)"
     )
+    examples_block = json.dumps(short_examples, ensure_ascii=False)
 
     prompt = f"""You are a YouTube content strategist for a faceless channel targeting a US audience,
 covering these niche keywords: {", ".join(NICHE_KEYWORDS)}.
@@ -170,32 +172,48 @@ Here are currently trending videos (by views-per-hour velocity, not just total v
 each tagged with which niche keyword it matched:
 {titles_block}
 
-IMPORTANT -- channel diversity: here are our most recently published topics
-(most recent last). Do NOT pick another topic in the same subject/category as
-these recent ones unless nothing else in the candidate list is even remotely
-viable -- our channel needs to rotate across ALL the niche keywords above over
-time, not just repeatedly chase whichever single category has the highest
-velocity today:
+Here are our most recently published topics. Look for a different subject or
+mechanism from these recent picks:
 {recent_block}
 
+These public titles from our channel were selected using recent YouTube
+Analytics. Use them as signals of audience interest, not topics to repeat.
+An empty list means to work from the available trends and upload history.
+{examples_block}
+
 Task:
-1. Pick the ONE topic pattern with strong potential for our channel, favoring one
-   from a DIFFERENT niche keyword than our recent picks above, as long as its
-   velocity is reasonably competitive (doesn't have to be the single highest).
-2. Suggest a fresh, non-duplicate video title + a one-line unique angle to differentiate us.
-3. Say whether this fits better as a Short (under 60s) or a Long-form video, and why.
+1. Choose one unusual behavior or natural mechanism within the configured
+   niches. Prefer a wildlife action when the audience examples and trends
+   support it. Choose a specific action likely to have stock video of the
+   action itself, even if a competing trend is faster.
+2. Suggest a fresh title and a unique angle built around that one observable fact.
+3. Give the subject's exact common or scientific name for a reference lookup.
+4. Set related_short_title to the exact title of a supplied example only if it
+   shows a closely related audience interest. Otherwise use null.
 
 Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:
 {{
   "chosen_topic": "...",
   "suggested_title": "...",
   "unique_angle": "...",
-  "format": "short" or "long",
+  "format": "short",
+  "source_subject": "precise name of the animal or natural phenomenon",
+  "related_short_title": null,
   "matched_keyword": "the niche keyword this topic belongs to",
   "reasoning": "..."
 }}"""
 
-    return call_json(prompt)
+    def parse_topic(value):
+        chosen = parse_json_response(value)
+        required = ("chosen_topic", "suggested_title", "unique_angle", "source_subject")
+        if any(not isinstance(chosen.get(key), str) or not chosen[key].strip() for key in required):
+            raise ValueError("Topic selection must include a title, angle and reference subject.")
+        chosen["format"] = "short"
+        if chosen.get("related_short_title") not in short_examples:
+            chosen["related_short_title"] = None
+        return chosen
+
+    return call_ai(prompt, response_parser=parse_topic)
 
 
 def save_result(candidates, chosen):
@@ -230,7 +248,8 @@ def run():
 
     print(f"[Topic Agent] Found {len(candidates)} candidates. Asking Gemini to choose the best one "
           f"(with diversity in mind)...")
-    chosen = ask_gemini_to_pick_best_topic(candidates)
+    short_examples = load_short_examples()
+    chosen = ask_gemini_to_pick_best_topic(candidates, short_examples)
     title = normalize_title(chosen.get('suggested_title', ''))
     if not title or any(normalize_title(r.get('title', '')) == title for r in load_history(UPLOADS_DB_PATH)):
         raise ValueError('Suggested title is empty or already published; select a fresh topic.')
