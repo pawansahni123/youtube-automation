@@ -109,5 +109,5 @@ jobs:
             if [ -f "$file" ]; then git add -f -- "$file"; fi
           done
           git diff --staged --quiet || git commit -m "Log new upload [skip ci]"
-          git pull --rebase origin "${{ github.ref_name }}"
+          git pull --rebase --autostash origin "${{ github.ref_name }}"
           git push
