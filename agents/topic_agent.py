@@ -187,7 +187,8 @@ Task:
    support it. Choose a specific action likely to have stock video of the
    action itself, even if a competing trend is faster.
 2. Suggest a fresh title and a unique angle built around that one observable fact.
-3. Give the subject's exact common or scientific name for a reference lookup.
+3. Use a single English Wikipedia article title for the reference lookup.
+   Prefer the common name when it is the article title.
 4. Set related_short_title to the exact title of a supplied example only if it
    shows a closely related audience interest. Otherwise use null.
 
@@ -197,7 +198,7 @@ Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:
   "suggested_title": "...",
   "unique_angle": "...",
   "format": "short",
-  "source_subject": "precise name of the animal or natural phenomenon",
+  "source_subject": "one English Wikipedia article title",
   "related_short_title": null,
   "matched_keyword": "the niche keyword this topic belongs to",
   "reasoning": "..."

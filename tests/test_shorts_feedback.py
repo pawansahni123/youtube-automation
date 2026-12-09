@@ -39,6 +39,35 @@ class ShortsFeedbackTests(unittest.TestCase):
             self.assertEqual(feedback.report_titles(path, day), [row["title"]])
             self.assertEqual(feedback.report_titles(path, day + dt.timedelta(days=10)), [])
 
+    def test_reference_tries_both_names_from_a_combined_subject(self):
+        subject = "Lithobates sylvaticus (Wood Frog)"
+        sentence = "The wood frog can survive freezing and resume activity after thawing."
+        responses = [
+            {"title": subject, "missing": True},
+            {"title": "Lithobates sylvaticus", "missing": True},
+            {"title": "Wood frog", "extract": sentence},
+        ]
+        with mock.patch.object(research_agent.requests, "get") as get:
+            get.side_effect = [
+                mock.Mock(json=mock.Mock(return_value={"query": {"pages": [page]}}))
+                for page in responses
+            ]
+            reference = research_agent.find_reference({"source_subject": subject})
+        self.assertEqual([call.kwargs["params"]["titles"] for call in get.call_args_list],
+                         [subject, "Lithobates sylvaticus", "Wood Frog"])
+        self.assertEqual(reference["url"], "https://en.wikipedia.org/wiki/Wood_frog")
+        self.assertIn(sentence, reference["evidence"])
+
+    def test_reference_requires_an_article_instead_of_disambiguation(self):
+        response = mock.Mock()
+        response.json.return_value = {"query": {"pages": [{
+            "title": "Mercury", "extract": "Mercury can refer to several things.",
+            "pageprops": {"disambiguation": ""},
+        }]}}
+        with mock.patch.object(research_agent.requests, "get", return_value=response):
+            with self.assertRaisesRegex(ValueError, "No usable Wikipedia article"):
+                research_agent.find_reference({"source_subject": "Mercury"})
+
     def test_research_rejects_a_quote_missing_from_the_evidence(self):
         sentence = "Archerfish can knock prey down from above the surface with a water jet."
         reference = {"title": "Archerfish", "url": "https://en.wikipedia.org/wiki/Archerfish",

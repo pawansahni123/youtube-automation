@@ -49,23 +49,39 @@ def find_reference(topic_info):
     subject = topic_info.get("source_subject")
     if not subject:
         return None
+    subject = " ".join(subject.split())
+    if not subject or "|" in subject:
+        raise ValueError("The reference subject must be a single name or two names in parentheses.")
+
+    titles = [subject]
+    aliases = re.fullmatch(r"([^()]+?)\s*\(([^()]+)\)", subject)
+    if aliases:
+        titles.extend(name.strip() for name in aliases.groups() if name.strip())
+
     try:
-        response = requests.get(
-            "https://en.wikipedia.org/w/api.php",
-            params={
-                "action": "query", "titles": subject, "redirects": 1,
-                "prop": "extracts", "explaintext": 1, "format": "json", "formatversion": 2,
-            },
-            headers={"User-Agent": "WildFactsDailyTV/1.0 (https://www.youtube.com/@WildFactsDailyTV)"},
-            timeout=12,
-        )
-        response.raise_for_status()
-        page = response.json()["query"]["pages"][0]
-        article = page.get("extract", "")
-        if not article.strip():
-            raise ValueError("No article text")
-    except (requests.RequestException, ValueError, KeyError, IndexError):
-        raise ValueError("Could not retrieve a reference for this topic. Select a documented subject.") from None
+        for candidate in dict.fromkeys(titles):
+            response = requests.get(
+                "https://en.wikipedia.org/w/api.php",
+                params={
+                    "action": "query", "titles": candidate, "redirects": 1,
+                    "prop": "extracts|pageprops", "explaintext": 1, "format": "json", "formatversion": 2,
+                },
+                headers={"User-Agent": "WildFactsDailyTV/1.0 (https://www.youtube.com/@WildFactsDailyTV)"},
+                timeout=12,
+            )
+            response.raise_for_status()
+            page = next(iter(response.json()["query"]["pages"]), {})
+            article = page.get("extract") or ""
+            if article.strip() and "disambiguation" not in page.get("pageprops", {}):
+                title = page["title"]
+                break
+        else:
+            raise ValueError(f"No usable Wikipedia article found for {subject!r}.")
+    except requests.RequestException as error:
+        reason = f"HTTP {error.response.status_code}" if error.response is not None else type(error).__name__
+        raise ValueError(f"Wikipedia reference lookup failed ({reason}).") from None
+    except (KeyError, TypeError, AttributeError):
+        raise ValueError("Wikipedia returned an invalid reference response.") from None
 
     angle = f"{topic_info.get('chosen_topic', '')} {topic_info.get('unique_angle', '')}"
     keywords = set(re.findall(r"[a-z]{4,}", angle.lower()))
@@ -74,7 +90,6 @@ def find_reference(topic_info):
         keywords.intersection(re.findall(r"[a-z]{4,}", paragraph.lower()))
     ), reverse=True)
     evidence = "\n\n".join(paragraphs[:1] + ranked[:6])[:6500] or article[:6500]
-    title = page["title"]
     return {"title": title, "url": f"https://en.wikipedia.org/wiki/{quote(title.replace(' ', '_'), safe='')}",
             "evidence": evidence}
 
