@@ -168,5 +168,92 @@
       "matched_keyword": "fun science facts",
       "reasoning": "This topic pattern from the trending videos is chosen because it belongs to the 'fun science facts' niche, which is less saturated in the current trending list compared to 'amazing animal facts'. Our recent picks include physics/chemistry lists and quizzes, but sleep psychology is a distinct subcategory that hasn't been covered, ensuring diversity. The high velocity of the similar trending video indicates strong audience interest, and a short format aligns with the fast-paced, engaging style of our faceless channel targeting US audiences."
     }
+  },
+  {
+    "timestamp": "2026-12-09T14:06:15.466680+00:00",
+    "candidates_considered": [
+      {
+        "title": "\ud83e\udd23Lowland Streaked Tenrac Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "KfyjcQ6JD7o",
+        "views": 98592,
+        "hours_since_published": 10.6,
+        "velocity_score": 9280.02,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "In \u0917\u093e\u092f Ke \u0938\u0940\u0902\u0917 Kyun Nahi Kaate Jaate? #facts #cow #horn #folkloric #hafting",
+        "channel": "RIGHT TO FACTS",
+        "video_id": "FD6PdbW9oIs",
+        "views": 325570,
+        "hours_since_published": 37.6,
+        "velocity_score": 8661.16,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Do These 5 Incredible Creatures Really Exist on Earth You Wont Believe Your Eyes",
+        "channel": "Zenvyra",
+        "video_id": "o4NE9gySQ_s",
+        "views": 111941,
+        "hours_since_published": 25.1,
+        "velocity_score": 4459.46,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "She Gave Birth & Returned to Stage! The Real Story Behind Shraddha Kapoor\u2019s Eetha #shorts",
+        "channel": "Abhay Xaom",
+        "video_id": "nnijT2sGmjQ",
+        "views": 101272,
+        "hours_since_published": 31.5,
+        "velocity_score": 3210.08,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "The White Desert King with Powerful Horns! \ud83d\ude31 | Arabian Oryx",
+        "channel": "Fact Hacker ",
+        "video_id": "URgY8dqOAik",
+        "views": 67894,
+        "hours_since_published": 25.9,
+        "velocity_score": 2625.45,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Julia Roberts Changed Pretty Woman With One Powerful Stand | Her Inspiring Story",
+        "channel": "Mamun's Travel",
+        "video_id": "_QllPIk1Gw4",
+        "views": 60614,
+        "hours_since_published": 25.1,
+        "velocity_score": 2416.47,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "The Wildest Birth Stories in the Animal Kingdom!\ud83d\ude44#shorts #animals #shortsfeed #new #shortvideo",
+        "channel": "Unique Fact Official",
+        "video_id": "As7Ja25xyXA",
+        "views": 87499,
+        "hours_since_published": 37.1,
+        "velocity_score": 2359.67,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Look at the Amazing Power of This Frog! \ud83d\ude31 #woodfrog #facts",
+        "channel": "FactoCreate 7",
+        "video_id": "wtugiTlWaB4",
+        "views": 105854,
+        "hours_since_published": 47.6,
+        "velocity_score": 2224.73,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Wood frog cryogenic survival and spontaneous revival",
+      "suggested_title": "This Frog Freezes Solid Every Winter\u2014Then Restarts Its Own Heart #Shorts",
+      "unique_angle": "Focus on the precise cellular antifreeze mechanism: how the wood frog floods its organs with glucose so ice crystals only form outside its cells, allowing it to flatline completely with zero heartbeat for months before spontaneously 'rebooting' in spring.",
+      "format": "short",
+      "source_subject": "Lithobates sylvaticus (Wood Frog)",
+      "related_short_title": "The Frog That Turns Its Throat Into a Nursery \u2013 Darwin's Weirdest Parenting Secret #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Recent viral velocity highlights high viewer interest in extreme frog powers ('Look at the Amazing Power of This Frog! #woodfrog #facts', 2224 vph). Furthermore, our channel's analytics prove that strange amphibian biological feats perform exceptionally well ('The Frog That Turns Its Throat Into a Nursery'). The wood frog's literal freeze-and-thaw cycle offers vivid, readily available stock video footage of a rock-solid iced amphibian waking up and hopping away, offering a distinct physiological mechanism unlike our recent bird nest and chicken uploads."
+    }
   }
 ]
