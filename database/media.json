@@ -1,0 +1,54 @@
+[
+  {
+    "timestamp": "2026-12-09T19:32:35.046708+00:00",
+    "topic": {
+      "chosen_topic": "Giraffe drinking by splaying its front legs to reach water",
+      "suggested_title": "Why a Giraffe Must Do the Splits Just to Take One Sip #Shorts",
+      "unique_angle": "Built around one observable action: despite its 6-foot neck, a giraffe must splay its front legs wide apart or kneel and crane downward to get its mouth low enough to drink.",
+      "format": "short",
+      "source_subject": "Giraffe",
+      "related_short_title": "If Elephants Drank Like Straws, They'd Drown #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts dominates the current velocity leaders, and proven drinking-mechanics titles for cats and elephants signal US audience interest in anatomical workarounds. A giraffe's splayed-leg drinking stance is a different subject and mechanism from recent nests, black chickens, wood frog freezing, okapi tongue, and space quizzes, and it is a concrete wildlife action likely to have abundant stock video of giraffes actually drinking."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "giraffe splaying front legs while drinking"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "giraffe splaying front legs while drinking",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "giraffe waterhole savanna spreading front legs"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "giraffe waterhole savanna drinking with legs"
+      },
+      {
+        "section": 5,
+        "label": "Fact 3",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_05.mp4",
+        "query": "giraffe waterhole savanna kneeling on front"
+      }
+    ],
+    "long_media": []
+  }
+]

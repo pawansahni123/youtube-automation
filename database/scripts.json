@@ -1,0 +1,48 @@
+[
+  {
+    "timestamp": "2026-12-09T19:31:29.337439+00:00",
+    "topic": {
+      "chosen_topic": "Giraffe drinking by splaying its front legs to reach water",
+      "suggested_title": "Why a Giraffe Must Do the Splits Just to Take One Sip #Shorts",
+      "unique_angle": "Built around one observable action: despite its 6-foot neck, a giraffe must splay its front legs wide apart or kneel and crane downward to get its mouth low enough to drink.",
+      "format": "short",
+      "source_subject": "Giraffe",
+      "related_short_title": "If Elephants Drank Like Straws, They'd Drown #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts dominates the current velocity leaders, and proven drinking-mechanics titles for cats and elephants signal US audience interest in anatomical workarounds. A giraffe's splayed-leg drinking stance is a different subject and mechanism from recent nests, black chickens, wood frog freezing, okapi tongue, and space quizzes, and it is a concrete wildlife action likely to have abundant stock video of giraffes actually drinking."
+    },
+    "short_script": {
+      "title": "Why Giraffes Must Splay Their Legs to Drink",
+      "estimated_word_count": 65,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Giraffe splaying legs to drink",
+          "visual_suggestion": "giraffe splaying front legs while drinking"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Close-up shows the giraffe drinking while legs stay spread",
+          "visual_suggestion": "giraffe drinking with legs spread"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "It either spreads its front legs or bends its knees to lower its mouth to water because its neck alone can't reach the water surface for hydration",
+          "visual_suggestion": "giraffe spreading front legs or bending knees"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "This lets it drink while keeping its body upright and balanced",
+          "visual_suggestion": "giraffe drinking with legs spread and balanced"
+        },
+        {
+          "label": "Fact 3",
+          "narration": "To lie down, it kneels on front legs and lowers its body slowly",
+          "visual_suggestion": "giraffe kneeling on front legs"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
+  }
+]

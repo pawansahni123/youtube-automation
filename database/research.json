@@ -115,5 +115,58 @@
       ],
       "cta_suggestion": "Notice your sleep position tonight and see if it matches your personality!"
     }
+  },
+  {
+    "timestamp": "2026-12-09T19:24:41.984875+00:00",
+    "topic": {
+      "chosen_topic": "Giraffe drinking by splaying its front legs to reach water",
+      "suggested_title": "Why a Giraffe Must Do the Splits Just to Take One Sip #Shorts",
+      "unique_angle": "Built around one observable action: despite its 6-foot neck, a giraffe must splay its front legs wide apart or kneel and crane downward to get its mouth low enough to drink.",
+      "format": "short",
+      "source_subject": "Giraffe",
+      "related_short_title": "If Elephants Drank Like Straws, They'd Drown #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts dominates the current velocity leaders, and proven drinking-mechanics titles for cats and elephants signal US audience interest in anatomical workarounds. A giraffe's splayed-leg drinking stance is a different subject and mechanism from recent nests, black chickens, wood frog freezing, okapi tongue, and space quizzes, and it is a concrete wildlife action likely to have abundant stock video of giraffes actually drinking."
+    },
+    "research": {
+      "core_fact": "To reach down to drink, a giraffe either spreads its front legs or bends its knees.",
+      "source_excerpt": "If the giraffe wants to reach down to drink, it either spreads its front legs or bends its knees.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This giraffe just did the splits to take a sip.",
+        "Why does a giraffe spread its legs before drinking?",
+        "A giraffe's legs splay wide to reach water."
+      ],
+      "key_facts": [
+        {
+          "fact": "A giraffe either spreads its front legs or bends its knees to reach down to drink.",
+          "why_it_matters": "This is the exact visible action the Short focuses on."
+        },
+        {
+          "fact": "The article says this happens if the giraffe wants to reach down to drink.",
+          "why_it_matters": "It shows the posture is goal-directed to drinking."
+        },
+        {
+          "fact": "To lie down, a giraffe kneels on its front legs and then lowers the rest of its body.",
+          "why_it_matters": "It contrasts the drink-reaching posture with the resting posture."
+        }
+      ],
+      "supporting_points": [
+        "The behavior is goal-directed: it happens if the giraffe wants to reach down to drink.",
+        "There are two visible alternatives: spreading the front legs or bending the knees.",
+        "This is separate from lying down, where the animal kneels on its front legs and lowers the rest of its body.",
+        "The article does not describe any other drinking posture; it only says the giraffe either spreads its front legs or bends its knees."
+      ],
+      "suggested_structure": [
+        "Hook: Open with the visual of a giraffe splaying its front legs to reach water.",
+        "Payoff: Show the giraffe drinking while in that posture.",
+        "Explanation: Explain why the giraffe must change posture to reach down to drink."
+      ],
+      "cta_suggestion": "Follow for more animal behavior shorts.",
+      "reference": {
+        "title": "Giraffe",
+        "url": "https://en.wikipedia.org/wiki/Giraffe"
+      }
+    }
   }
 ]
