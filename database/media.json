@@ -133,5 +133,57 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-10T17:22:15.660102+00:00",
+    "topic": {
+      "chosen_topic": "Cats unexpectedly clean drinking habit: why they don't leave a mess in their bowls",
+      "suggested_title": "Cats' Silent Sipper: Why Their Bowls Stay Spotless When They Drink #Shorts",
+      "unique_angle": "Explores how domestic cats have evolved specialized oral and digestive mechanisms that allow them to swallow water without depositing residue on their fur or food, presenting a hidden hygiene advantage.",
+      "format": "short",
+      "source_subject": "Cat",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Recent YouTube Analytics show the highest view per hour velocities for amazing animal facts shorts, especially featuring quirky pets. While cat related clips are emerging, the existing viral hit Why Cats Never Make a Mess When Drinking Water #Shorts signals strong audience interest in clean water behavior. Leveraging that proven search intent with a fresh hook highlighting the hidden physiological adaptation that lets cats swallow water without contaminating their fur or food creates a novel angle. The Wikipedia article Cat supplies reliable info on feline anatomy and digestion, grounding the claim. This approach avoids repeating current top velocity topics and taps into the same niche keyword."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "cat drinking water"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "cat drinking water",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "cat drinking water water bowl cat tongue microscopic view cat"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "cat drinking water water bowl cat tongue cat lapping water"
+      },
+      {
+        "section": 5,
+        "label": "Detail",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_05.mp4",
+        "query": "cat drinking water water bowl cat tongue cat grooming fur"
+      }
+    ],
+    "long_media": []
   }
 ]

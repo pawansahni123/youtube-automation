@@ -121,5 +121,51 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-10T17:20:15.633427+00:00",
+    "topic": {
+      "chosen_topic": "Cats unexpectedly clean drinking habit: why they don't leave a mess in their bowls",
+      "suggested_title": "Cats' Silent Sipper: Why Their Bowls Stay Spotless When They Drink #Shorts",
+      "unique_angle": "Explores how domestic cats have evolved specialized oral and digestive mechanisms that allow them to swallow water without depositing residue on their fur or food, presenting a hidden hygiene advantage.",
+      "format": "short",
+      "source_subject": "Cat",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Recent YouTube Analytics show the highest view per hour velocities for amazing animal facts shorts, especially featuring quirky pets. While cat related clips are emerging, the existing viral hit Why Cats Never Make a Mess When Drinking Water #Shorts signals strong audience interest in clean water behavior. Leveraging that proven search intent with a fresh hook highlighting the hidden physiological adaptation that lets cats swallow water without contaminating their fur or food creates a novel angle. The Wikipedia article Cat supplies reliable info on feline anatomy and digestion, grounding the claim. This approach avoids repeating current top velocity topics and taps into the same niche keyword."
+    },
+    "short_script": {
+      "title": "Why Cats Keep Their Bowls Spotless When They Drink #Shorts",
+      "estimated_word_count": 66,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Cat drinks bowl stays spotless",
+          "visual_suggestion": "cat drinking water"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Backward spines scoop water cleanly",
+          "visual_suggestion": "close-up cat tongue spines"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Each filament on the tongue is a keratin spine about half a millimeter long angled backward like a tiny comb",
+          "visual_suggestion": "microscopic view cat tongue papillae"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "When the cat laps these spines trap liquid and pull it straight into the throat leaving fur and bowl residue free",
+          "visual_suggestion": "cat lapping water slow motion"
+        },
+        {
+          "label": "Detail",
+          "narration": "The same combing action also gathers loose hair which later forms hairballs the cat expels",
+          "visual_suggestion": "cat grooming fur"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

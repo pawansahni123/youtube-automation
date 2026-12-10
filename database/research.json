@@ -268,5 +268,56 @@
         "url": "https://en.wikipedia.org/wiki/Alpheidae"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-10T17:17:40.361822+00:00",
+    "topic": {
+      "chosen_topic": "Cats unexpectedly clean drinking habit: why they don't leave a mess in their bowls",
+      "suggested_title": "Cats' Silent Sipper: Why Their Bowls Stay Spotless When They Drink #Shorts",
+      "unique_angle": "Explores how domestic cats have evolved specialized oral and digestive mechanisms that allow them to swallow water without depositing residue on their fur or food, presenting a hidden hygiene advantage.",
+      "format": "short",
+      "source_subject": "Cat",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Recent YouTube Analytics show the highest view per hour velocities for amazing animal facts shorts, especially featuring quirky pets. While cat related clips are emerging, the existing viral hit Why Cats Never Make a Mess When Drinking Water #Shorts signals strong audience interest in clean water behavior. Leveraging that proven search intent with a fresh hook highlighting the hidden physiological adaptation that lets cats swallow water without contaminating their fur or food creates a novel angle. The Wikipedia article Cat supplies reliable info on feline anatomy and digestion, grounding the claim. This approach avoids repeating current top velocity topics and taps into the same niche keyword."
+    },
+    "research": {
+      "core_fact": "A cat's tongue bears backward-facing spines called filiform papillae.",
+      "source_excerpt": "The cat's tongue has backward-facing spines about 0.5 mm (0.020 in) long, called filiform papillae, which contain keratin making them rigid.",
+      "long_plan": {
+        "angle": "How do cat tongue spines function in grooming and digestion?",
+        "footage_queries": [
+          "cat licking fur close-up macro shot",
+          "cat grooming face and whiskers in real time",
+          "cat coughing up hairball after grooming"
+        ]
+      },
+      "hook_ideas": [
+        "Cats drink without leaving a trace",
+        "Why cat tongues feel like sandpaper",
+        "The hidden brush in every cat's mouth"
+      ],
+      "key_facts": [
+        {
+          "fact": "Cats have about 470 taste buds, compared to more than 9,000 on the human tongue.",
+          "why_it_matters": "Highlights their reduced sweet sensitivity, shaping how they interact with water and food bowls."
+        }
+      ],
+      "supporting_points": [
+        "The spines are made of keratin, the same rigid protein found in human nails.",
+        "Their backward angle acts like a comb to pull loose fur from the coat.",
+        "When fur accumulates, cats may regurgitate sausage-shaped hairballs."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more animal behavior insights.",
+      "reference": {
+        "title": "Cat",
+        "url": "https://en.wikipedia.org/wiki/Cat"
+      }
+    }
   }
 ]
