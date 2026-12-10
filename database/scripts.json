@@ -167,5 +167,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-10T21:08:29.846165+00:00",
+    "topic": {
+      "chosen_topic": "Wood frog cryogenic survival and spontaneous revival",
+      "suggested_title": "Frozen Frog Comes Back to Life! \ud83d\udc38\u2744\ufe0f Amazing Cryogenic Survival #Shorts",
+      "unique_angle": "Explore how the wood frog produces glucose as natural antifreeze, freezes solid in winter, then thaws and hops away, showcasing nature\u2019s extreme adaptation and the science behind spontaneous revival.",
+      "format": "short",
+      "source_subject": "Wood frog",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The wood frog\u2019s ability to freeze solid and revive is a rare, visually striking natural mechanism that fits the \u2018amazing animal facts\u2019 niche. Recent animal\u2011focused shorts have shown high velocity, and there is no existing video on this specific cryogenic survival, giving a fresh angle. Stock footage of a frog freezing in ice and then thawing is readily available, ensuring a strong visual hook. This topic also aligns with the audience\u2019s appetite for unusual wildlife adaptations and supports a compelling, concise Shorts format."
+    },
+    "short_script": {
+      "title": "Frozen Wood Frog Comes Back to Life",
+      "estimated_word_count": 86,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This frozen frog wakes up.",
+          "visual_suggestion": "Wood frog thawing and twitching on leaf litter"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Its heart restarts, and it hops away.",
+          "visual_suggestion": "Close up of wood frog opening eyes and hopping across leaves"
+        },
+        {
+          "label": "Explanation",
+          "narration": "Wood frogs survive months with up to seventy percent of their body water frozen solid. Their heart stops completely, and breathing ceases. They survive because massive amounts of glucose flood their cells, acting as a natural antifreeze that shields delicate tissues from ice damage.",
+          "visual_suggestion": "Cross section graphic of wood frog showing glucose entering cells"
+        },
+        {
+          "label": "Revival",
+          "narration": "When spring arrives, the frog thaws from the inside out. Its heart automatically jumpstarts before the rest of its body melts, letting it instantly hop away even above the Arctic Circle.",
+          "visual_suggestion": "Wood frog hopping across mossy forest ground"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

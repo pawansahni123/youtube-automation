@@ -185,5 +185,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-10T21:08:44.008538+00:00",
+    "topic": {
+      "chosen_topic": "Wood frog cryogenic survival and spontaneous revival",
+      "suggested_title": "Frozen Frog Comes Back to Life! \ud83d\udc38\u2744\ufe0f Amazing Cryogenic Survival #Shorts",
+      "unique_angle": "Explore how the wood frog produces glucose as natural antifreeze, freezes solid in winter, then thaws and hops away, showcasing nature\u2019s extreme adaptation and the science behind spontaneous revival.",
+      "format": "short",
+      "source_subject": "Wood frog",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The wood frog\u2019s ability to freeze solid and revive is a rare, visually striking natural mechanism that fits the \u2018amazing animal facts\u2019 niche. Recent animal\u2011focused shorts have shown high velocity, and there is no existing video on this specific cryogenic survival, giving a fresh angle. Stock footage of a frog freezing in ice and then thawing is readily available, ensuring a strong visual hook. This topic also aligns with the audience\u2019s appetite for unusual wildlife adaptations and supports a compelling, concise Shorts format."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Wood frog thawing and twitching on"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Wood frog thawing and twitching on",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "wood frog freezer ice Cross section graphic"
+      },
+      {
+        "section": 4,
+        "label": "Revival",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "wood frog freezer ice Wood frog hopping"
+      }
+    ],
+    "long_media": []
   }
 ]

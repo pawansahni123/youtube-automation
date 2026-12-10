@@ -319,5 +319,50 @@
         "url": "https://en.wikipedia.org/wiki/Cat"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-10T21:07:44.781184+00:00",
+    "topic": {
+      "chosen_topic": "Wood frog cryogenic survival and spontaneous revival",
+      "suggested_title": "Frozen Frog Comes Back to Life! \ud83d\udc38\u2744\ufe0f Amazing Cryogenic Survival #Shorts",
+      "unique_angle": "Explore how the wood frog produces glucose as natural antifreeze, freezes solid in winter, then thaws and hops away, showcasing nature\u2019s extreme adaptation and the science behind spontaneous revival.",
+      "format": "short",
+      "source_subject": "Wood frog",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The wood frog\u2019s ability to freeze solid and revive is a rare, visually striking natural mechanism that fits the \u2018amazing animal facts\u2019 niche. Recent animal\u2011focused shorts have shown high velocity, and there is no existing video on this specific cryogenic survival, giving a fresh angle. Stock footage of a frog freezing in ice and then thawing is readily available, ensuring a strong visual hook. This topic also aligns with the audience\u2019s appetite for unusual wildlife adaptations and supports a compelling, concise Shorts format."
+    },
+    "research": {
+      "core_fact": "A frozen-solid wood frog thaws and hops away, demonstrating spontaneous revival after months of suspended animation.",
+      "source_excerpt": "One crucial mechanism utilized by the wood frog is the accumulation of high amounts of glucose that act as a cryoprotectant.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This frog freezes solid \u2014 then wakes up and hops away.",
+        "Nature's cryogenics: a frog that survives being a popsicle.",
+        "Watch a frozen frog come back to life in seconds."
+      ],
+      "key_facts": [
+        {
+          "fact": "Wood frogs survive with 65\u201370% of their body water frozen solid for up to 193 days.",
+          "why_it_matters": "Most animals die when ice crystals rupture their cells; this frog evolved a biological antifreeze that prevents that damage."
+        }
+      ],
+      "supporting_points": [
+        "Glucose floods the frog's cells before winter, acting as natural antifreeze that protects cell structures.",
+        "The frog's heart stops completely and breathing ceases \u2014 no oxygen delivery needed while frozen.",
+        "As spring temperatures rise, the frog thaws from the inside out; heart restarts before full thaw.",
+        "This adaptation lets wood frogs live farther north than any other North American amphibian, even above the Arctic Circle."
+      ],
+      "suggested_structure": [
+        "Hook: Show frozen frog motionless on forest floor, then sudden leg twitch as it thaws.",
+        "Payoff: Frog fully revives and hops off \u2014 real-time spontaneous revival.",
+        "Explanation: Glucose cryoprotectant prevents ice damage; heart restarts automatically."
+      ],
+      "cta_suggestion": "Nature already solved cryogenics \u2014 what else is hiding in the woods? Subscribe for more wild biology.",
+      "reference": {
+        "title": "Wood frog",
+        "url": "https://en.wikipedia.org/wiki/Wood_frog"
+      }
+    }
   }
 ]
