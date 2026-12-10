@@ -168,5 +168,60 @@
         "url": "https://en.wikipedia.org/wiki/Giraffe"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-10T03:26:39.659680+00:00",
+    "topic": {
+      "chosen_topic": "Alpine ibex scaling near-vertical dam walls and cliffs to lick mineral salt deposits",
+      "suggested_title": "Why Ibex Risk Death to Climb 90-Degree Dam Walls #Shorts",
+      "unique_angle": "Focus on the mechanical marvel of their specialized hooves\u2014split cloven nails with rubbery center pads that grip millimeter-wide ledges\u2014and reveal that they risk fatal falls not to escape predators, but to satisfy an intense salt craving from dam masonry.",
+      "format": "short",
+      "source_subject": "Alpine ibex",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Directly taps into the high-velocity trend of ibex rock-climbing videos while aligning with our audience's demonstrated appetite for biomechanical animal explanations (similar to why giraffes splay to drink or how cat tongues lap). The visual of goats scaling vertical masonry offers high-contrast, easily sourced stock footage with instant hook potential."
+    },
+    "research": {
+      "core_fact": "Alpine ibex climb steep cliffs using sharp, separated hooves and a rubbery callus under their front feet.",
+      "source_excerpt": "Adaptations for climbing include sharp, highly separated hooves and a rubbery callus under the front feet.",
+      "long_plan": null,
+      "hook_ideas": [
+        "These goats climb straight up cliffs\u2014here\u2019s how.",
+        "Watch an ibex scale a vertical wall with ease.",
+        "How do ibex grip near-vertical rock?"
+      ],
+      "key_facts": [
+        {
+          "fact": "Alpine ibex have sharp, highly separated hooves and a rubbery callus under their front feet.",
+          "why_it_matters": "These climbing adaptations let them grip steep rock faces that most mammals cannot scale."
+        },
+        {
+          "fact": "They live in steep, rough terrain at elevations up to 10,800 feet.",
+          "why_it_matters": "This extreme habitat shows why sure-footed climbing is essential for survival."
+        },
+        {
+          "fact": "Their mountain habitat protects them from predators like wolves.",
+          "why_it_matters": "It means their climbing is about navigating home, not fleeing danger."
+        }
+      ],
+      "supporting_points": [
+        "Their hooves can catch onto tiny ledges in rock.",
+        "The rubbery callus adds friction on steep surfaces.",
+        "Both males and females possess these climbing adaptations.",
+        "Adult ibex face few predators because cliffs keep wolves away.",
+        "They rest and feed on steep slopes and cliffs.",
+        "Young kids stay with their mothers on the same rugged terrain."
+      ],
+      "suggested_structure": [
+        "Hook: Open with footage of an ibex moving up a near-vertical rock face.",
+        "Payoff: Zoom in on its hooves contacting the stone.",
+        "Explanation: Explain the sharp hooves and rubbery callus that make this possible."
+      ],
+      "cta_suggestion": "Follow for more on how animals are built to survive.",
+      "reference": {
+        "title": "Alpine ibex",
+        "url": "https://en.wikipedia.org/wiki/Alpine_ibex"
+      }
+    }
   }
 ]

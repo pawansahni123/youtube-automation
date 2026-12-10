@@ -44,5 +44,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-10T03:27:45.440917+00:00",
+    "topic": {
+      "chosen_topic": "Alpine ibex scaling near-vertical dam walls and cliffs to lick mineral salt deposits",
+      "suggested_title": "Why Ibex Risk Death to Climb 90-Degree Dam Walls #Shorts",
+      "unique_angle": "Focus on the mechanical marvel of their specialized hooves\u2014split cloven nails with rubbery center pads that grip millimeter-wide ledges\u2014and reveal that they risk fatal falls not to escape predators, but to satisfy an intense salt craving from dam masonry.",
+      "format": "short",
+      "source_subject": "Alpine ibex",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Directly taps into the high-velocity trend of ibex rock-climbing videos while aligning with our audience's demonstrated appetite for biomechanical animal explanations (similar to why giraffes splay to drink or how cat tongues lap). The visual of goats scaling vertical masonry offers high-contrast, easily sourced stock footage with instant hook potential."
+    },
+    "short_script": {
+      "title": "Why Ibex Risk Death to Climb Vertical Dam Walls #Shorts",
+      "estimated_word_count": 65,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Watch an ibex climb vertical walls.",
+          "visual_suggestion": "Alpine ibex climbing dam wall"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Zoom in on its hooves gripping stone.",
+          "visual_suggestion": "Ibex hooves gripping stone"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Alpine ibex climb steep cliffs using sharp, separated hooves and a rubbery callus under their front feet.",
+          "visual_suggestion": "Alpine ibex hooves on rock"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "That grip lets them scale dam walls for salt. Cliffs keep wolves away, so they are not escaping predators. Their hooves catch tiny ledges while the rubbery pad adds friction on near-vertical stone for feeding.",
+          "visual_suggestion": "Alpine ibex on dam wall"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

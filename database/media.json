@@ -50,5 +50,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-10T03:28:02.549165+00:00",
+    "topic": {
+      "chosen_topic": "Alpine ibex scaling near-vertical dam walls and cliffs to lick mineral salt deposits",
+      "suggested_title": "Why Ibex Risk Death to Climb 90-Degree Dam Walls #Shorts",
+      "unique_angle": "Focus on the mechanical marvel of their specialized hooves\u2014split cloven nails with rubbery center pads that grip millimeter-wide ledges\u2014and reveal that they risk fatal falls not to escape predators, but to satisfy an intense salt craving from dam masonry.",
+      "format": "short",
+      "source_subject": "Alpine ibex",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Directly taps into the high-velocity trend of ibex rock-climbing videos while aligning with our audience's demonstrated appetite for biomechanical animal explanations (similar to why giraffes splay to drink or how cat tongues lap). The visual of goats scaling vertical masonry offers high-contrast, easily sourced stock footage with instant hook potential."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Alpine ibex climbing dam wall"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Alpine ibex climbing dam wall",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "Alpine ibex dam wall mineral salt deposits Alpine ibex hooves"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "Alpine ibex dam wall mineral salt deposits Alpine ibex on"
+      }
+    ],
+    "long_media": []
   }
 ]
