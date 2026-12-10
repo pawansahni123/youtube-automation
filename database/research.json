@@ -223,5 +223,50 @@
         "url": "https://en.wikipedia.org/wiki/Alpine_ibex"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-10T05:10:36.720031+00:00",
+    "topic": {
+      "chosen_topic": "Pistol shrimp bubble snap",
+      "suggested_title": "Pistol Shrimp\u2019s Sonic Boom: The Tiny Bubble That Stuns Prey in a Flash!",
+      "unique_angle": "Explore the physics of cavitation \u2013 how a 2\u2011cm shrimp creates a supersonic shockwave and a brief flash of light with its snap, turning a tiny crustacean into a marine sniper.",
+      "format": "short",
+      "source_subject": "Pistol shrimp",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The pistol shrimp\u2019s bubble\u2011snap is a rare, high\u2011impact animal behavior that blends biology and physics, giving a clear visual and a surprising scientific hook. It fits the 'amazing animal facts' niche, aligns with the strong velocity of recent animal\u2011focused shorts, and avoids repeating the giraffe, ibex, frog, cat, elephant, whale, and okapi videos already seen in the channel\u2019s recent uploads."
+    },
+    "research": {
+      "core_fact": "A pistol shrimp snaps its disproportionately large claw, ejecting a bubble cloud that stuns nearby fish.",
+      "source_excerpt": "When released, it snaps into the other part of the claw, emitting an enormously powerful wave of bubbles capable of stunning larger fish and breaking small glass jars.",
+      "long_plan": null,
+      "hook_ideas": [
+        "Tiny shrimp fires a bubble bullet!",
+        "Snap! Stuns fish with an underwater boom.",
+        "A 2-centimeter marine sniper."
+      ],
+      "key_facts": [
+        {
+          "fact": "Its bubble blast reaches speeds of 25 meters per second.",
+          "why_it_matters": "The blink-of-an-eye speed leaves prey no time to escape."
+        }
+      ],
+      "supporting_points": [
+        "The claw is a modified crustacean pincer forming a pistol-like organ.",
+        "The snap emits a bubble wave capable of stunning fish.",
+        "The click duration is less than 1 millisecond.",
+        "The bubble reaches speeds of 25 meters per second."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more jaw-dropping marine insights!",
+      "reference": {
+        "title": "Alpheidae",
+        "url": "https://en.wikipedia.org/wiki/Alpheidae"
+      }
+    }
   }
 ]

@@ -95,5 +95,43 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-10T05:17:10.018181+00:00",
+    "topic": {
+      "chosen_topic": "Pistol shrimp bubble snap",
+      "suggested_title": "Pistol Shrimp\u2019s Sonic Boom: The Tiny Bubble That Stuns Prey in a Flash!",
+      "unique_angle": "Explore the physics of cavitation \u2013 how a 2\u2011cm shrimp creates a supersonic shockwave and a brief flash of light with its snap, turning a tiny crustacean into a marine sniper.",
+      "format": "short",
+      "source_subject": "Pistol shrimp",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The pistol shrimp\u2019s bubble\u2011snap is a rare, high\u2011impact animal behavior that blends biology and physics, giving a clear visual and a surprising scientific hook. It fits the 'amazing animal facts' niche, aligns with the strong velocity of recent animal\u2011focused shorts, and avoids repeating the giraffe, ibex, frog, cat, elephant, whale, and okapi videos already seen in the channel\u2019s recent uploads."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "pistol shrimp snaps claw"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "pistol shrimp snaps claw",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "pistol shrimp underwater bubble coral reef pistol shrimp snapping"
+      }
+    ],
+    "long_media": []
   }
 ]

@@ -85,5 +85,41 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-10T05:16:52.014859+00:00",
+    "topic": {
+      "chosen_topic": "Pistol shrimp bubble snap",
+      "suggested_title": "Pistol Shrimp\u2019s Sonic Boom: The Tiny Bubble That Stuns Prey in a Flash!",
+      "unique_angle": "Explore the physics of cavitation \u2013 how a 2\u2011cm shrimp creates a supersonic shockwave and a brief flash of light with its snap, turning a tiny crustacean into a marine sniper.",
+      "format": "short",
+      "source_subject": "Pistol shrimp",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The pistol shrimp\u2019s bubble\u2011snap is a rare, high\u2011impact animal behavior that blends biology and physics, giving a clear visual and a surprising scientific hook. It fits the 'amazing animal facts' niche, aligns with the strong velocity of recent animal\u2011focused shorts, and avoids repeating the giraffe, ibex, frog, cat, elephant, whale, and okapi videos already seen in the channel\u2019s recent uploads."
+    },
+    "short_script": {
+      "title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey in a Flash!",
+      "estimated_word_count": 79,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Tiny shrimp fires a bubble bullet!",
+          "visual_suggestion": "pistol shrimp snaps claw"
+        },
+        {
+          "label": "Payoff",
+          "narration": "The snap emits a bubble cloud stunning fish.",
+          "visual_suggestion": "close-up of pistol shrimp snap"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "A pistol shrimp snaps its disproportionately large claw, ejecting a bubble cloud that stuns nearby fish. The claw is a modified crustacean pincer forming a pistol-like organ. The snap emits a bubble wave capable of stunning fish. The click duration is less than one millisecond. The bubble blast reaches speeds of twenty-five meters per second, so the blink-of-an-eye speed leaves prey no time to escape.",
+          "visual_suggestion": "pistol shrimp snapping claw with bubble cloud"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
