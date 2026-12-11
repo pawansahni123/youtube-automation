@@ -365,5 +365,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-11T22:16:34.355651+00:00",
+    "topic": {
+      "chosen_topic": "Hippopotamuses cannot swim or float; their dense bones force them to gallop along the river bottom",
+      "suggested_title": "Why Hippos Can't Actually Swim (They Gallop Underwater) #Shorts",
+      "unique_angle": "Despite spending up to 16 hours a day submerged, massive hippos cannot swim or tread water; their ultra-dense bones act as natural ballast, forcing them to sprint along riverbeds in slow-motion underwater leaps.",
+      "format": "short",
+      "source_subject": "Hippopotamus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Channel analytics reveal massive audience retention on counterintuitive mammalian physics and biomechanics (e.g., how elephants drink, why cats don't spill water, how whales hydrate). High-velocity trends are dominated by animal facts, and crystal-clear underwater footage of hippos running across riverbeds is readily available and visually striking for Shorts."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "hippo running underwater along riverbed"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "hippo running underwater along riverbed",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "hippopotamus riverbed river hippo sinking to"
+      },
+      {
+        "section": 4,
+        "label": "Resolution",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "hippopotamus riverbed river hippo kicking off"
+      }
+    ],
+    "long_media": []
   }
 ]

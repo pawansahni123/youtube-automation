@@ -524,5 +524,55 @@
         "url": "https://en.wikipedia.org/wiki/Archerfish"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-11T22:13:55.896002+00:00",
+    "topic": {
+      "chosen_topic": "Hippopotamuses cannot swim or float; their dense bones force them to gallop along the river bottom",
+      "suggested_title": "Why Hippos Can't Actually Swim (They Gallop Underwater) #Shorts",
+      "unique_angle": "Despite spending up to 16 hours a day submerged, massive hippos cannot swim or tread water; their ultra-dense bones act as natural ballast, forcing them to sprint along riverbeds in slow-motion underwater leaps.",
+      "format": "short",
+      "source_subject": "Hippopotamus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Channel analytics reveal massive audience retention on counterintuitive mammalian physics and biomechanics (e.g., how elephants drink, why cats don't spill water, how whales hydrate). High-velocity trends are dominated by animal facts, and crystal-clear underwater footage of hippos running across riverbeds is readily available and visually striking for Shorts."
+    },
+    "research": {
+      "core_fact": "Hippos do not swim through water; instead, they move by walking or bouncing along the riverbed.",
+      "source_excerpt": "They move in the water by walking or bouncing off the bottom, rarely entering deep water.",
+      "long_plan": null,
+      "hook_ideas": [
+        "Hippos spend all day in water, but they can't actually swim.",
+        "If you drop a hippo into water, it sinks like a stone.",
+        "Watch closely: this hippo isn't swimming, it's bouncing off the bottom."
+      ],
+      "key_facts": [
+        {
+          "fact": "Hippos have dense bones and a low center of gravity that naturally sink them.",
+          "why_it_matters": "It shatters the common assumption that these semiaquatic giants float and tread water."
+        },
+        {
+          "fact": "Despite looking chubby, hippos carry very little buoyant body fat.",
+          "why_it_matters": "Without buoyant fat, their massive bodies act as natural underwater anchors."
+        }
+      ],
+      "supporting_points": [
+        "Their heavy graviportal skeleton provides negative buoyancy, pulling them straight to the bottom.",
+        "Instead of paddling, they propel themselves forward by pushing and leaping off the riverbed.",
+        "Because they cannot tread water, hippos rarely venture into deep water where they cannot touch the floor.",
+        "Adult hippos periodically kick off the bottom to bring their raised nostrils above the surface to breathe."
+      ],
+      "suggested_structure": [
+        "Hook: Show clear underwater footage of a hippo speeding through the water.",
+        "Payoff: Reveal that its feet are actually striking and pushing off the river bottom.",
+        "Explanation: Detail how dense bones and minimal fat prevent them from floating or swimming.",
+        "Resolution: Show the hippo kicking off the floor to take a quick breath at the surface."
+      ],
+      "cta_suggestion": "Subscribe for more incredible animal facts you never learned in school!",
+      "reference": {
+        "title": "Hippopotamus",
+        "url": "https://en.wikipedia.org/wiki/Hippopotamus"
+      }
+    }
   }
 ]

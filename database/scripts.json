@@ -331,5 +331,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-11T22:15:39.069148+00:00",
+    "topic": {
+      "chosen_topic": "Hippopotamuses cannot swim or float; their dense bones force them to gallop along the river bottom",
+      "suggested_title": "Why Hippos Can't Actually Swim (They Gallop Underwater) #Shorts",
+      "unique_angle": "Despite spending up to 16 hours a day submerged, massive hippos cannot swim or tread water; their ultra-dense bones act as natural ballast, forcing them to sprint along riverbeds in slow-motion underwater leaps.",
+      "format": "short",
+      "source_subject": "Hippopotamus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Channel analytics reveal massive audience retention on counterintuitive mammalian physics and biomechanics (e.g., how elephants drink, why cats don't spill water, how whales hydrate). High-velocity trends are dominated by animal facts, and crystal-clear underwater footage of hippos running across riverbeds is readily available and visually striking for Shorts."
+    },
+    "short_script": {
+      "title": "Why Hippos Can't Actually Swim #Shorts",
+      "estimated_word_count": 75,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This hippo is not swimming.",
+          "visual_suggestion": "hippo running underwater along riverbed"
+        },
+        {
+          "label": "Payoff",
+          "narration": "It is bouncing off the river bottom.",
+          "visual_suggestion": "close up of hippo feet striking and pushing off riverbed"
+        },
+        {
+          "label": "Explanation",
+          "narration": "Dense bones and very little buoyant body fat pull hippos straight down like an anchor. Because they cannot tread water, they rarely travel into deep water where they cannot touch the floor.",
+          "visual_suggestion": "hippo sinking to riverbed underwater"
+        },
+        {
+          "label": "Resolution",
+          "narration": "Instead of paddling, they propel themselves forward by leaping off the riverbed. When it is time to breathe, they simply kick off the bottom to lift their nostrils above the surface.",
+          "visual_suggestion": "hippo kicking off riverbed to push nostrils above water surface"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
