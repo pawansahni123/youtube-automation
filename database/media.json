@@ -230,5 +230,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-11T06:02:10.678741+00:00",
+    "topic": {
+      "chosen_topic": "Cheetah tail functioning as a high-speed counterbalance and dynamic rudder during sharp turns",
+      "suggested_title": "How Cheetahs Make 90-Degree Turns at 60 MPH #Shorts",
+      "unique_angle": "Focus entirely on the observable physics of the cheetah's heavy, flattened tail whipping through the air like a counterweight rudder, allowing it to cancel angular momentum and make hairpin turns without rolling over.",
+      "format": "short",
+      "source_subject": "Cheetah",
+      "related_short_title": "Why Climbing a Tree Won't Save You From a Tiger \ud83d\udc2f #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Cheetah-related content is currently topping trending velocity (over 12,900 views/hr), and the channel's audience has proven strong engagement with big cat mechanics ('Why Climbing a Tree Won't Save You From a Tiger'). High-speed slow-motion chase footage clearly displaying the tail swinging violently to stabilize high-velocity turns is widely available on stock platforms and instantly hooky for mobile viewers."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "cheetah running and turning"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "cheetah running and turning",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "cheetah cheetah tail savanna tail fur"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "cheetah cheetah tail savanna turning while running"
+      }
+    ],
+    "long_media": []
   }
 ]

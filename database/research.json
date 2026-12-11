@@ -364,5 +364,61 @@
         "url": "https://en.wikipedia.org/wiki/Wood_frog"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-11T06:01:42.092083+00:00",
+    "topic": {
+      "chosen_topic": "Cheetah tail functioning as a high-speed counterbalance and dynamic rudder during sharp turns",
+      "suggested_title": "How Cheetahs Make 90-Degree Turns at 60 MPH #Shorts",
+      "unique_angle": "Focus entirely on the observable physics of the cheetah's heavy, flattened tail whipping through the air like a counterweight rudder, allowing it to cancel angular momentum and make hairpin turns without rolling over.",
+      "format": "short",
+      "source_subject": "Cheetah",
+      "related_short_title": "Why Climbing a Tree Won't Save You From a Tiger \ud83d\udc2f #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Cheetah-related content is currently topping trending velocity (over 12,900 views/hr), and the channel's audience has proven strong engagement with big cat mechanics ('Why Climbing a Tree Won't Save You From a Tiger'). High-speed slow-motion chase footage clearly displaying the tail swinging violently to stabilize high-velocity turns is widely available on stock platforms and instantly hooky for mobile viewers."
+    },
+    "research": {
+      "core_fact": "The cheetah's tail acts as an aerodynamic rudder, not a counterbalance, using drag from its thick fur to steer at high speeds.",
+      "source_excerpt": "The cheetah's tail serves as a rudder, as the thick fur increases its effective area by 40%, thereby increasing aerodynamic drag.",
+      "long_plan": {
+        "angle": "How does a cheetah's tail generate enough aerodynamic force to steer at 60 mph?",
+        "footage_queries": [
+          "cheetah sprinting tail rotation",
+          "cheetah sharp turn tail whip",
+          "cheetah tail fur close up"
+        ]
+      },
+      "hook_ideas": [
+        "This tail isn't for balance\u2014it's a rudder.",
+        "Cheetahs turn at 60 mph using air resistance.",
+        "Watch the tail whip: it's pure aerodynamics."
+      ],
+      "key_facts": [
+        {
+          "fact": "The tail's thick fur increases its effective surface area by 40%, creating significant aerodynamic drag.",
+          "why_it_matters": "Explains how a lightweight tail can steer a 60 mph predator without adding mass."
+        },
+        {
+          "fact": "The tail can rotate at 17\u201322 radians per second through angles up to 90 degrees.",
+          "why_it_matters": "Shows the extreme speed and range of motion needed for high-speed maneuvering."
+        }
+      ],
+      "supporting_points": [
+        "The tail is only 2% of body mass, too light to act as a counterweight.",
+        "Rotational tail movements generate yaw torque via aerodynamic drag, not inertia.",
+        "This allows hairpin turns without rolling over, as seen when chasing agile prey like gazelles.",
+        "The bushy white tuft and ringed tip may enhance visibility of tail position during hunts."
+      ],
+      "suggested_structure": [
+        "Hook: Show tail whipping during a sharp turn",
+        "Payoff: Reveal it's an aerodynamic rudder, not a counterbalance",
+        "Explanation: Fur increases drag area 40%, tail rotates at up to 22 rad/s"
+      ],
+      "cta_suggestion": "Subscribe for more animal physics broken down in 60 seconds.",
+      "reference": {
+        "title": "Cheetah",
+        "url": "https://en.wikipedia.org/wiki/Cheetah"
+      }
+    }
   }
 ]

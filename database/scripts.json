@@ -208,5 +208,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-11T06:02:00.590632+00:00",
+    "topic": {
+      "chosen_topic": "Cheetah tail functioning as a high-speed counterbalance and dynamic rudder during sharp turns",
+      "suggested_title": "How Cheetahs Make 90-Degree Turns at 60 MPH #Shorts",
+      "unique_angle": "Focus entirely on the observable physics of the cheetah's heavy, flattened tail whipping through the air like a counterweight rudder, allowing it to cancel angular momentum and make hairpin turns without rolling over.",
+      "format": "short",
+      "source_subject": "Cheetah",
+      "related_short_title": "Why Climbing a Tree Won't Save You From a Tiger \ud83d\udc2f #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Cheetah-related content is currently topping trending velocity (over 12,900 views/hr), and the channel's audience has proven strong engagement with big cat mechanics ('Why Climbing a Tree Won't Save You From a Tiger'). High-speed slow-motion chase footage clearly displaying the tail swinging violently to stabilize high-velocity turns is widely available on stock platforms and instantly hooky for mobile viewers."
+    },
+    "short_script": {
+      "title": "How Cheetahs Make 90-Degree Turns at 60 MPH #Shorts",
+      "estimated_word_count": 80,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "That tail is a rudder.",
+          "visual_suggestion": "cheetah running and turning"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Not balance. Look at that fur catching air.",
+          "visual_suggestion": "close-up replay of cheetah tail during turn"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "The cheetah's thick fur increases its effective area by 40%, thereby increasing aerodynamic drag. It looks small, but to the moving air, it acts much larger.",
+          "visual_suggestion": "cheetah tail fur"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "That drag is what steers. The tail is not acting as a counterbalance or counterweight. Instead, its furry surface uses air resistance at high speed to help guide the turn. That 40% larger effective area is what makes the rudder work.",
+          "visual_suggestion": "cheetah turning while running"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
