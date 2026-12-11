@@ -420,5 +420,58 @@
         "url": "https://en.wikipedia.org/wiki/Cheetah"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-11T07:13:53.399659+00:00",
+    "topic": {
+      "chosen_topic": "Secretarybird hunting venomous snakes with a 15-millisecond lethal stomp",
+      "suggested_title": "Why Venomous Snakes Can't Dodge a Secretarybird's Kick #Shorts",
+      "unique_angle": "Highlight the biomechanics of a strike delivering five times the bird's body weight in just 15 milliseconds\u2014faster than a human blink\u2014rendering even deadly vipers unable to strike back.",
+      "format": "short",
+      "source_subject": "Secretarybird",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity trends show massive engagement for wildlife survival facts, and channel history proves strong interest in extreme animal biomechanics. The secretarybird's hyper-fast kick offers incredible visual appeal with readily available high-speed stock footage."
+    },
+    "research": {
+      "core_fact": "A secretarybird strikes snakes with its feet, hitting with force equal to five times its body weight in only 10\u201315 milliseconds.",
+      "source_excerpt": "An adult male trained to strike at a rubber snake on a force plate was found to hit with a force equal to five times its own body weight, with a contact period of only 10\u201315 milliseconds.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This bird kills venomous snakes with a 15-millisecond kick.",
+        "Five times its body weight\u2014faster than you can blink.",
+        "Secretarybirds stomp snakes before they can strike back."
+      ],
+      "key_facts": [
+        {
+          "fact": "Secretarybirds kill snakes by stomping them with their feet.",
+          "why_it_matters": "Shows how a ground bird subdues dangerous reptiles without using its beak."
+        },
+        {
+          "fact": "A measured strike hit with five times the bird's body weight in 10\u201315 milliseconds.",
+          "why_it_matters": "Explains the sheer speed and power behind the kill."
+        },
+        {
+          "fact": "Venomous snakes like cobras and adders are regularly preyed upon.",
+          "why_it_matters": "Proves the hunt works even against deadly venomous targets."
+        }
+      ],
+      "supporting_points": [
+        "Secretarybirds have unusually long legs, nearly twice as long as other ground birds of the same body mass.",
+        "The bird relies on superior visual targeting to locate the prey's head before striking.",
+        "They hunt on foot across open African savannas and grasslands.",
+        "Strikes are swift blows delivered with the feet while the wings are spread."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more animal biomechanics shorts.",
+      "reference": {
+        "title": "Secretarybird",
+        "url": "https://en.wikipedia.org/wiki/Secretarybird"
+      }
+    }
   }
 ]

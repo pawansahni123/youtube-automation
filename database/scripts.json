@@ -249,5 +249,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-11T07:14:21.012733+00:00",
+    "topic": {
+      "chosen_topic": "Secretarybird hunting venomous snakes with a 15-millisecond lethal stomp",
+      "suggested_title": "Why Venomous Snakes Can't Dodge a Secretarybird's Kick #Shorts",
+      "unique_angle": "Highlight the biomechanics of a strike delivering five times the bird's body weight in just 15 milliseconds\u2014faster than a human blink\u2014rendering even deadly vipers unable to strike back.",
+      "format": "short",
+      "source_subject": "Secretarybird",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity trends show massive engagement for wildlife survival facts, and channel history proves strong interest in extreme animal biomechanics. The secretarybird's hyper-fast kick offers incredible visual appeal with readily available high-speed stock footage."
+    },
+    "short_script": {
+      "title": "Secretarybird's 15\u2011ms Snake Stomp",
+      "estimated_word_count": 123,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "15\u2011ms kick shatters snakes.",
+          "visual_suggestion": "secretarybird foot striking rubber snake"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Slow\u2011motion shows foot crushing snake in a flash.",
+          "visual_suggestion": "close\u2011up of secretarybird foot crushing snake"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "An adult secretarybird delivers a lightning\u2011fast foot strike, generating force equal to five times its own body weight in just 10 to 15 milliseconds\u2014so quick that even venomous cobras cannot react.",
+          "visual_suggestion": "secretarybird walking then foot striking snake"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "The bird\u2019s long legs give extra leverage, and its sharp eyes lock onto the snake\u2019s head before the stomp with deadly precision.",
+          "visual_suggestion": "secretarybird long legs shown"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

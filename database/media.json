@@ -275,5 +275,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-11T07:14:41.226019+00:00",
+    "topic": {
+      "chosen_topic": "Secretarybird hunting venomous snakes with a 15-millisecond lethal stomp",
+      "suggested_title": "Why Venomous Snakes Can't Dodge a Secretarybird's Kick #Shorts",
+      "unique_angle": "Highlight the biomechanics of a strike delivering five times the bird's body weight in just 15 milliseconds\u2014faster than a human blink\u2014rendering even deadly vipers unable to strike back.",
+      "format": "short",
+      "source_subject": "Secretarybird",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity trends show massive engagement for wildlife survival facts, and channel history proves strong interest in extreme animal biomechanics. The secretarybird's hyper-fast kick offers incredible visual appeal with readily available high-speed stock footage."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "secretarybird foot striking rubber snake"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "secretarybird foot striking rubber snake",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "secretarybird snake savanna walking then foot"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "secretarybird snake savanna long legs shown"
+      }
+    ],
+    "long_media": []
   }
 ]
