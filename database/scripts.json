@@ -290,5 +290,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-11T18:43:45.134734+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish hunting by shooting precision water jets at land insects",
+      "suggested_title": "Why the Archerfish Uses Water Like a Sniper Rifle #Shorts",
+      "unique_angle": "Focuses on the real-time optical physics calculation the archerfish performs to account for light refraction at the water-air interface, combined with the tongue groove that accelerates the tail end of the water droplet so it hits prey with concentrated kinetic force.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trends show intense audience velocity for amazing animal facts. The archerfish's hunting technique is a visually arresting, highly specific natural mechanism with abundant high-speed macro stock footage available. It introduces a fresh biological and hydrodynamic mechanism distinct from recent channel uploads covering mammalian drinking mechanics, feline stability, or avian stomping."
+    },
+    "short_script": {
+      "title": "How the Archerfish Turns Water Into a Bullet #Shorts",
+      "estimated_word_count": 75,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This fish shoots water bullets.",
+          "visual_suggestion": "archerfish shooting water stream at insect on leaf"
+        },
+        {
+          "label": "Payoff",
+          "narration": "The jet bunches into an impact blob.",
+          "visual_suggestion": "close up of water jet collapsing into a solid droplet striking insect"
+        },
+        {
+          "label": "Mechanics",
+          "narration": "The archerfish forms a firing channel by pressing its tongue against a groove in its mouth. When it contracts its gill covers, the trailing water exits faster than the leading water.",
+          "visual_suggestion": "diagram showing archerfish mouth anatomy and water stream exiting gill-propelled channel"
+        },
+        {
+          "label": "Impact",
+          "narration": "That faster rear water overtakes the front just before impact, creating a concentrated blow that knocks insects down. The fish even adjusts this speed difference to match the target's exact distance.",
+          "visual_suggestion": "slow motion insect knocked off foliage into water by concentrated water blob"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

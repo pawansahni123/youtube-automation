@@ -473,5 +473,56 @@
         "url": "https://en.wikipedia.org/wiki/Secretarybird"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-11T18:40:05.851251+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish hunting by shooting precision water jets at land insects",
+      "suggested_title": "Why the Archerfish Uses Water Like a Sniper Rifle #Shorts",
+      "unique_angle": "Focuses on the real-time optical physics calculation the archerfish performs to account for light refraction at the water-air interface, combined with the tongue groove that accelerates the tail end of the water droplet so it hits prey with concentrated kinetic force.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trends show intense audience velocity for amazing animal facts. The archerfish's hunting technique is a visually arresting, highly specific natural mechanism with abundant high-speed macro stock footage available. It introduces a fresh biological and hydrodynamic mechanism distinct from recent channel uploads covering mammalian drinking mechanics, feline stability, or avian stomping."
+    },
+    "research": {
+      "core_fact": "The archerfish shapes its water jet so the trailing water travels faster than the front, bunching into a concentrated impact blob right before striking prey.",
+      "source_excerpt": "This speed differential causes the stream to become a blob directly before impact as the slower leading water is overtaken by the faster trailing water, and it is varied by the fish to account for differences in range.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This fish turns a simple stream of water into a high-speed bullet mid-air.",
+        "Archerfish do not just spit water\u2014they engineer it into an impact projectile.",
+        "Watch how this fish manipulates fluid physics to blast bugs off leaves."
+      ],
+      "key_facts": [
+        {
+          "fact": "The archerfish forms a narrow channel between its tongue and the roof of its mouth to shape the water stream.",
+          "why_it_matters": "It explains the physical structure allowing a fish to pressurize and direct water through the air."
+        },
+        {
+          "fact": "The fish contracts its gill covers so trailing water moves faster than the leading water, creating a blunt impact blob.",
+          "why_it_matters": "A distributed spray would fail to dislodge prey, but a consolidated mass delivers maximum kinetic force."
+        }
+      ],
+      "supporting_points": [
+        "The archerfish presses its tongue against a groove in the roof of its mouth to create a firing barrel.",
+        "Contracting its gill covers forces water outward with a controlled speed differential.",
+        "Faster water at the rear of the stream overtakes the slower front water right before impact.",
+        "The fish varies this velocity difference to ensure the water bunches up exactly at the target's distance.",
+        "It compensates for light refraction at the water's surface to accurately target insects overhead."
+      ],
+      "suggested_structure": [
+        "Hook: Close-up slow-motion shot of a water jet condensing into a solid droplet before striking an insect.",
+        "Payoff: The insect is instantly knocked into the water by the kinetic impact of the water blob.",
+        "Explanation: Illustrate how the tongue and mouth groove shape the jet while gill covers create the speed differential.",
+        "Mechanics: Explain that faster trailing water catches up to the front precisely at the target's distance."
+      ],
+      "cta_suggestion": "Subscribe for more wild animal physics broken down in slow motion.",
+      "reference": {
+        "title": "Archerfish",
+        "url": "https://en.wikipedia.org/wiki/Archerfish"
+      }
+    }
   }
 ]

@@ -320,5 +320,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-11T18:46:05.396404+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish hunting by shooting precision water jets at land insects",
+      "suggested_title": "Why the Archerfish Uses Water Like a Sniper Rifle #Shorts",
+      "unique_angle": "Focuses on the real-time optical physics calculation the archerfish performs to account for light refraction at the water-air interface, combined with the tongue groove that accelerates the tail end of the water droplet so it hits prey with concentrated kinetic force.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trends show intense audience velocity for amazing animal facts. The archerfish's hunting technique is a visually arresting, highly specific natural mechanism with abundant high-speed macro stock footage available. It introduces a fresh biological and hydrodynamic mechanism distinct from recent channel uploads covering mammalian drinking mechanics, feline stability, or avian stomping."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "archerfish shooting water stream at insect"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "archerfish shooting water stream at insect",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Mechanics",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "archerfish insect mangrove diagram showing mouth"
+      },
+      {
+        "section": 4,
+        "label": "Impact",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "archerfish insect mangrove slow motion knocked"
+      }
+    ],
+    "long_media": []
   }
 ]

@@ -82,5 +82,19 @@
     "video_sha256": {
       "short": "0efdd2fb732a6589f87b183d0c29dc5ad9bfab2f2f4691897de004e224ba865c"
     }
+  },
+  {
+    "timestamp": "2026-12-11T18:47:43.255231+00:00",
+    "checked_formats": [
+      "short"
+    ],
+    "passed": false,
+    "issues": [
+      "[short] Visual review found that the opening doesn't match the intended shot."
+    ],
+    "script_timestamp": "2026-12-11T18:43:45.134734+00:00",
+    "video_sha256": {
+      "short": "ec51ea0469e951b08f7d8d9c2fa6e5916a3006e07541e2fc9325b2e35853bc24"
+    }
   }
 ]
