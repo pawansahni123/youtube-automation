@@ -495,5 +495,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-12T20:58:24.262221+00:00",
+    "topic": {
+      "chosen_topic": "Bombardier beetle triggering an internal 212\u00b0F chemical explosion from its abdomen to escape predators",
+      "suggested_title": "The Beetle That Detonates a 212\u00b0F Chemical Bomb #Shorts",
+      "unique_angle": "Instead of relying on armor or venomous bites, the bombardier beetle mixes hydroquinone and hydrogen peroxide in an internal reaction chamber, firing an audible, boiling-hot steam blast that can even force a toad to vomit it back up alive.",
+      "format": "short",
+      "source_subject": "Bombardier beetle",
+      "related_short_title": "Ants Don't Bite You. They Do Something Far Worse. #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "With fire-ant attack mechanics surging at over 32,000 views per hour on YouTube and the channel's own insect defense Short performing strongly, audiences are hooked on surprising arthropod weaponry. The bombardier beetle offers a vivid, observable biochemical action (pulsing boiling spray and escaping live from toad stomachs) with rich macro stock footage and animations available."
+    },
+    "short_script": {
+      "title": "The Beetle That Detonates a 212\u00b0F Chemical Bomb #Shorts",
+      "estimated_word_count": 86,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This beetle shoots boiling chemical explosions.",
+          "visual_suggestion": "bombardier beetle spraying liquid from abdomen"
+        },
+        {
+          "label": "Payoff",
+          "narration": "That steam blast hits boiling temperatures.",
+          "visual_suggestion": "Slow motion close-up of steam and fluid exploding from the beetle's abdomen tip"
+        },
+        {
+          "label": "Explanation",
+          "narration": "When threatened, it dumps hydroquinone and hydrogen peroxide into an internal reaction chamber. Enzymes accelerate the breakdown, heating the noxious liquid to the boiling point of water and vaporizing a fifth of it into steam.",
+          "visual_suggestion": "Cutaway diagram showing chemical reservoirs mixing inside the beetle's reaction chamber"
+        },
+        {
+          "label": "Consequence",
+          "narration": "Rising pressure slams inlet valves shut to protect the beetle's organs, blasting the fluid in seventy pulses at five hundred pulses per second with an audible pop. It stores enough fuel for twenty blasts, easily driving predators away.",
+          "visual_suggestion": "A predator flinching and retreating as the beetle safely crawls away"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

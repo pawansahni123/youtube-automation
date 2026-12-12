@@ -730,5 +730,63 @@
         "url": "https://en.wikipedia.org/wiki/Hagfish"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-12T20:57:30.374094+00:00",
+    "topic": {
+      "chosen_topic": "Bombardier beetle triggering an internal 212\u00b0F chemical explosion from its abdomen to escape predators",
+      "suggested_title": "The Beetle That Detonates a 212\u00b0F Chemical Bomb #Shorts",
+      "unique_angle": "Instead of relying on armor or venomous bites, the bombardier beetle mixes hydroquinone and hydrogen peroxide in an internal reaction chamber, firing an audible, boiling-hot steam blast that can even force a toad to vomit it back up alive.",
+      "format": "short",
+      "source_subject": "Bombardier beetle",
+      "related_short_title": "Ants Don't Bite You. They Do Something Far Worse. #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "With fire-ant attack mechanics surging at over 32,000 views per hour on YouTube and the channel's own insect defense Short performing strongly, audiences are hooked on surprising arthropod weaponry. The bombardier beetle offers a vivid, observable biochemical action (pulsing boiling spray and escaping live from toad stomachs) with rich macro stock footage and animations available."
+    },
+    "research": {
+      "core_fact": "When threatened, the bombardier beetle violently blasts boiling liquid from the tip of its abdomen with an audible pop.",
+      "source_excerpt": "The boiling, foul-smelling liquid is expelled violently through an outlet valve, with a loud popping sound.",
+      "long_plan": {
+        "angle": "How does the bombardier beetle survive its own internal boiling chemical explosions?",
+        "footage_queries": [
+          "bombardier beetle spraying chemical blast macro",
+          "bombardier beetle pulsing abdominal discharge slow motion",
+          "bombardier beetle walking on leaf litter close up"
+        ]
+      },
+      "hook_ideas": [
+        "This beetle survives by shooting a boiling chemical explosion from its abdomen.",
+        "Watch this tiny insect detonate a boiling steam blast to repel predators.",
+        "This beetle sprays toxic liquid heated to near 100 degrees Celsius."
+      ],
+      "key_facts": [
+        {
+          "fact": "The internal chemical reaction heats the liquid to near 100 \u00b0C (the boiling point of water), vaporizing about one-fifth of it.",
+          "why_it_matters": "It explains the immense heat and steam pressure generated entirely inside a living insect."
+        },
+        {
+          "fact": "The spray is released in a rapid sequence of about 70 pulses at roughly 500 pulses per second.",
+          "why_it_matters": "Pulsing uses steam pressure instead of muscle power and keeps the reaction chamber from overheating and destroying the beetle's enzymes."
+        }
+      ],
+      "supporting_points": [
+        "Reactants hydroquinone and hydrogen peroxide are stored in separate reservoirs until danger triggers a valve.",
+        "Enzymes lining the reaction chamber rapidly catalyze the breakdown of hydrogen peroxide and oxidize hydroquinones.",
+        "Internal pressure spikes automatically slam the inlet valves shut, protecting the beetle's inner organs from the blast.",
+        "The beetle stores enough chemical fuel in its glands to discharge around 20 defensive blasts.",
+        "The primary chemical produced is 1,4-benzoquinone, a noxious compound that irritates predator eyes and airways."
+      ],
+      "suggested_structure": [
+        "Hook: Close-up footage of the beetle firing an audible, steamy burst from its rear.",
+        "Payoff: Reveal that the expelled fluid reaches near 100 \u00b0C, vaporizing into steam on contact with air.",
+        "Explanation: Show how hydroquinone and hydrogen peroxide mix in a fortified chamber, using automatic pressure valves to blast predators without harming the beetle.",
+        "Conclusion: Show the beetle safely retreating after repelling an attacker."
+      ],
+      "cta_suggestion": "Subscribe to discover more extreme animal defense mechanisms.",
+      "reference": {
+        "title": "Bombardier beetle",
+        "url": "https://en.wikipedia.org/wiki/Bombardier_beetle"
+      }
+    }
   }
 ]
