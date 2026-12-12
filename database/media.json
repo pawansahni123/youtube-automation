@@ -455,5 +455,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-12T07:15:34.780059+00:00",
+    "topic": {
+      "chosen_topic": "Basilisk lizard running across water surfaces using hydrodynamic foot slapping",
+      "suggested_title": "How the Jesus Lizard Literally Runs Across Water #Shorts",
+      "unique_angle": "Unlike lightweight insects that rely on surface tension, the basilisk is far too heavy; it stays afloat purely through brute fluid dynamics, slapping the surface at 20 strides per second to create and push off tiny trapped air pockets before the water collapses.",
+      "format": "short",
+      "source_subject": "Common basilisk",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity animal fact trends show consistent appetite for surprising kinetic animal feats. Slow-motion footage of basilisk lizards sprinting bipedally across water is visually striking, widely available in stock libraries, and explains a counterintuitive physics mechanism distinct from previous topics."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "basilisk lizard running across water surface"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "basilisk lizard running across water surface",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "basilisk lizard water surface river basilisk hind feet"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "basilisk lizard water surface river basilisk foot lifting"
+      }
+    ],
+    "long_media": []
   }
 ]

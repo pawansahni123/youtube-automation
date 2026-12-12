@@ -1125,5 +1125,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "High-velocity wildlife survival moments are performing strongly in current trends. Kangaroo rats evading rattlesnakes via mid-air defense kicks offer striking, viral slow-motion visuals that are visually distinct from the channel's recent topics (which focused on mammals drinking, tail balance, and avian stomps)."
     }
+  },
+  {
+    "timestamp": "2026-12-12T07:11:12.874405+00:00",
+    "candidates_considered": [
+      {
+        "title": "Blind Mother Lioness Relies on Her Cubs as Her Eyes | Rootcast",
+        "channel": "RootCast",
+        "video_id": "GARG37h2QbE",
+        "views": 560236,
+        "hours_since_published": 29.7,
+        "velocity_score": 18893.66,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "9 Unbelievable Animal Moments You Have to See to Believe!",
+        "channel": "Mrs.ROHINI BAGHEL",
+        "video_id": "FJifiF6OFzY",
+        "views": 393746,
+        "hours_since_published": 24.5,
+        "velocity_score": 16084.87,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Piggy Animal Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "RpbutsjPTmE",
+        "views": 215634,
+        "hours_since_published": 23.8,
+        "velocity_score": 9060.52,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Chow Chow Dog Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "QuxOmXGkYPM",
+        "views": 195426,
+        "hours_since_published": 42.3,
+        "velocity_score": 4621.9,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The Funniest Baby Elephant Moments \ud83e\udd23\ud83d\udc18 Part(4)",
+        "channel": "Pawzory",
+        "video_id": "yVZn7_varFc",
+        "views": 76815,
+        "hours_since_published": 16.9,
+        "velocity_score": 4553.02,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Deer Life Cycle | Amazing Deer Survival Facts in Telugu | KA Facts #Shorts",
+        "channel": "KA Facts (\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41)",
+        "video_id": "S3JJf3SCj-4",
+        "views": 141450,
+        "hours_since_published": 41.9,
+        "velocity_score": 3374.27,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "La Historia Real de Juan Pablo II que salv\u00f3 a una ni\u00f1a jud\u00eda en la  nieve\u2026 y ella nunca lo olvid\u00f3",
+        "channel": "Jos\u00e9 Tadeo Moratinos",
+        "video_id": "K3Tzl8vQw6A",
+        "views": 135870,
+        "hours_since_published": 42.5,
+        "velocity_score": 3198.21,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "\u0baa\u0bc1\u0bb2\u0bbf\u0baf\u0bbf\u0ba9\u0bcd \u0b87\u0ba8\u0bcd\u0ba4 \u0bb0\u0b95\u0b9a\u0bbf\u0baf\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0bc1\u0bae\u0bbe!... Tiger Secrets! #tamil #facts #shorts",
+        "channel": "Mr Fact Cast",
+        "video_id": "SB2snQp3RLI",
+        "views": 58655,
+        "hours_since_published": 19.6,
+        "velocity_score": 2985.31,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Basilisk lizard running across water surfaces using hydrodynamic foot slapping",
+      "suggested_title": "How the Jesus Lizard Literally Runs Across Water #Shorts",
+      "unique_angle": "Unlike lightweight insects that rely on surface tension, the basilisk is far too heavy; it stays afloat purely through brute fluid dynamics, slapping the surface at 20 strides per second to create and push off tiny trapped air pockets before the water collapses.",
+      "format": "short",
+      "source_subject": "Common basilisk",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity animal fact trends show consistent appetite for surprising kinetic animal feats. Slow-motion footage of basilisk lizards sprinting bipedally across water is visually striking, widely available in stock libraries, and explains a counterintuitive physics mechanism distinct from previous topics."
+    }
   }
 ]

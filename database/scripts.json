@@ -413,5 +413,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-12T07:14:53.546593+00:00",
+    "topic": {
+      "chosen_topic": "Basilisk lizard running across water surfaces using hydrodynamic foot slapping",
+      "suggested_title": "How the Jesus Lizard Literally Runs Across Water #Shorts",
+      "unique_angle": "Unlike lightweight insects that rely on surface tension, the basilisk is far too heavy; it stays afloat purely through brute fluid dynamics, slapping the surface at 20 strides per second to create and push off tiny trapped air pockets before the water collapses.",
+      "format": "short",
+      "source_subject": "Common basilisk",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity animal fact trends show consistent appetite for surprising kinetic animal feats. Slow-motion footage of basilisk lizards sprinting bipedally across water is visually striking, widely available in stock libraries, and explains a counterintuitive physics mechanism distinct from previous topics."
+    },
+    "short_script": {
+      "title": "How the Jesus Lizard Literally Runs Across Water #Shorts",
+      "estimated_word_count": 77,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "A lizard running on water?",
+          "visual_suggestion": "basilisk lizard running across water surface"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Its foot slaps down, trapping air beneath it.",
+          "visual_suggestion": "close-up replay of basilisk hind foot slapping water surface creating air pocket"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "The basilisk is too heavy to float on surface tension like lightweight insects. Instead, its hind feet slap the surface, and skin flaps unfold on contact to maximize that slap.",
+          "visual_suggestion": "basilisk hind feet with skin flaps unfolding on water contact"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "Each slap traps a brief pocket of air that bears its weight for that step. Once the foot lifts, the pocket collapses, so it must slap again instantly: pure fluid dynamics, not surface tension.",
+          "visual_suggestion": "basilisk foot lifting as trapped air pocket collapses beneath surface"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

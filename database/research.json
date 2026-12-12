@@ -625,5 +625,57 @@
         "url": "https://en.wikipedia.org/wiki/Kangaroo_rat"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-12T07:14:37.353924+00:00",
+    "topic": {
+      "chosen_topic": "Basilisk lizard running across water surfaces using hydrodynamic foot slapping",
+      "suggested_title": "How the Jesus Lizard Literally Runs Across Water #Shorts",
+      "unique_angle": "Unlike lightweight insects that rely on surface tension, the basilisk is far too heavy; it stays afloat purely through brute fluid dynamics, slapping the surface at 20 strides per second to create and push off tiny trapped air pockets before the water collapses.",
+      "format": "short",
+      "source_subject": "Common basilisk",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity animal fact trends show consistent appetite for surprising kinetic animal feats. Slow-motion footage of basilisk lizards sprinting bipedally across water is visually striking, widely available in stock libraries, and explains a counterintuitive physics mechanism distinct from previous topics."
+    },
+    "research": {
+      "core_fact": "Its hind feet slap the water surface, trapping brief air pockets that keep it afloat with each step.",
+      "source_excerpt": "This also created pockets of air around the foot.",
+      "long_plan": {
+        "angle": "How does a heavy lizard stay afloat without breaking the water's surface?",
+        "footage_queries": [
+          "basilisk lizard running on water slow motion",
+          "reptile foot slapping water surface hydrodynamics",
+          "Jesus lizard running across pond surface"
+        ]
+      },
+      "hook_ideas": [
+        "It looks like magic, but it's pure physics.",
+        "A lizard running on water? Yes, it's real.",
+        "One slap, an air pocket, and it's across."
+      ],
+      "key_facts": [
+        {
+          "fact": "The basilisk's foot slaps create air pockets that briefly bear its weight.",
+          "why_it_matters": "It turns a seeming impossibility into a visible physics trick."
+        }
+      ],
+      "supporting_points": [
+        "The lizard's hind feet bear skin flaps that unfold upon water contact, maximizing slap impact.",
+        "Each stride follows a three-part cycle: slap, stroke, and recovery, driven by fluid dynamics.",
+        "Smaller juveniles sprint up to 20 meters on water, while adults sink after just a few meters due to increased weight.",
+        "Once the foot lifts, the trapped air pockets collapse, proving the feat relies on rapid motion, not surface tension."
+      ],
+      "suggested_structure": [
+        "Hook: Quick visual grab",
+        "Payoff: Reveal the slap-and-air-pocket mechanism",
+        "Explanation: How hydrodynamics\u2014not surface tension\u2014enables the run"
+      ],
+      "cta_suggestion": "Subscribe for more unbelievable animal physics!",
+      "reference": {
+        "title": "Common basilisk",
+        "url": "https://en.wikipedia.org/wiki/Common_basilisk"
+      }
+    }
   }
 ]
