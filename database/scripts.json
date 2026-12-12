@@ -372,5 +372,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-12T06:01:36.265170+00:00",
+    "topic": {
+      "chosen_topic": "Kangaroo rats executing high-speed ninja kicks mid-air to deflect rattlesnake strikes",
+      "suggested_title": "How Kangaroo Rats Dodge Rattlesnakes With Mid-Air Kicks #Shorts",
+      "unique_angle": "Focus on the extreme reaction speed: within 60 milliseconds of a rattlesnake strike, the kangaroo rat leaps into the air and kicks the predator squarely in the head to knock it off course.",
+      "format": "short",
+      "source_subject": "Kangaroo rat",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity wildlife survival moments are performing strongly in current trends. Kangaroo rats evading rattlesnakes via mid-air defense kicks offer striking, viral slow-motion visuals that are visually distinct from the channel's recent topics (which focused on mammals drinking, tail balance, and avian stomps)."
+    },
+    "short_script": {
+      "title": "Why Kangaroo Rats Hop Like Kangaroos #Shorts",
+      "estimated_word_count": 72,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This rodent hops like a kangaroo.",
+          "visual_suggestion": "kangaroo rat hopping across sand"
+        },
+        {
+          "label": "Payoff",
+          "narration": "It bounds bipedally on massive hind legs.",
+          "visual_suggestion": "kangaroo rat hind legs close-up slow motion leaping"
+        },
+        {
+          "label": "Explanation",
+          "narration": "Native to western North America, it evolved two-legged jumping completely independently from true marsupials. While its front legs are tiny, those powerful hind legs launch it across open sand where cover is scarce.",
+          "visual_suggestion": "kangaroo rat standing upright on desert terrain"
+        },
+        {
+          "label": "Context",
+          "narration": "To stay balanced mid-leap, the kangaroo rat relies on a tail longer than its head and body combined, giving it the upright agility to dodge predators like snakes.",
+          "visual_suggestion": "kangaroo rat leaping in air showing full tail"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

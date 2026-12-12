@@ -410,5 +410,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-12T06:02:01.556114+00:00",
+    "topic": {
+      "chosen_topic": "Kangaroo rats executing high-speed ninja kicks mid-air to deflect rattlesnake strikes",
+      "suggested_title": "How Kangaroo Rats Dodge Rattlesnakes With Mid-Air Kicks #Shorts",
+      "unique_angle": "Focus on the extreme reaction speed: within 60 milliseconds of a rattlesnake strike, the kangaroo rat leaps into the air and kicks the predator squarely in the head to knock it off course.",
+      "format": "short",
+      "source_subject": "Kangaroo rat",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity wildlife survival moments are performing strongly in current trends. Kangaroo rats evading rattlesnakes via mid-air defense kicks offer striking, viral slow-motion visuals that are visually distinct from the channel's recent topics (which focused on mammals drinking, tail balance, and avian stomps)."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "kangaroo rat hopping across sand"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "kangaroo rat hopping across sand",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "kangaroo rat rattlesnake desert kangaroo rat standing"
+      },
+      {
+        "section": 4,
+        "label": "Context",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "kangaroo rat rattlesnake desert kangaroo rat leaping"
+      }
+    ],
+    "long_media": []
   }
 ]

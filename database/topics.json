@@ -1038,5 +1038,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Channel analytics reveal massive audience retention on counterintuitive mammalian physics and biomechanics (e.g., how elephants drink, why cats don't spill water, how whales hydrate). High-velocity trends are dominated by animal facts, and crystal-clear underwater footage of hippos running across riverbeds is readily available and visually striking for Shorts."
     }
+  },
+  {
+    "timestamp": "2026-12-12T06:00:24.787493+00:00",
+    "candidates_considered": [
+      {
+        "title": "Blind Mother Lioness Relies on Her Cubs as Her Eyes | Rootcast",
+        "channel": "RootCast",
+        "video_id": "GARG37h2QbE",
+        "views": 553641,
+        "hours_since_published": 28.5,
+        "velocity_score": 19429.14,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "9 Unbelievable Animal Moments You Have to See to Believe!",
+        "channel": "Mrs.ROHINI BAGHEL",
+        "video_id": "FJifiF6OFzY",
+        "views": 375473,
+        "hours_since_published": 23.3,
+        "velocity_score": 16099.09,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Piggy Animal Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "RpbutsjPTmE",
+        "views": 205041,
+        "hours_since_published": 22.6,
+        "velocity_score": 9055.53,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Chow Chow Dog Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "QuxOmXGkYPM",
+        "views": 193480,
+        "hours_since_published": 41.1,
+        "velocity_score": 4704.57,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Victoria Crowned Pigeon Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "oOEiXbveWKw",
+        "views": 220175,
+        "hours_since_published": 47.3,
+        "velocity_score": 4657.39,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The Funniest Baby Elephant Moments \ud83e\udd23\ud83d\udc18 Part(4)",
+        "channel": "Pawzory",
+        "video_id": "yVZn7_varFc",
+        "views": 67535,
+        "hours_since_published": 15.7,
+        "velocity_score": 4297.61,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Deer Life Cycle | Amazing Deer Survival Facts in Telugu | KA Facts #Shorts",
+        "channel": "KA Facts (\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41)",
+        "video_id": "S3JJf3SCj-4",
+        "views": 140625,
+        "hours_since_published": 40.8,
+        "velocity_score": 3449.78,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "La Historia Real de Juan Pablo II que salv\u00f3 a una ni\u00f1a jud\u00eda en la  nieve\u2026 y ella nunca lo olvid\u00f3",
+        "channel": "Jos\u00e9 Tadeo Moratinos",
+        "video_id": "K3Tzl8vQw6A",
+        "views": 133979,
+        "hours_since_published": 41.3,
+        "velocity_score": 3241.96,
+        "matched_keyword": "inspiring true stories"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Kangaroo rats executing high-speed ninja kicks mid-air to deflect rattlesnake strikes",
+      "suggested_title": "How Kangaroo Rats Dodge Rattlesnakes With Mid-Air Kicks #Shorts",
+      "unique_angle": "Focus on the extreme reaction speed: within 60 milliseconds of a rattlesnake strike, the kangaroo rat leaps into the air and kicks the predator squarely in the head to knock it off course.",
+      "format": "short",
+      "source_subject": "Kangaroo rat",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity wildlife survival moments are performing strongly in current trends. Kangaroo rats evading rattlesnakes via mid-air defense kicks offer striking, viral slow-motion visuals that are visually distinct from the channel's recent topics (which focused on mammals drinking, tail balance, and avian stomps)."
+    }
   }
 ]

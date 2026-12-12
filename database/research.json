@@ -574,5 +574,56 @@
         "url": "https://en.wikipedia.org/wiki/Hippopotamus"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-12T06:01:05.705203+00:00",
+    "topic": {
+      "chosen_topic": "Kangaroo rats executing high-speed ninja kicks mid-air to deflect rattlesnake strikes",
+      "suggested_title": "How Kangaroo Rats Dodge Rattlesnakes With Mid-Air Kicks #Shorts",
+      "unique_angle": "Focus on the extreme reaction speed: within 60 milliseconds of a rattlesnake strike, the kangaroo rat leaps into the air and kicks the predator squarely in the head to knock it off course.",
+      "format": "short",
+      "source_subject": "Kangaroo rat",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity wildlife survival moments are performing strongly in current trends. Kangaroo rats evading rattlesnakes via mid-air defense kicks offer striking, viral slow-motion visuals that are visually distinct from the channel's recent topics (which focused on mammals drinking, tail balance, and avian stomps)."
+    },
+    "research": {
+      "core_fact": "Kangaroo rats move across the desert by hopping bipedally on massive hind legs, using a tail longer than their head and body combined.",
+      "source_excerpt": "They hop in a manner similar to the much larger kangaroo, but developed this mode of locomotion independently, like several other clades of rodents (e.g., dipodids and hopping mice).",
+      "long_plan": null,
+      "hook_ideas": [
+        "This tiny desert rodent hops on two legs just like a kangaroo.",
+        "Why does this palm-sized rodent have hind legs built like a kangaroo?",
+        "Meet the desert rodent that evolved kangaroo-style hopping completely on its own."
+      ],
+      "key_facts": [
+        {
+          "fact": "Kangaroo rats possess oversized hind legs and tiny front legs adapted for bipedal hopping.",
+          "why_it_matters": "It explains their distinct silhouette and rapid upright leaping motion seen on camera."
+        },
+        {
+          "fact": "A kangaroo rat's tail is longer than its body and head combined.",
+          "why_it_matters": "It provides a clear visual indicator of how they maintain balance while leaping."
+        }
+      ],
+      "supporting_points": [
+        "Kangaroo rats are native to arid and semiarid regions across western North America.",
+        "Their bipedal jumping evolved completely independently from true marsupial kangaroos.",
+        "Powerful hind legs allow them to bound across open sand and rocky ground where cover is scarce.",
+        "This upright mobility helps them evade frequent desert predators, including snakes, owls, and foxes.",
+        "They combine high-speed hopping with fur-lined cheek pouches to harvest and transport seeds quickly."
+      ],
+      "suggested_structure": [
+        "Hook: Show the rodent standing upright on two large hind legs before bounding away.",
+        "Payoff: Reveal that it moves by hopping like a kangaroo despite being a small rodent.",
+        "Explanation: Detail its specialized anatomy, from big hind legs to a tail longer than its entire body.",
+        "Context: Connect this specialized locomotion to surviving arid environments filled with predators like snakes."
+      ],
+      "cta_suggestion": "Subscribe to explore more incredible animal adaptations from the wild!",
+      "reference": {
+        "title": "Kangaroo rat",
+        "url": "https://en.wikipedia.org/wiki/Kangaroo_rat"
+      }
+    }
   }
 ]
