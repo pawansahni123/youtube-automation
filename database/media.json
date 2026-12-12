@@ -500,5 +500,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-12T17:18:40.363781+00:00",
+    "topic": {
+      "chosen_topic": "Hagfish instant micro-slime defense suffocating predatory attacks",
+      "suggested_title": "Why Sharks Instantly Regret Biting a Hagfish #Shorts",
+      "unique_angle": "When bitten by an apex predator like a shark, the hagfish ejects specialized coiled protein threads and mucin that unravel and expand 10,000 times in under 0.4 seconds, instantly transforming gallons of seawater into a suffocating slime mass that clogs the attacker's gills and forces an immediate release.",
+      "format": "short",
+      "source_subject": "Hagfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending data shows massive viewer engagement around sudden counter-intuitive animal defense and attack mechanisms (e.g., the top trending fire ant bite/sting video at 38k+ views/hr). Our audience has already responded strongly to bite/sting anatomy and marine creatures. The hagfish defense mechanism features iconic, dramatic slow-motion footage of sharks biting down and immediately gagging on expanding slime, offering an instantly arresting visual hook that is completely distinct from our recent terrestrial and avian velocity topics."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "shark biting hagfish underwater releasing white"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "shark biting hagfish underwater releasing white",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Core Fact",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "hagfish shark slime ejecting micro fibers"
+      },
+      {
+        "section": 4,
+        "label": "The Escape",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "hagfish shark slime tying itself into"
+      }
+    ],
+    "long_media": []
   }
 ]
