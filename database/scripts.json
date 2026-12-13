@@ -577,5 +577,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-13T05:41:54.995769+00:00",
+    "topic": {
+      "chosen_topic": "Peregrine falcon nostril cones regulating airflow during 240 mph dives",
+      "suggested_title": "Why a Falcon's Lungs Don't Explode at 240 MPH #Shorts",
+      "unique_angle": "Focus on the tiny aerodynamic bone tubercles inside the falcon's nostrils that shock-absorb supersonic-like airflow, a bio-mechanism directly copied by engineers to design modern supersonic jet intakes.",
+      "format": "short",
+      "source_subject": "Peregrine falcon",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity wildlife and physics-based biology perform exceptionally well with US audiences. While the channel has covered running, striking, and swimming mechanics, aerial physics is untapped in recent uploads. Stock footage of peregrine falcons diving in slow-motion and close-up head shots is widely accessible and visually arresting."
+    },
+    "short_script": {
+      "title": "Why a Falcon's Lungs Don't Explode at 240 MPH #Shorts",
+      "estimated_word_count": 89,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Can falcons breathe diving 240 mph?",
+          "visual_suggestion": "peregrine falcon diving"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Zoom inside its nostril to see bony tubercles.",
+          "visual_suggestion": "close-up of peregrine falcon nostril showing bony tubercle"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Scientists theorize those small bony tubercles sit directly inside the nostril openings to guide the powerful airflow away. At over 200 miles per hour, that rushing air creates immense pressure that could possibly damage a falcon's lungs.",
+          "visual_suggestion": "peregrine falcon head during high-speed dive"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "By steering air away and reducing the change in pressure, the tubercles let the falcon breathe more easily throughout the dive. That tiny bone structure handles extreme airflow so the dive can continue without harming delicate respiratory tissue.",
+          "visual_suggestion": "peregrine falcon continuing dive toward prey"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

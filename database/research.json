@@ -842,5 +842,55 @@
         "url": "https://en.wikipedia.org/wiki/Emperor_penguin"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-13T05:41:44.907913+00:00",
+    "topic": {
+      "chosen_topic": "Peregrine falcon nostril cones regulating airflow during 240 mph dives",
+      "suggested_title": "Why a Falcon's Lungs Don't Explode at 240 MPH #Shorts",
+      "unique_angle": "Focus on the tiny aerodynamic bone tubercles inside the falcon's nostrils that shock-absorb supersonic-like airflow, a bio-mechanism directly copied by engineers to design modern supersonic jet intakes.",
+      "format": "short",
+      "source_subject": "Peregrine falcon",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity wildlife and physics-based biology perform exceptionally well with US audiences. While the channel has covered running, striking, and swimming mechanics, aerial physics is untapped in recent uploads. Stock footage of peregrine falcons diving in slow-motion and close-up head shots is widely accessible and visually arresting."
+    },
+    "research": {
+      "core_fact": "Small bony tubercles located inside a peregrine falcon's nostrils help redirect extreme airflow during high-speed dives.",
+      "source_excerpt": "The air pressure from such a dive could possibly damage a bird's lungs, but small bony tubercles on a falcon's nostrils are theorized to guide the powerful airflow away from the nostrils, enabling the bird to breathe more easily while diving by reducing the change in air pressure.",
+      "long_plan": null,
+      "hook_ideas": [
+        "How does a peregrine falcon breathe while diving at two hundred miles per hour?",
+        "Look inside a peregrine falcon's nostril to see its secret dive weapon.",
+        "Diving at top speed should burst a bird's lungs\u2014here is why falcons survive."
+      ],
+      "key_facts": [
+        {
+          "fact": "Small bony tubercles sit directly inside the openings of a peregrine falcon's nostrils.",
+          "why_it_matters": "It is an observable physical detail viewers can clearly see in high-resolution macro footage of the beak."
+        },
+        {
+          "fact": "These nostril tubercles are theorized to steer rushing air away to reduce drastic air pressure changes.",
+          "why_it_matters": "It explains the physical survival mechanism preventing potential lung damage during the animal's fastest hunting dives."
+        }
+      ],
+      "supporting_points": [
+        "During a hunting stoop, a peregrine falcon dives steeply at speeds reported over 200 mph.",
+        "Rushing air at that speed creates immense air pressure capable of harming delicate internal respiratory tissue.",
+        "The tiny bone structures inside the nostrils channel incoming air away from entering directly at full force.",
+        "By reducing rapid pressure shifts, the tubercles allow the falcon to breathe smoothly throughout the dive."
+      ],
+      "suggested_structure": [
+        "Hook: Show high-speed footage of a falcon stooping and ask how it survives the air pressure.",
+        "Payoff: Zoom in closely on the nostril to highlight the visible central bony tubercle.",
+        "Explanation: Detail how the tubercle deflects high-velocity airflow away from the nasal passages.",
+        "Conclusion: Show the falcon striking prey mid-air, fully protected by this tiny anatomical feature."
+      ],
+      "cta_suggestion": "Subscribe to discover more hidden mechanics behind nature's most extreme predators!",
+      "reference": {
+        "title": "Peregrine falcon",
+        "url": "https://en.wikipedia.org/wiki/Peregrine_falcon"
+      }
+    }
   }
 ]

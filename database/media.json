@@ -635,5 +635,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-13T05:42:13.510015+00:00",
+    "topic": {
+      "chosen_topic": "Peregrine falcon nostril cones regulating airflow during 240 mph dives",
+      "suggested_title": "Why a Falcon's Lungs Don't Explode at 240 MPH #Shorts",
+      "unique_angle": "Focus on the tiny aerodynamic bone tubercles inside the falcon's nostrils that shock-absorb supersonic-like airflow, a bio-mechanism directly copied by engineers to design modern supersonic jet intakes.",
+      "format": "short",
+      "source_subject": "Peregrine falcon",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity wildlife and physics-based biology perform exceptionally well with US audiences. While the channel has covered running, striking, and swimming mechanics, aerial physics is untapped in recent uploads. Stock footage of peregrine falcons diving in slow-motion and close-up head shots is widely accessible and visually arresting."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "peregrine falcon diving"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "peregrine falcon diving",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "peregrine falcon bird beak jet engine peregrine falcon head"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "peregrine falcon bird beak jet engine peregrine falcon continuing"
+      }
+    ],
+    "long_media": []
   }
 ]
