@@ -590,5 +590,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-13T04:47:57.243090+00:00",
+    "topic": {
+      "chosen_topic": "Emperor penguin fathers incubating a single egg on their feet through Antarctic blizzards for two months without eating",
+      "suggested_title": "Why Penguin Dads Can Never Drop Their Egg #Shorts",
+      "unique_angle": "Focus on the extreme physical stakes: if the father drops the egg onto the Antarctic ice for even a few seconds, the embryo freezes instantly, compelling the male to shuffle blindly through -50\u00b0F blizzards and endure two months of starvation without setting it down.",
+      "format": "short",
+      "source_subject": "Emperor penguin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Emperor penguin paternal dedication is currently driving massive viral velocity (over 94,000 views/hour on trending feeds). It provides powerful visual storytelling and an abundance of high-quality wildlife stock footage showcasing fathers shuffling in brutal blizzards while balancing eggs on their feet."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "emperor penguin shuffling forward on ice"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "emperor penguin shuffling forward on ice",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "The Consequence",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "emperor penguin penguin egg blizzard emperor penguin standing"
+      },
+      {
+        "section": 4,
+        "label": "Endurance",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "emperor penguin penguin egg blizzard male emperor penguins"
+      }
+    ],
+    "long_media": []
   }
 ]

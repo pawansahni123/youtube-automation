@@ -536,5 +536,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-13T04:47:25.167523+00:00",
+    "topic": {
+      "chosen_topic": "Emperor penguin fathers incubating a single egg on their feet through Antarctic blizzards for two months without eating",
+      "suggested_title": "Why Penguin Dads Can Never Drop Their Egg #Shorts",
+      "unique_angle": "Focus on the extreme physical stakes: if the father drops the egg onto the Antarctic ice for even a few seconds, the embryo freezes instantly, compelling the male to shuffle blindly through -50\u00b0F blizzards and endure two months of starvation without setting it down.",
+      "format": "short",
+      "source_subject": "Emperor penguin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Emperor penguin paternal dedication is currently driving massive viral velocity (over 94,000 views/hour on trending feeds). It provides powerful visual storytelling and an abundance of high-quality wildlife stock footage showcasing fathers shuffling in brutal blizzards while balancing eggs on their feet."
+    },
+    "short_script": {
+      "title": "Why Penguin Dads Can Never Drop Their Egg #Shorts",
+      "estimated_word_count": 92,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "He cannot drop this egg.",
+          "visual_suggestion": "emperor penguin shuffling forward on ice"
+        },
+        {
+          "label": "Payoff",
+          "narration": "That egg balances on his feet.",
+          "visual_suggestion": "close up of emperor penguin lifting belly feathers showing egg on feet"
+        },
+        {
+          "label": "The Consequence",
+          "narration": "If it touches the bare Antarctic ice for more than two minutes, the chick inside dies. So this emperor penguin father engulfs it with loose skin and feathers, keeping it warm for up to seventy-five days without eating any food.",
+          "visual_suggestion": "emperor penguin standing over egg on ice during snowstorm"
+        },
+        {
+          "label": "Endurance",
+          "narration": "To withstand hundred-twenty-mile-per-hour blizzard winds, incubating males pack into dense huddles and rotate through the warm center. By the time the chick hatches, this fasting father has lost up to forty-four pounds just to keep it off the ice.",
+          "visual_suggestion": "male emperor penguins huddling together in blizzard"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

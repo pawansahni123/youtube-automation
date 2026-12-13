@@ -788,5 +788,59 @@
         "url": "https://en.wikipedia.org/wiki/Bombardier_beetle"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-13T04:46:30.153234+00:00",
+    "topic": {
+      "chosen_topic": "Emperor penguin fathers incubating a single egg on their feet through Antarctic blizzards for two months without eating",
+      "suggested_title": "Why Penguin Dads Can Never Drop Their Egg #Shorts",
+      "unique_angle": "Focus on the extreme physical stakes: if the father drops the egg onto the Antarctic ice for even a few seconds, the embryo freezes instantly, compelling the male to shuffle blindly through -50\u00b0F blizzards and endure two months of starvation without setting it down.",
+      "format": "short",
+      "source_subject": "Emperor penguin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Emperor penguin paternal dedication is currently driving massive viral velocity (over 94,000 views/hour on trending feeds). It provides powerful visual storytelling and an abundance of high-quality wildlife stock footage showcasing fathers shuffling in brutal blizzards while balancing eggs on their feet."
+    },
+    "research": {
+      "core_fact": "A male emperor penguin balances a single egg on the tops of his feet, keeping it covered under loose skin and feathers for over two months.",
+      "source_excerpt": "There he balances it on the tops of his feet, engulfing it with loose skin and feathers for around 65\u201375 days until hatching.",
+      "long_plan": null,
+      "hook_ideas": [
+        "If this penguin drops his egg for two minutes, it freezes instantly.",
+        "This penguin dad cannot let his egg touch the ice even once.",
+        "Beneath this penguin's belly feathers sits an egg balanced on his feet."
+      ],
+      "key_facts": [
+        {
+          "fact": "An emperor penguin egg cannot survive on the bare Antarctic ice for more than one to two minutes.",
+          "why_it_matters": "It explains the extreme life-or-death stakes of every single movement the father makes."
+        },
+        {
+          "fact": "The father balances the egg on his feet for 65 to 75 days without eating any food.",
+          "why_it_matters": "It highlights the sheer physical endurance required to keep the chick alive."
+        },
+        {
+          "fact": "To withstand 120 mile-per-hour winds, incubating males pack into dense huddles and rotate through the warm center.",
+          "why_it_matters": "It reveals the cooperative behavior viewers can see in harsh blizzard footage."
+        }
+      ],
+      "supporting_points": [
+        "The mother penguin carefully passes the egg to the father before heading out to sea to feed.",
+        "If an egg is dropped or cracked during the transfer, the chick inside is lost and the pair departs.",
+        "The male tucks the egg directly against his brood patch, a specialized patch of bare skin that transfers body heat.",
+        "By the time the chick hatches, the fasting father may have lost up to 44 pounds since arriving at the colony."
+      ],
+      "suggested_structure": [
+        "Hook: Show close-up footage of a penguin shuffling carefully, revealing the egg balanced on its feet.",
+        "Payoff: Explain that if the egg touches the frozen ice for even two minutes, the embryo inside will die.",
+        "Explanation: Detail how the father uses his brood patch, endures months without eating, and huddles against blizzard winds to keep it warm.",
+        "Conclusion: Show the hatched chick resting safely on the father's feet as the mother returns."
+      ],
+      "cta_suggestion": "Subscribe for more incredible survival stories from the frozen corners of our planet.",
+      "reference": {
+        "title": "Emperor penguin",
+        "url": "https://en.wikipedia.org/wiki/Emperor_penguin"
+      }
+    }
   }
 ]
