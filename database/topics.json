@@ -1647,5 +1647,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Pangolin content is currently demonstrating strong velocity (6,724 views/hr) alongside big cat predator dynamics (9,890 views/hr). The subject offers abundant, striking wildlife stock footage of lions fruitlessly attempting to penetrate a curled pangolin, providing a distinct mechanical defense topic (keratin plate geometry and shearing edges) that differs cleanly from recent channel topics."
     }
+  },
+  {
+    "timestamp": "2026-12-13T20:08:42.378317+00:00",
+    "candidates_considered": [
+      {
+        "title": "\ud83e\udd23Panda Animal Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "2VG474YOgxc",
+        "views": 612301,
+        "hours_since_published": 32.7,
+        "velocity_score": 18731.28,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Frilled Lizard Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "QBaHrI13PJE",
+        "views": 142687,
+        "hours_since_published": 15.3,
+        "velocity_score": 9304.44,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0b9a\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0bc8\u0b95\u0bcd\u0b95\u0bc1 \u0b95\u0bca\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bae\u0bcd \u0b87\u0ba8\u0bcd\u0ba4 \u0b90\u0bb8\u0bcd \u0b95\u0b9f\u0bcd\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0bc1\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1? \ud83d\ude31\ud83d\udc06 | Leopard Meat Ice Block Mystery!",
+        "channel": "Fact of Raj ",
+        "video_id": "4Co1MdVH1LA",
+        "views": 360083,
+        "hours_since_published": 39.5,
+        "velocity_score": 9115.81,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Boss Bani Jeevansathi Part 2 \ud83d\ude33 Inspiring Story #Shorts #Story #Respect",
+        "channel": "Mr ScreenWala",
+        "video_id": "BMbQEI1HG5g",
+        "views": 261566,
+        "hours_since_published": 32.1,
+        "velocity_score": 8154.38,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "\ud83d\ude31 \u0b0f\u0b24\u0b47 \u0b38\u0b41\u0b30\u0b15\u0b4d\u0b37\u0b3e \u0b25\u0b3e\u0b07 \u0b2c\u0b3f \u0b2a\u0b3e\u0b19\u0b4d\u0b17\u0b4b\u0b32\u0b3f\u0b28\u0b4d \u0b15\u0b3e\u0b39\u0b3f\u0b01\u0b15\u0b3f \u0b2c\u0b3f\u0b2a\u0b26\u0b30\u0b47? | Pangolin Facts in Odia",
+        "channel": "Utkal Animation ",
+        "video_id": "RI7zy1cyfUY",
+        "views": 276428,
+        "hours_since_published": 42.6,
+        "velocity_score": 6496.49,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "She Was 17 With a Baby and $190 a Month\u2014Years Later She Donated $710M to Cancer Research #shorts",
+        "channel": "Reel Spark",
+        "video_id": "95mlOrxIAz4",
+        "views": 157730,
+        "hours_since_published": 26.1,
+        "velocity_score": 6034.35,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "INCREDIBLE ANIMAL TRANSFORMATIONS! From Tiny to Fully Grown \ud83d\udc3e #animals #transformation",
+        "channel": "WildDudeYT",
+        "video_id": "-X7aBgnEki4",
+        "views": 42923,
+        "hours_since_published": 7.1,
+        "velocity_score": 6032.44,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Alicia Silverstone Stars In The True Story Scattered Dreams! | Full Drama Movie",
+        "channel": "Best Drama Movies",
+        "video_id": "SnzQtwi06hY",
+        "views": 190074,
+        "hours_since_published": 33.1,
+        "velocity_score": 5735.28,
+        "matched_keyword": "inspiring true stories"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Archerfish shaping water jets with their tongues to snipe insects off overhanging branches while calculating optical refraction",
+      "suggested_title": "The Fish That Solves Physics to Snipe Bugs #Shorts",
+      "unique_angle": "Focuses on how the archerfish shapes a rifle barrel with its tongue and alters water speed mid-spurt so the trailing water hits the bug at the exact same moment as the front, delivering maximum kinetic impact.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Channel analytics show high audience engagement with aquatic creatures using extreme biomechanics and physics to hunt (such as the pistol shrimp). The archerfish's water-spitting behavior provides distinct, high-impact slow-motion visual action readily available in stock libraries."
+    }
   }
 ]

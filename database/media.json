@@ -725,5 +725,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-13T20:09:45.451464+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish shaping water jets with their tongues to snipe insects off overhanging branches while calculating optical refraction",
+      "suggested_title": "The Fish That Solves Physics to Snipe Bugs #Shorts",
+      "unique_angle": "Focuses on how the archerfish shapes a rifle barrel with its tongue and alters water speed mid-spurt so the trailing water hits the bug at the exact same moment as the front, delivering maximum kinetic impact.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Channel analytics show high audience engagement with aquatic creatures using extreme biomechanics and physics to hunt (such as the pistol shrimp). The archerfish's water-spitting behavior provides distinct, high-impact slow-motion visual action readily available in stock libraries."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "archerfish spitting water stream at bug"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "archerfish spitting water stream at bug",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "archerfish insect mangrove diagram showing mouth"
+      },
+      {
+        "section": 4,
+        "label": "Impact",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "archerfish insect mangrove on overhanging leaf"
+      }
+    ],
+    "long_media": []
   }
 ]

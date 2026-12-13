@@ -659,5 +659,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-13T20:09:25.288724+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish shaping water jets with their tongues to snipe insects off overhanging branches while calculating optical refraction",
+      "suggested_title": "The Fish That Solves Physics to Snipe Bugs #Shorts",
+      "unique_angle": "Focuses on how the archerfish shapes a rifle barrel with its tongue and alters water speed mid-spurt so the trailing water hits the bug at the exact same moment as the front, delivering maximum kinetic impact.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Channel analytics show high audience engagement with aquatic creatures using extreme biomechanics and physics to hunt (such as the pistol shrimp). The archerfish's water-spitting behavior provides distinct, high-impact slow-motion visual action readily available in stock libraries."
+    },
+    "short_script": {
+      "title": "The Archerfish's Liquid Bullet Secret #Shorts",
+      "estimated_word_count": 78,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This fish shoots water bullets.",
+          "visual_suggestion": "archerfish spitting water stream at bug"
+        },
+        {
+          "label": "Payoff",
+          "narration": "The trailing water overtakes the front.",
+          "visual_suggestion": "slow motion close-up of water stream compressing into a blob mid-air before hitting insect"
+        },
+        {
+          "label": "Explanation",
+          "narration": "The archerfish presses its tongue against a groove in the roof of its mouth to form a rifle barrel. Contracting its gill covers forces pressurized water through this narrow oral channel.",
+          "visual_suggestion": "diagram showing archerfish mouth anatomy with tongue pressed against roof groove"
+        },
+        {
+          "label": "Impact",
+          "narration": "By firing the trailing water faster, the stream compresses into a dense slug right before impact. The fish even adjusts this speed differential for distance, delivering maximum kinetic energy to knock heavy bugs off leaves.",
+          "visual_suggestion": "insect on overhanging leaf blasted off branch by concentrated water droplet"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

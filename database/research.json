@@ -945,5 +945,61 @@
         "url": "https://en.wikipedia.org/wiki/Pangolin"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-13T20:09:08.940306+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish shaping water jets with their tongues to snipe insects off overhanging branches while calculating optical refraction",
+      "suggested_title": "The Fish That Solves Physics to Snipe Bugs #Shorts",
+      "unique_angle": "Focuses on how the archerfish shapes a rifle barrel with its tongue and alters water speed mid-spurt so the trailing water hits the bug at the exact same moment as the front, delivering maximum kinetic impact.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Channel analytics show high audience engagement with aquatic creatures using extreme biomechanics and physics to hunt (such as the pistol shrimp). The archerfish's water-spitting behavior provides distinct, high-impact slow-motion visual action readily available in stock libraries."
+    },
+    "research": {
+      "core_fact": "An archerfish fires water so the trailing end moves faster than the front, causing the stream to compress into a dense water slug right before hitting the insect.",
+      "source_excerpt": "This speed differential causes the stream to become a blob directly before impact as the slower leading water is overtaken by the faster trailing water, and it is varied by the fish to account for differences in range.",
+      "long_plan": {
+        "angle": "How do young archerfish master complex optical refraction and distance timing without practicing alone?",
+        "footage_queries": [
+          "archerfish shooting insect on branch",
+          "archerfish school swimming underwater",
+          "archerfish jumping out of water catching bug"
+        ]
+      },
+      "hook_ideas": [
+        "This fish shoots water faster at the back to create a heavy slug.",
+        "Watch how this fish turns a thin stream of water into a bullet.",
+        "This fish manipulates fluid dynamics mid-air to blast bugs off branches."
+      ],
+      "key_facts": [
+        {
+          "fact": "The archerfish presses its tongue against a groove in the roof of its mouth to shape the water stream.",
+          "why_it_matters": "It creates a natural gun barrel inside its mouth to aim pressurized water."
+        },
+        {
+          "fact": "Trailing water moves faster than the leading water, merging into a single concentrated blob at impact.",
+          "why_it_matters": "The stream concentrates its kinetic energy at the exact millisecond of contact instead of splashing harmlessly."
+        }
+      ],
+      "supporting_points": [
+        "Gill cover contractions force water through the narrow oral channel under pressure.",
+        "The fish alters the speed of the trailing water depending on how far away the target is.",
+        "Adjusting the speed differential ensures the water coalesces into a blob exactly where the insect sits, whether near or far.",
+        "This mid-air compression delivers enough kinetic force to knock heavy insects off leaves up to several feet away."
+      ],
+      "suggested_structure": [
+        "Hook: Close-up slow-motion footage showing a water jet miraculously balling up right before striking a bug.",
+        "Payoff: Reveal that the fish purposely fires the back of the water stream faster than the front.",
+        "Explanation: Show the fish's mouth anatomy forming the barrel with its tongue and timing the shot for distance."
+      ],
+      "cta_suggestion": "Subscribe to see more incredible physics tricks hidden in the animal kingdom.",
+      "reference": {
+        "title": "Archerfish",
+        "url": "https://en.wikipedia.org/wiki/Archerfish"
+      }
+    }
   }
 ]
