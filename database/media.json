@@ -680,5 +680,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-13T16:37:10.245366+00:00",
+    "topic": {
+      "chosen_topic": "Pangolin curling into an impenetrable keratin sphere with razor-sharp scale edges that resist apex predator bites",
+      "suggested_title": "Why Lions Can't Crack This Armored Ball #Shorts",
+      "unique_angle": "Focus on the extreme structural durability of overlapping keratin scales against big cat bite forces, showing how lions are reduced to batting the rolled pangolin like a soccer ball while risking sliced paws from razor-sharp scale edges.",
+      "format": "short",
+      "source_subject": "Pangolin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Pangolin content is currently demonstrating strong velocity (6,724 views/hr) alongside big cat predator dynamics (9,890 views/hr). The subject offers abundant, striking wildlife stock footage of lions fruitlessly attempting to penetrate a curled pangolin, providing a distinct mechanical defense topic (keratin plate geometry and shearing edges) that differs cleanly from recent channel topics."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Pangolin curling into a tight ball"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Pangolin curling into a tight ball",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "pangolin lion savanna Close up of"
+      },
+      {
+        "section": 4,
+        "label": "Consequence",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "pangolin lion savanna batting rolled up"
+      }
+    ],
+    "long_media": []
   }
 ]

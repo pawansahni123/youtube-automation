@@ -618,5 +618,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-13T16:36:08.769651+00:00",
+    "topic": {
+      "chosen_topic": "Pangolin curling into an impenetrable keratin sphere with razor-sharp scale edges that resist apex predator bites",
+      "suggested_title": "Why Lions Can't Crack This Armored Ball #Shorts",
+      "unique_angle": "Focus on the extreme structural durability of overlapping keratin scales against big cat bite forces, showing how lions are reduced to batting the rolled pangolin like a soccer ball while risking sliced paws from razor-sharp scale edges.",
+      "format": "short",
+      "source_subject": "Pangolin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Pangolin content is currently demonstrating strong velocity (6,724 views/hr) alongside big cat predator dynamics (9,890 views/hr). The subject offers abundant, striking wildlife stock footage of lions fruitlessly attempting to penetrate a curled pangolin, providing a distinct mechanical defense topic (keratin plate geometry and shearing edges) that differs cleanly from recent channel topics."
+    },
+    "short_script": {
+      "title": "Why Lions Can't Bite Through Pangolin Armor #Shorts",
+      "estimated_word_count": 95,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Lions cannot crush this ball.",
+          "visual_suggestion": "Pangolin curling into a tight ball"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Watch it tuck its face under its tail.",
+          "visual_suggestion": "Slow motion close-up of pangolin tucking head beneath armored tail"
+        },
+        {
+          "label": "Explanation",
+          "narration": "When threatened, the pangolin curls into a tight sphere, shielding its soft belly. Its body is covered in large, overlapping scales made of hardened keratin\u2014the exact same material as claws and fingernails. Because the plates overlap like a pine cone, predator teeth cannot find any gaps to bite through.",
+          "visual_suggestion": "Close-up of overlapping pangolin keratin scales showing pine cone pattern"
+        },
+        {
+          "label": "Consequence",
+          "narration": "Even worse for attacking predators, the outer scale edges are genuinely razor-sharp. Biting lions risk getting their mouths and paws sliced by the rigid plates, unable to break the seal.",
+          "visual_suggestion": "Lion batting rolled-up pangolin and pulling paw away"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
