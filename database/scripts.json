@@ -897,5 +897,46 @@
         "honey badger facing off spotted hyena"
       ]
     }
+  },
+  {
+    "timestamp": "2026-12-14T23:04:15.961772+00:00",
+    "topic": {
+      "chosen_topic": "Frill-necked lizard flaring its cartilage-supported neck frill and sprinting bipedally to intimidate predators",
+      "suggested_title": "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts",
+      "unique_angle": "Explain the mechanical trigger behind the bluff: how dropping its lower jaw levers the hyoid bones to snap its pleated neck frill open like an umbrella while it shifts into a high-speed bipedal sprint.",
+      "format": "short",
+      "source_subject": "Frill-necked lizard",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Frilled lizard content is actively trending with high velocity. The bipedal sprint and sudden umbrella-like frill deployment offer an instantly recognizable visual hook with abundant slow-motion stock footage. It introduces a defensive bluffing biomechanism distinct from recently covered topics like insect chemical blasts or physical armor."
+    },
+    "short_script": {
+      "title": "Why This Lizard Runs on Two Legs Like a Dinosaur",
+      "estimated_word_count": 75,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Watch this lizard's neck explode.",
+          "visual_suggestion": "Frill-necked lizard opening mouth and flaring neck frill"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Dropping its jaw mechanically levers the frill open.",
+          "visual_suggestion": "Extreme close-up slow-motion replay of frill-necked lizard dropping lower jaw as frill spreads"
+        },
+        {
+          "label": "Mechanism",
+          "narration": "The frill has no muscles of its own. When the lizard gapes its mouth, the lower jaw levers rod-like hyoid bones and Grey's cartilage by the skull, thrusting the pleats outward like an umbrella.",
+          "visual_suggestion": "Diagram highlight over frill-necked lizard skull showing hyoid bones and cartilage hinge moving with jaw"
+        },
+        {
+          "label": "Consequence",
+          "narration": "Then it sprints on two legs, tilting its head back behind its tail base for balance. Close the jaw, and the frill folds back like a cape.",
+          "visual_suggestion": "Frill-necked lizard running bipedally across sand with head tilted back then closing mouth"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

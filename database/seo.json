@@ -853,5 +853,61 @@
       ]
     },
     "script_timestamp": "2026-12-14T18:11:11.304244+00:00"
+  },
+  {
+    "timestamp": "2026-12-14T23:06:41.281835+00:00",
+    "topic": {
+      "chosen_topic": "Frill-necked lizard flaring its cartilage-supported neck frill and sprinting bipedally to intimidate predators",
+      "suggested_title": "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts",
+      "unique_angle": "Explain the mechanical trigger behind the bluff: how dropping its lower jaw levers the hyoid bones to snap its pleated neck frill open like an umbrella while it shifts into a high-speed bipedal sprint.",
+      "format": "short",
+      "source_subject": "Frill-necked lizard",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Frilled lizard content is actively trending with high velocity. The bipedal sprint and sudden umbrella-like frill deployment offer an instantly recognizable visual hook with abundant slow-motion stock footage. It introduces a defensive bluffing biomechanism distinct from recently covered topics like insect chemical blasts or physical armor."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "Why This Lizard Runs on Two Legs Like a Dinosaur",
+          "why": "Leverages dinosaur curiosity and visual intrigue to drive high click-through rates while accurately framing the lizard's bipedal locomotion."
+        },
+        {
+          "title": "How the Frilled Lizard 'Explodes' Its Neck Like an Umbrella",
+          "why": "Focuses on the visual biomechanical trigger, creating strong curiosity about how the neck mechanism physically operates."
+        },
+        {
+          "title": "The Mechanical Secret Behind the Frill-Necked Lizard's Sprint",
+          "why": "Appeals to science, nature, and biology enthusiasts searching for real animal biomechanics explanations."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "At first glance, it looks like a miniature dinosaur sprinting across the Australian outback. But the frill-necked lizard's famous defense display is actually pure biomechanical engineering rather than muscular strength.\n\nThe frill itself contains no active muscles. Instead, when the lizard gapes its mouth in self-defense, the dropping lower jaw mechanically levers rod-like hyoid bones and Grey's cartilage against the skull, instantly popping the folded skin outward like an umbrella. To escape threats, the lizard shifts into a high-speed bipedal sprint, tilting its head back over the base of its tail for counterbalanced stability.\n\nSubscribe for more fascinating breakdowns of nature's strangest animal adaptations, biomechanics, and survival strategies!\n\n#FrilledLizard #Reptiles #AnimalBiomechanics #Wildlife #NatureFacts #Lizards",
+      "tags": [
+        "frilled lizard",
+        "frill-necked lizard",
+        "frilled lizard running",
+        "lizard running on two legs",
+        "bipedal lizard",
+        "lizard runs like a dinosaur",
+        "chlamydosaurus kingii",
+        "animal biomechanics",
+        "frilled neck lizard umbrella",
+        "australian wildlife",
+        "reptile defense mechanisms",
+        "hyoid bone lizard",
+        "how lizards run on two legs",
+        "nature facts",
+        "animal anatomy",
+        "weird animals"
+      ],
+      "hashtags": [
+        "#FrilledLizard",
+        "#Reptiles",
+        "#AnimalScience",
+        "#NatureFacts"
+      ]
+    },
+    "script_timestamp": "2026-12-14T23:04:15.961772+00:00"
   }
 ]

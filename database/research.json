@@ -1153,5 +1153,51 @@
         "url": "https://en.wikipedia.org/wiki/Honey_badger"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-14T23:03:42.222057+00:00",
+    "topic": {
+      "chosen_topic": "Frill-necked lizard flaring its cartilage-supported neck frill and sprinting bipedally to intimidate predators",
+      "suggested_title": "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts",
+      "unique_angle": "Explain the mechanical trigger behind the bluff: how dropping its lower jaw levers the hyoid bones to snap its pleated neck frill open like an umbrella while it shifts into a high-speed bipedal sprint.",
+      "format": "short",
+      "source_subject": "Frill-necked lizard",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Frilled lizard content is actively trending with high velocity. The bipedal sprint and sudden umbrella-like frill deployment offer an instantly recognizable visual hook with abundant slow-motion stock footage. It introduces a defensive bluffing biomechanism distinct from recently covered topics like insect chemical blasts or physical armor."
+    },
+    "research": {
+      "core_fact": "The frill snaps open mechanically when the lizard drops its lower jaw, levering the hyoid bones and Grey's cartilage like an umbrella.",
+      "source_excerpt": "The frill is supported by rod-like hyoid bones, and is spread out by movements of these bones, the lower jaw and Grey's cartilage.",
+      "long_plan": null,
+      "hook_ideas": [
+        "Watch this lizard's neck explode like an umbrella when it opens its mouth.",
+        "It runs on two legs like a dinosaur\u2014but the frill is the real secret.",
+        "One jaw drop. One mechanical snap. The ultimate bluff revealed."
+      ],
+      "key_facts": [
+        {
+          "fact": "The frill deploys automatically when the lizard gapes its mouth because the lower jaw mechanically levers the hyoid bones and Grey's cartilage.",
+          "why_it_matters": "Viewers can see the cause-and-effect in real time\u2014no muscles in the frill itself, just pure mechanical linkage."
+        }
+      ],
+      "supporting_points": [
+        "The frill has no muscles of its own\u2014it's purely a passive structure deployed by jaw movement.",
+        "Grey's cartilage connects the top of the frill to the skull near the ear openings, acting as a hinge.",
+        "When fleeing, the lizard tilts its head back so far it aligns behind the tail base for bipedal balance.",
+        "The gaping mouth serves double duty: triggering the frill and making the threat display more intimidating.",
+        "The pleated frill folds like a cape against the body when the jaw closes, resetting instantly."
+      ],
+      "suggested_structure": [
+        "Hook: Close-up of lizard gaping mouth \u2192 frill snapping open like an umbrella",
+        "Payoff: Reveal the mechanical linkage\u2014jaw drop levers hyoid bones via Grey's cartilage",
+        "Explanation: Show bipedal sprint with head tilted back, explaining balance mechanism"
+      ],
+      "cta_suggestion": "Subscribe for more animal mechanics broken down in 60 seconds.",
+      "reference": {
+        "title": "Frilled lizard",
+        "url": "https://en.wikipedia.org/wiki/Frilled_lizard"
+      }
+    }
   }
 ]

@@ -991,5 +991,50 @@
         "query": "honey badger cobra snake From impenetrable outer"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-14T23:04:51.760288+00:00",
+    "topic": {
+      "chosen_topic": "Frill-necked lizard flaring its cartilage-supported neck frill and sprinting bipedally to intimidate predators",
+      "suggested_title": "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts",
+      "unique_angle": "Explain the mechanical trigger behind the bluff: how dropping its lower jaw levers the hyoid bones to snap its pleated neck frill open like an umbrella while it shifts into a high-speed bipedal sprint.",
+      "format": "short",
+      "source_subject": "Frill-necked lizard",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Frilled lizard content is actively trending with high velocity. The bipedal sprint and sudden umbrella-like frill deployment offer an instantly recognizable visual hook with abundant slow-motion stock footage. It introduces a defensive bluffing biomechanism distinct from recently covered topics like insect chemical blasts or physical armor."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Frill necked lizard opening mouth and"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Frill necked lizard opening mouth and",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Mechanism",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "frill-necked lizard lizard Australian outback Diagram highlight over"
+      },
+      {
+        "section": 4,
+        "label": "Consequence",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "frill-necked lizard lizard Australian outback Frill necked running"
+      }
+    ],
+    "long_media": []
   }
 ]
