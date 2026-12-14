@@ -815,5 +815,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-14T05:14:04.819993+00:00",
+    "topic": {
+      "chosen_topic": "Horned lizard shooting targeted streams of foul-tasting blood from its eye sockets to deter canine predators",
+      "suggested_title": "Why This Lizard Shoots Blood From Its Eyes #Shorts",
+      "unique_angle": "Highlight the extreme cardiovascular mechanism: the horned lizard restricts blood leaving its head to violently spike sinus pressure until eyelid capillaries burst, launching a foul chemical jet up to five feet straight into a predator's mouth.",
+      "format": "short",
+      "source_subject": "Horned lizard",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Taps into strong viewer demand for bizarre wildlife defense adaptations seen in top-velocity animal shorts. It features an instantly gripping, visually documented physiological mechanism (autohaemorrhaging) entirely distinct from our recently covered topics."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "horned lizard squirting blood from eye"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "horned lizard squirting blood from eye",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Mechanism",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "horned lizard coyote desert horned lizard head"
+      },
+      {
+        "section": 4,
+        "label": "Chemical Defense",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "horned lizard coyote desert backing away from"
+      }
+    ],
+    "long_media": []
   }
 ]
