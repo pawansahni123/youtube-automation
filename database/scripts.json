@@ -700,5 +700,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-14T03:56:17.395379+00:00",
+    "topic": {
+      "chosen_topic": "Fire ants interlocking their bodies into an unsinkable waterproof living raft to survive flash floods",
+      "suggested_title": "Why You Can't Sink a Fire Ant Raft #Shorts",
+      "unique_angle": "Individual fire ants sink and drown alone, but during floods, thousands weave their claws and mandibles together to form a living hydrophobic fabric that traps a layer of air bubbles beneath them\u2014making the raft impossible to submerge even when forced underwater.",
+      "format": "short",
+      "source_subject": "Fire ant",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Capitalizes on the high viral velocity currently surrounding fire ant behavior (over 12,700 views/hr on competing Shorts), while shifting focus to a captivating biomechanical marvel with abundant macro stock video of the ants interlocking and repelling water."
+    },
+    "short_script": {
+      "title": "Why You Can't Sink a Fire Ant Raft #Shorts",
+      "estimated_word_count": 73,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This floating clump is alive.",
+          "visual_suggestion": "fire ants forming raft on water"
+        },
+        {
+          "label": "Payoff",
+          "narration": "It is 100,000 fire ants.",
+          "visual_suggestion": "close up of fire ants interlocked together in water"
+        },
+        {
+          "label": "Explanation",
+          "narration": "When flash floods submerge their mounds, colonies evacuate at once. Up to 100,000 individuals clump together on the surface, creating a buoyant living raft that drifts until it hits dry ground.",
+          "visual_suggestion": "fire ant raft drifting across floodwater"
+        },
+        {
+          "label": "Survival Detail",
+          "narration": "Seen across Texas during Hurricane Harvey, these rafts survive rough water because the ants actively sense changes in fluid flow and alter their behavior to keep the raft stable.",
+          "visual_suggestion": "fire ant raft flexing and adjusting in flowing water current"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

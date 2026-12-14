@@ -1001,5 +1001,54 @@
         "url": "https://en.wikipedia.org/wiki/Archerfish"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-14T03:55:39.358493+00:00",
+    "topic": {
+      "chosen_topic": "Fire ants interlocking their bodies into an unsinkable waterproof living raft to survive flash floods",
+      "suggested_title": "Why You Can't Sink a Fire Ant Raft #Shorts",
+      "unique_angle": "Individual fire ants sink and drown alone, but during floods, thousands weave their claws and mandibles together to form a living hydrophobic fabric that traps a layer of air bubbles beneath them\u2014making the raft impossible to submerge even when forced underwater.",
+      "format": "short",
+      "source_subject": "Fire ant",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Capitalizes on the high viral velocity currently surrounding fire ant behavior (over 12,700 views/hr on competing Shorts), while shifting focus to a captivating biomechanical marvel with abundant macro stock video of the ants interlocking and repelling water."
+    },
+    "research": {
+      "core_fact": "During floods, fire ants assemble into massive floating rafts of up to 100,000 individuals to survive on the water's surface.",
+      "source_excerpt": "During Hurricane Harvey in Texas in 2017, clumps of fire ants, known as rafts, were seen clumped together on the surface of the water.",
+      "long_plan": null,
+      "hook_ideas": [
+        "That floating brown mat in floodwater is actually 100,000 stinging fire ants.",
+        "During massive floods, fire ants link together into living, floating rafts.",
+        "If you spot this floating clump during a flood, stay far away."
+      ],
+      "key_facts": [
+        {
+          "fact": "A single floating fire ant raft can contain as many as 100,000 living ants.",
+          "why_it_matters": "The massive scale instantly turns a normal flood scene into a dramatic survival spectacle."
+        },
+        {
+          "fact": "The ants actively sense changes in fluid flow and alter their behavior to keep the raft stable.",
+          "why_it_matters": "It reveals that the raft is a responsive, dynamic collective rather than passive floating debris."
+        }
+      ],
+      "supporting_points": [
+        "Flash floods frequently submerge fire ant mounds, forcing the entire colony to evacuate at once.",
+        "The ants clump together on the surface of the water to create a buoyant, temporary structure.",
+        "This living mass drifts on open water until it encounters dry ground or a new permanent home.",
+        "By continuously adjusting to currents and water movement, the clump preserves its stability without breaking apart."
+      ],
+      "suggested_structure": [
+        "Hook: Close-up footage of a mysterious, writhing brown patch drifting in floodwater.",
+        "Payoff: Reveal the mass is a floating raft of up to 100,000 venomous fire ants.",
+        "Explanation: Explain how they clump together and dynamically adjust their behavior to survive rough water flow."
+      ],
+      "cta_suggestion": "Subscribe to explore more bizarre survival tactics found in nature.",
+      "reference": {
+        "title": "Fire ant",
+        "url": "https://en.wikipedia.org/wiki/Fire_ant"
+      }
+    }
   }
 ]

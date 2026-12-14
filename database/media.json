@@ -770,5 +770,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-14T03:57:05.357196+00:00",
+    "topic": {
+      "chosen_topic": "Fire ants interlocking their bodies into an unsinkable waterproof living raft to survive flash floods",
+      "suggested_title": "Why You Can't Sink a Fire Ant Raft #Shorts",
+      "unique_angle": "Individual fire ants sink and drown alone, but during floods, thousands weave their claws and mandibles together to form a living hydrophobic fabric that traps a layer of air bubbles beneath them\u2014making the raft impossible to submerge even when forced underwater.",
+      "format": "short",
+      "source_subject": "Fire ant",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Capitalizes on the high viral velocity currently surrounding fire ant behavior (over 12,700 views/hr on competing Shorts), while shifting focus to a captivating biomechanical marvel with abundant macro stock video of the ants interlocking and repelling water."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "fire ants forming raft on water"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "fire ants forming raft on water",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "fire ant ant raft floodwater fire ant raft"
+      },
+      {
+        "section": 4,
+        "label": "Survival Detail",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "fire ant ant raft floodwater fire ant raft"
+      }
+    ],
+    "long_media": []
   }
 ]
