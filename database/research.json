@@ -1101,5 +1101,57 @@
         "url": "https://en.wikipedia.org/wiki/Horned_lizard"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-14T17:53:07.404315+00:00",
+    "topic": {
+      "chosen_topic": "Honey badger's physiological resistance to venomous snakebites and resulting venom-induced coma recovery",
+      "suggested_title": "Why Honey Badgers Just 'Nap' After a Lethal Snake Bite #Shorts",
+      "unique_angle": "Focus on the specific cellular adaptation\u2014mutated nicotinic acetylcholine receptors\u2014that prevents cobra neurotoxins from binding, causing a bitten honey badger to simply slip into a 2-hour 'venom coma' before waking up completely unharmed to finish eating its attacker.",
+      "format": "short",
+      "source_subject": "Honey badger",
+      "related_short_title": "Secretarybird's 15ms Snake Stomp: 5x Body Weight Force in Slow Motion #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Honey badgers are currently generating viral velocity in wildlife shorts, and your audience previously responded strongly to predator adaptations against deadly snakes (Secretarybird stomp). This topic highlights a startling, visually verifiable biological mechanism (passing out from a bite, then reviving unharmed) that has abundant documentary footage and instantly hooks viewer curiosity."
+    },
+    "research": {
+      "core_fact": "A honey badger's skin is so tough that animal bites, bee stings, and porcupine quills rarely penetrate it.",
+      "source_excerpt": "Bee stings, porcupine quills, and animal bites rarely penetrate their skin.",
+      "long_plan": {
+        "angle": "How do honey badgers excavate hard ground fast enough to escape or shelter from larger predators?",
+        "footage_queries": [
+          "honey badger digging tunnel hard dirt",
+          "honey badger emerging from underground burrow",
+          "honey badger facing off spotted hyena"
+        ]
+      },
+      "hook_ideas": [
+        "Animal teeth and porcupine quills can barely pierce a honey badger's skin.",
+        "Why attacking a honey badger almost never pierces its outer hide.",
+        "A honey badger's natural armor can stop bites, stings, and quills cold."
+      ],
+      "key_facts": [
+        {
+          "fact": "Bites from predators, bee stings, and sharp porcupine quills rarely break through a honey badger's skin.",
+          "why_it_matters": "It explains visually why the animal can shrug off direct attacks from formidable rivals."
+        }
+      ],
+      "supporting_points": [
+        "This dense, puncture-resistant skin acts as natural body armor during fights.",
+        "Because bites rarely penetrate, badgers can confront animals much larger than themselves.",
+        "Their physical toughness allows them to actively repel top predators like lions and hyenas.",
+        "Even when attacked at close range, the hide prevents venomous stings and sharp quills from inflicting deep damage."
+      ],
+      "suggested_structure": [
+        "Hook: Reveal that teeth and porcupine quills rarely penetrate a honey badger's skin.",
+        "Payoff: Show footage of a badger shrugging off bites and aggressive attacks without punctures.",
+        "Explanation: Connect this armor-like hide to how it routinely repels predators as large as lions and hyenas."
+      ],
+      "cta_suggestion": "Subscribe for more incredible wild animal defense mechanisms.",
+      "reference": {
+        "title": "Honey badger",
+        "url": "https://en.wikipedia.org/wiki/Honey_badger"
+      }
+    }
   }
 ]

@@ -860,5 +860,136 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-14T17:58:01.479671+00:00",
+    "topic": {
+      "chosen_topic": "Honey badger's physiological resistance to venomous snakebites and resulting venom-induced coma recovery",
+      "suggested_title": "Why Honey Badgers Just 'Nap' After a Lethal Snake Bite #Shorts",
+      "unique_angle": "Focus on the specific cellular adaptation\u2014mutated nicotinic acetylcholine receptors\u2014that prevents cobra neurotoxins from binding, causing a bitten honey badger to simply slip into a 2-hour 'venom coma' before waking up completely unharmed to finish eating its attacker.",
+      "format": "short",
+      "source_subject": "Honey badger",
+      "related_short_title": "Secretarybird's 15ms Snake Stomp: 5x Body Weight Force in Slow Motion #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Honey badgers are currently generating viral velocity in wildlife shorts, and your audience previously responded strongly to predator adaptations against deadly snakes (Secretarybird stomp). This topic highlights a startling, visually verifiable biological mechanism (passing out from a bite, then reviving unharmed) that has abundant documentary footage and instantly hooks viewer curiosity."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "honey badger fighting a porcupine"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "honey badger fighting a porcupine",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "honey badger cobra African savanna honey badger confronting"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "honey badger cobra African savanna honey badger standing"
+      }
+    ],
+    "long_media": []
+  },
+  {
+    "timestamp": "2026-12-14T18:13:15.416081+00:00",
+    "topic": {
+      "chosen_topic": "Honey badger's physiological resistance to venomous snakebites and resulting venom-induced coma recovery",
+      "suggested_title": "Why Honey Badgers Just 'Nap' After a Lethal Snake Bite #Shorts",
+      "unique_angle": "Focus on the specific cellular adaptation\u2014mutated nicotinic acetylcholine receptors\u2014that prevents cobra neurotoxins from binding, causing a bitten honey badger to simply slip into a 2-hour 'venom coma' before waking up completely unharmed to finish eating its attacker.",
+      "format": "short",
+      "source_subject": "Honey badger",
+      "related_short_title": "Secretarybird's 15ms Snake Stomp: 5x Body Weight Force in Slow Motion #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Honey badgers are currently generating viral velocity in wildlife shorts, and your audience previously responded strongly to predator adaptations against deadly snakes (Secretarybird stomp). This topic highlights a startling, visually verifiable biological mechanism (passing out from a bite, then reviving unharmed) that has abundant documentary footage and instantly hooks viewer curiosity."
+    },
+    "short_media": [],
+    "long_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/long/section_01.mp4",
+        "query": "honey badger digging tunnel hard dirt"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/long/section_02.mp4",
+        "query": "honey badger emerging from underground burrow"
+      },
+      {
+        "section": 3,
+        "label": "The Living Shield",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/long/section_03.mp4",
+        "query": "honey badger facing off spotted hyena"
+      },
+      {
+        "section": 4,
+        "label": "Clashing With Apex Rivals",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/long/section_04.mp4",
+        "query": "honey badger cobra snake honey badger facing"
+      },
+      {
+        "section": 5,
+        "label": "When Fangs Strike Home",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/long/section_05.mp4",
+        "query": "honey badger cobra snake 3D medical animation"
+      },
+      {
+        "section": 6,
+        "label": "The Cellular Lock",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/long/section_06.mp4",
+        "query": "honey badger cobra snake Animated 3D molecular"
+      },
+      {
+        "section": 7,
+        "label": "The Two-Hour Coma",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/long/section_07.mp4",
+        "query": "honey badger cobra snake Split screen comparison"
+      },
+      {
+        "section": 8,
+        "label": "The Subterranean Escape Engine",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/long/section_08.mp4",
+        "query": "honey badger cobra snake honey badger digging"
+      },
+      {
+        "section": 9,
+        "label": "Digging Under Pressure",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/long/section_09.mp4",
+        "query": "honey badger cobra snake honey badger emerging"
+      },
+      {
+        "section": 10,
+        "label": "The Ultimate Survivor",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/long/section_10.mp4",
+        "query": "honey badger cobra snake From impenetrable outer"
+      }
+    ]
   }
 ]

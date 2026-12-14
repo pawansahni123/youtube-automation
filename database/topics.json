@@ -1908,5 +1908,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Taps into strong viewer demand for bizarre wildlife defense adaptations seen in top-velocity animal shorts. It features an instantly gripping, visually documented physiological mechanism (autohaemorrhaging) entirely distinct from our recently covered topics."
     }
+  },
+  {
+    "timestamp": "2026-12-14T17:52:44.513125+00:00",
+    "candidates_considered": [
+      {
+        "title": "Animals That Went EXTINCT and You Won\u2019t Believe They Existed! \ud83d\ude31\ud83e\udda4\ud83c\udf0d\u2026 part 3",
+        "channel": "Pet world ",
+        "video_id": "EA6iMC4G4Rk",
+        "views": 578900,
+        "hours_since_published": 29.6,
+        "velocity_score": 19590.12,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23ChinChilla Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "zcBT0yByLNA",
+        "views": 119791,
+        "hours_since_published": 6.2,
+        "velocity_score": 19412.28,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Indri Lemurs Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "Ia7PqAMn12E",
+        "views": 136720,
+        "hours_since_published": 12.8,
+        "velocity_score": 10671.25,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "This Honey Badger Has NO FEAR! \ud83d\ude31\ud83e\udda1#HoneyBadger #Stoffel #Wildlife #AnimalFacts",
+        "channel": "mania",
+        "video_id": "mGtbN9h95Ec",
+        "views": 239459,
+        "hours_since_published": 28.9,
+        "velocity_score": 8293.02,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "21 \u0910\u0938\u0947 \u0905\u0938\u0932\u0940 \u0935\u093f\u091c\u094d\u091e\u093e\u0928 \u0915\u0947 \u092a\u094d\u0930\u092f\u094b\u0917, \u091c\u093f\u0928\u094d\u0939\u0947\u0902 \u0926\u0947\u0916\u0915\u0930 \u0939\u094b\u0936 \u0909\u0921\u093c \u091c\u093e\u090f\u0902\u0917\u0947! \ud83d\ude31 #Shorts #ScienceExperiments #facts",
+        "channel": "Meanwhile Facts",
+        "video_id": "bDP3QIrfGDQ",
+        "views": 244770,
+        "hours_since_published": 30.6,
+        "velocity_score": 7989.1,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "How Does an Elephant Give Birth?\ud83d\ude44\ud83d\udc18#short #facts #shortsfeed #elephant #animals #new",
+        "channel": "Unique Fact Official",
+        "video_id": "ddtsHHYLzNg",
+        "views": 83072,
+        "hours_since_published": 16.9,
+        "velocity_score": 4927.39,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Frilled Lizard Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "QBaHrI13PJE",
+        "views": 170624,
+        "hours_since_published": 37.1,
+        "velocity_score": 4604.3,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "She Was 17 With a Baby and $190 a Month\u2014Years Later She Donated $710M to Cancer Research #shorts",
+        "channel": "Reel Spark",
+        "video_id": "95mlOrxIAz4",
+        "views": 176749,
+        "hours_since_published": 47.9,
+        "velocity_score": 3692.98,
+        "matched_keyword": "inspiring true stories"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Honey badger's physiological resistance to venomous snakebites and resulting venom-induced coma recovery",
+      "suggested_title": "Why Honey Badgers Just 'Nap' After a Lethal Snake Bite #Shorts",
+      "unique_angle": "Focus on the specific cellular adaptation\u2014mutated nicotinic acetylcholine receptors\u2014that prevents cobra neurotoxins from binding, causing a bitten honey badger to simply slip into a 2-hour 'venom coma' before waking up completely unharmed to finish eating its attacker.",
+      "format": "short",
+      "source_subject": "Honey badger",
+      "related_short_title": "Secretarybird's 15ms Snake Stomp: 5x Body Weight Force in Slow Motion #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Honey badgers are currently generating viral velocity in wildlife shorts, and your audience previously responded strongly to predator adaptations against deadly snakes (Secretarybird stomp). This topic highlights a startling, visually verifiable biological mechanism (passing out from a bite, then reviving unharmed) that has abundant documentary footage and instantly hooks viewer curiosity."
+    }
   }
 ]
