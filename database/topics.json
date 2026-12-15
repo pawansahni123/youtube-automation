@@ -2169,5 +2169,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "This picks a distinct wildlife action\u2014mantis shrimp using rapid club-like strikes to create cavitation bubbles and stun prey\u2014outside the recently covered topics and matching the trending animal-fact interest."
     }
+  },
+  {
+    "timestamp": "2026-12-15T11:39:45.400227+00:00",
+    "candidates_considered": [
+      {
+        "title": "\ud83e\udd23Ostrich Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "ll--5WDo3H0",
+        "views": 150218,
+        "hours_since_published": 8.7,
+        "velocity_score": 17275.95,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23ChinChilla Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "zcBT0yByLNA",
+        "views": 329003,
+        "hours_since_published": 23.9,
+        "velocity_score": 13772.26,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Animals That Went EXTINCT and You Won\u2019t Believe They Existed! \ud83d\ude31\ud83e\udda4\ud83c\udf0d\u2026 part 3",
+        "channel": "Pet world ",
+        "video_id": "EA6iMC4G4Rk",
+        "views": 598696,
+        "hours_since_published": 47.3,
+        "velocity_score": 12665.84,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Indri Lemurs Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "Ia7PqAMn12E",
+        "views": 188949,
+        "hours_since_published": 30.5,
+        "velocity_score": 6188.98,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "This Honey Badger Has NO FEAR! \ud83d\ude31\ud83e\udda1#HoneyBadger #Stoffel #Wildlife #AnimalFacts",
+        "channel": "mania",
+        "video_id": "mGtbN9h95Ec",
+        "views": 247676,
+        "hours_since_published": 46.6,
+        "velocity_score": 5315.77,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Pluto Got Fired! \ud83d\udc80 #shorts #facts #fun #entertainment",
+        "channel": "Kathakaar",
+        "video_id": "OlkCQvsY16Y",
+        "views": 27311,
+        "hours_since_published": 5.6,
+        "velocity_score": 4898.45,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "\ud83d\udc04 \u0c06\u0c35\u0c41 \u0c17\u0c3f\u0c1f\u0c4d\u0c1f\u0c32\u0c4b \u0c30\u0c3e\u0c2f\u0c3f \u0c07\u0c30\u0c41\u0c15\u0c4d\u0c15\u0c41\u0c02\u0c1f\u0c47 \u0c0f\u0c2e\u0c35\u0c41\u0c24\u0c41\u0c02\u0c26\u0c3f? \ud83d\ude31 #facts #shorts #fyp #amazing",
+        "channel": "ANOSH NIKHIL ",
+        "video_id": "QSD-TqY03Xo",
+        "views": 78409,
+        "hours_since_published": 22.3,
+        "velocity_score": 3512.26,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "How Does an Elephant Give Birth?\ud83d\ude44\ud83d\udc18#short #facts #shortsfeed #elephant #animals #new",
+        "channel": "Unique Fact Official",
+        "video_id": "ddtsHHYLzNg",
+        "views": 115108,
+        "hours_since_published": 34.6,
+        "velocity_score": 3329.02,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Peacock spider's elaborate mating dance with vibrant fan display and precise leg waving to avoid cannibalism",
+      "suggested_title": "This Tiny Spider Dances for Its Life (And It's Mesmerizing) #Shorts",
+      "unique_angle": "Focus on the male's high-stakes performance: one wrong move means becoming dinner, but the rainbow fan and rhythmic waves are a marvel of evolutionary choreography.",
+      "format": "short",
+      "source_subject": "Peacock spider",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending data shows exceptional velocity for animal fact shorts (ostrich, honey badger, extinct animals). Our channel's top-performing recent shorts feature extreme, mechanism-driven behaviors in small creatures (pistol shrimp, kangaroo rat, secretarybird). The peacock spider's dance is a visually spectacular, single observable action with abundant high-quality stock footage, perfectly matching the 'tiny but extreme' pattern that drives high retention and shares in this niche."
+    }
   }
 ]

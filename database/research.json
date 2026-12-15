@@ -1252,5 +1252,67 @@
         "url": "https://en.wikipedia.org/wiki/Mantis_shrimp"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-15T11:44:49.920066+00:00",
+    "topic": {
+      "chosen_topic": "Peacock spider's elaborate mating dance with vibrant fan display and precise leg waving to avoid cannibalism",
+      "suggested_title": "This Tiny Spider Dances for Its Life (And It's Mesmerizing) #Shorts",
+      "unique_angle": "Focus on the male's high-stakes performance: one wrong move means becoming dinner, but the rainbow fan and rhythmic waves are a marvel of evolutionary choreography.",
+      "format": "short",
+      "source_subject": "Peacock spider",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending data shows exceptional velocity for animal fact shorts (ostrich, honey badger, extinct animals). Our channel's top-performing recent shorts feature extreme, mechanism-driven behaviors in small creatures (pistol shrimp, kangaroo rat, secretarybird). The peacock spider's dance is a visually spectacular, single observable action with abundant high-quality stock footage, perfectly matching the 'tiny but extreme' pattern that drives high retention and shares in this niche."
+    },
+    "research": {
+      "core_fact": "Male peacock spiders raise and wave a colorful abdominal fan while rhythmically waving their long third legs in a courtship dance, but unreceptive females often attack, kill, and eat them.",
+      "source_excerpt": "If the male continues his dance when the female is not interested, she often attempts to attack, kill, and feed on him; she may also do this after mating (sexual cannibalism).",
+      "long_plan": {
+        "angle": "How do peacock spiders produce their brilliant colors and why does the female's verdict decide between mating and becoming a meal?",
+        "footage_queries": [
+          "peacock spider male courtship dance abdominal fan display",
+          "peacock spider male third leg waving courtship",
+          "peacock spider female attacking male cannibalism"
+        ]
+      },
+      "hook_ideas": [
+        "This spider dances for his life \u2014 one mistake and he's dinner.",
+        "Watch a peacock spider's rainbow fan dance \u2014 or become lunch.",
+        "Tiny dancer, deadly stakes: the spider who must impress or die."
+      ],
+      "key_facts": [
+        {
+          "fact": "Males raise and wave a vibrant abdominal fan combining pigment-based reds and nanostructure blues that never fade.",
+          "why_it_matters": "It's one of nature's most complex visual displays packed into a 4mm body."
+        },
+        {
+          "fact": "They simultaneously wave elongated third legs in precise rhythmic patterns visible to the female's tetrachromat vision.",
+          "why_it_matters": "The coordination of fan and leg waves is a marvel of evolutionary choreography."
+        },
+        {
+          "fact": "Unimpressed females attack, kill, and eat the male \u2014 even after mating occurs.",
+          "why_it_matters": "Sexual cannibalism makes every performance literally life-or-death."
+        }
+      ],
+      "supporting_points": [
+        "The abdominal fan uses both barbed pigment scales and unique convex nanostructured scales that amplify blue reflection.",
+        "A flexible pedicel lets males raise, flatten, and wave the fan side-to-side to maximize iridescence.",
+        "Females signal unreceptivity, causing males to stop dancing and avoid attracting predators.",
+        "Some species wave first legs, display decorated spinnerets, or flash bright blue faces instead of abdominal fans.",
+        "Jumping spiders see ultraviolet, blue, green, and red \u2014 perceiving display details invisible to humans.",
+        "The dance includes vibratory signals transmitted through the substrate beyond human perception."
+      ],
+      "suggested_structure": [
+        "Hook: This spider dances for his life \u2014 one mistake and he's dinner.",
+        "Payoff: Real footage of male raising rainbow fan and waving legs in precise rhythm.",
+        "Explanation: Pigments plus nanostructures create the colors; tetrachromat vision judges the performance; female choice drives this evolutionary arms race."
+      ],
+      "cta_suggestion": "Subscribe for more nature's tiniest spectacles!",
+      "reference": {
+        "title": "Maratus",
+        "url": "https://en.wikipedia.org/wiki/Maratus"
+      }
+    }
   }
 ]

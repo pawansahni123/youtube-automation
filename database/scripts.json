@@ -979,5 +979,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-15T11:47:11.337133+00:00",
+    "topic": {
+      "chosen_topic": "Peacock spider's elaborate mating dance with vibrant fan display and precise leg waving to avoid cannibalism",
+      "suggested_title": "This Tiny Spider Dances for Its Life (And It's Mesmerizing) #Shorts",
+      "unique_angle": "Focus on the male's high-stakes performance: one wrong move means becoming dinner, but the rainbow fan and rhythmic waves are a marvel of evolutionary choreography.",
+      "format": "short",
+      "source_subject": "Peacock spider",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending data shows exceptional velocity for animal fact shorts (ostrich, honey badger, extinct animals). Our channel's top-performing recent shorts feature extreme, mechanism-driven behaviors in small creatures (pistol shrimp, kangaroo rat, secretarybird). The peacock spider's dance is a visually spectacular, single observable action with abundant high-quality stock footage, perfectly matching the 'tiny but extreme' pattern that drives high retention and shares in this niche."
+    },
+    "short_script": {
+      "title": "This Tiny Spider Dances for Its Life #Shorts",
+      "estimated_word_count": 66,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "One wrong move and he's dinner.",
+          "visual_suggestion": "peacock spider raising abdominal fan waving third legs"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Fan lifts, legs wave in precise rhythmic motion.",
+          "visual_suggestion": "close-up peacock spider fan and leg wave replay"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "The male raises a vibrant abdominal fan and rhythmically waves his long third legs in precise courtship choreography, combining pigment reds with nanostructure blues that never fade.",
+          "visual_suggestion": "male peacock spider courting female with raised abdomen fan"
+        },
+        {
+          "label": "Consequence",
+          "narration": "Unreceptive females attack, kill, and eat him, and sexual cannibalism can occur even after mating, so every performance is literally a life-or-death gamble every time.",
+          "visual_suggestion": "female peacock spider attacking male after dance"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

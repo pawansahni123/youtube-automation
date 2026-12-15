@@ -1081,5 +1081,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-15T11:47:44.915913+00:00",
+    "topic": {
+      "chosen_topic": "Peacock spider's elaborate mating dance with vibrant fan display and precise leg waving to avoid cannibalism",
+      "suggested_title": "This Tiny Spider Dances for Its Life (And It's Mesmerizing) #Shorts",
+      "unique_angle": "Focus on the male's high-stakes performance: one wrong move means becoming dinner, but the rainbow fan and rhythmic waves are a marvel of evolutionary choreography.",
+      "format": "short",
+      "source_subject": "Peacock spider",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending data shows exceptional velocity for animal fact shorts (ostrich, honey badger, extinct animals). Our channel's top-performing recent shorts feature extreme, mechanism-driven behaviors in small creatures (pistol shrimp, kangaroo rat, secretarybird). The peacock spider's dance is a visually spectacular, single observable action with abundant high-quality stock footage, perfectly matching the 'tiny but extreme' pattern that drives high retention and shares in this niche."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "peacock spider raising abdominal fan waving"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "peacock spider raising abdominal fan waving",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "peacock spider spider fan display jumping spider male peacock spider"
+      },
+      {
+        "section": 4,
+        "label": "Consequence",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "peacock spider spider fan display jumping spider female peacock spider"
+      }
+    ],
+    "long_media": []
   }
 ]
