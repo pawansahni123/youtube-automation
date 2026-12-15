@@ -909,5 +909,45 @@
       ]
     },
     "script_timestamp": "2026-12-14T23:04:15.961772+00:00"
+  },
+  {
+    "timestamp": "2026-12-15T10:39:29.933131+00:00",
+    "topic": {
+      "chosen_topic": "Mantis shrimp bubble punch",
+      "suggested_title": "Mantis Shrimp's Bubble Punch: The Shockwave That Stuns Prey #Shorts",
+      "unique_angle": "A single strike from its club-like appendages creates collapsing cavitation bubbles, producing a shockwave that stuns nearby fish.",
+      "format": "short",
+      "source_subject": "Mantis shrimp",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This picks a distinct wildlife action\u2014mantis shrimp using rapid club-like strikes to create cavitation bubbles and stun prey\u2014outside the recently covered topics and matching the trending animal-fact interest."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "Mantis Shrimp's Bubble Punch: The Shockwave That Stuns Even If It Misses",
+          "why": "Leads with the unique dual-strike mechanism and 'misses but still kills' hook; front-loads keywords 'Mantis Shrimp' and 'Shockwave' for search."
+        },
+        {
+          "title": "10,400 G Force: How Mantis Shrimp Creates Light & Shockwaves Underwater",
+          "why": "Uses the extreme acceleration stat (10,400 g) as a click magnet; mentions sonoluminescence (light) and shockwaves for broader science appeal."
+        },
+        {
+          "title": "Why You Can't Dodge a Mantis Shrimp: The Invisible Second Strike",
+          "why": "Frames it as a predator-prey survival fact; 'invisible second strike' teases the cavitation bubble collapse without jargon."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "Missed? The shockwave still kills. \ud83e\udd90\ud83d\udca5 Mantis shrimp 'smashers' accelerate their clubs at 10,400 g \u2014 hitting 23 m/s \u2014 tearing vapor-filled cavitation bubbles into existence. When those bubbles collapse, they unleash a second force after the initial 1,500-newton impact, even flashing with sonoluminescence light. That means even a near-miss can stun or incapacitate prey.\n\nThis dual-strike mechanism (physical claw + cavitation shockwave) is one of nature's most extreme weapons. We break down the physics of cavitation, sonoluminescence, and why nerves are too slow to adjust mid-swing.\n\nSubscribe for more deep-dive animal superpowers! \ud83d\udc47\n\n#MantisShrimp #Cavitation #Sonoluminescence #AnimalPhysics #NatureFacts #Shorts",
+      "tags": "mantis shrimp, mantis shrimp punch, cavitation bubbles, sonoluminescence, animal weapons, biomimicry, marine biology, extreme animals, nature facts, science shorts, shrimp shockwave, 10400 g force, 1500 newton, cavitation collapse, underwater physics, animal superpowers, smasher mantis shrimp, stomatopod, ocean creatures, wildlife science",
+      "hashtags": [
+        "#MantisShrimp",
+        "#Cavitation",
+        "#Sonoluminescence",
+        "#AnimalPhysics",
+        "#NatureFacts"
+      ]
+    },
+    "script_timestamp": "2026-12-15T10:34:45.825516+00:00"
   }
 ]

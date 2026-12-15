@@ -938,5 +938,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-15T10:34:45.825516+00:00",
+    "topic": {
+      "chosen_topic": "Mantis shrimp bubble punch",
+      "suggested_title": "Mantis Shrimp's Bubble Punch: The Shockwave That Stuns Prey #Shorts",
+      "unique_angle": "A single strike from its club-like appendages creates collapsing cavitation bubbles, producing a shockwave that stuns nearby fish.",
+      "format": "short",
+      "source_subject": "Mantis shrimp",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This picks a distinct wildlife action\u2014mantis shrimp using rapid club-like strikes to create cavitation bubbles and stun prey\u2014outside the recently covered topics and matching the trending animal-fact interest."
+    },
+    "short_script": {
+      "title": "Mantis Shrimp's Bubble Punch: The Shockwave That Stuns Prey #Shorts",
+      "estimated_word_count": 81,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Missed? The shockwave still kills.",
+          "visual_suggestion": "mantis shrimp striking prey"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Watch the bubble collapse deliver hit number two.",
+          "visual_suggestion": "close-up replay of cavitation bubble collapsing next to mantis shrimp club"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Smashers accelerate their clubs at 10,400 g, reaching 23 meters per second. That extreme speed tears vapor-filled cavitation bubbles into existence right between the club and its target. Nerves are too slow to adjust mid-swing.",
+          "visual_suggestion": "mantis shrimp smasher club accelerating through water forming cavitation bubbles"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "When those bubbles collapse, they unleash a second force after the initial 1,500-newton impact, even flashing with sonoluminescence light. Even if the claw misses completely, that shockwave can stun or kill nearby prey.",
+          "visual_suggestion": "cavitation bubble collapse shockwave stunning nearby fish"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

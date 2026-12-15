@@ -1036,5 +1036,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-15T10:36:49.897362+00:00",
+    "topic": {
+      "chosen_topic": "Mantis shrimp bubble punch",
+      "suggested_title": "Mantis Shrimp's Bubble Punch: The Shockwave That Stuns Prey #Shorts",
+      "unique_angle": "A single strike from its club-like appendages creates collapsing cavitation bubbles, producing a shockwave that stuns nearby fish.",
+      "format": "short",
+      "source_subject": "Mantis shrimp",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This picks a distinct wildlife action\u2014mantis shrimp using rapid club-like strikes to create cavitation bubbles and stun prey\u2014outside the recently covered topics and matching the trending animal-fact interest."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "mantis shrimp striking prey"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "mantis shrimp striking prey",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "mantis shrimp bubble underwater mantis shrimp smasher"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "mantis shrimp bubble underwater cavitation collapse shockwave"
+      }
+    ],
+    "long_media": []
   }
 ]

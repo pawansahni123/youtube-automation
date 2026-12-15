@@ -1199,5 +1199,58 @@
         "url": "https://en.wikipedia.org/wiki/Frilled_lizard"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-15T10:29:23.707723+00:00",
+    "topic": {
+      "chosen_topic": "Mantis shrimp bubble punch",
+      "suggested_title": "Mantis Shrimp's Bubble Punch: The Shockwave That Stuns Prey #Shorts",
+      "unique_angle": "A single strike from its club-like appendages creates collapsing cavitation bubbles, producing a shockwave that stuns nearby fish.",
+      "format": "short",
+      "source_subject": "Mantis shrimp",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This picks a distinct wildlife action\u2014mantis shrimp using rapid club-like strikes to create cavitation bubbles and stun prey\u2014outside the recently covered topics and matching the trending animal-fact interest."
+    },
+    "research": {
+      "core_fact": "A mantis shrimp's strike creates collapsing cavitation bubbles that produce a shockwave capable of stunning prey even when the claw misses.",
+      "source_excerpt": "Even if the initial strike misses the prey, the resulting shock wave can be enough to stun or kill.",
+      "long_plan": {
+        "angle": "How does the mantis shrimp's club survive thousands of 10,000-g impacts without shattering?",
+        "footage_queries": [
+          "mantis shrimp club close up microstructure",
+          "mantis shrimp striking prey high speed",
+          "mantis shrimp burrow entrance behavior"
+        ]
+      },
+      "hook_ideas": [
+        "This shrimp punches so hard it boils water.",
+        "One punch. Two hits. The second is a shockwave.",
+        "Missed the target? The shockwave still kills."
+      ],
+      "key_facts": [
+        {
+          "fact": "The collapsing cavitation bubbles hit prey with a second force after the initial 1,500-newton claw impact.",
+          "why_it_matters": "It reveals a dual-strike mechanism where the shrimp doesn't even need perfect aim to incapacitate prey."
+        }
+      ],
+      "supporting_points": [
+        "Smashers accelerate clubs at 10,400 g reaching 23 m/s from a standstill",
+        "Vapor-filled cavitation bubbles form between club and target due to extreme speed",
+        "Bubble collapse generates additional measurable forces plus sonoluminescence light flashes",
+        "The strike trajectory is pre-programmed \u2014 nerves are too slow to adjust mid-swing",
+        "Both spearers and smashers use the same rapid unfold-and-swing motion"
+      ],
+      "suggested_structure": [
+        "Hook: Show the strike and bubble collapse in slow motion",
+        "Payoff: Reveal the shockwave stuns even on a miss",
+        "Explanation: Speed creates bubbles, collapse creates second hit"
+      ],
+      "cta_suggestion": "Subscribe for more ocean superpowers you have to see to believe.",
+      "reference": {
+        "title": "Mantis shrimp",
+        "url": "https://en.wikipedia.org/wiki/Mantis_shrimp"
+      }
+    }
   }
 ]
