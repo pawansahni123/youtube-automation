@@ -1126,5 +1126,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-15T22:07:58.621904+00:00",
+    "topic": {
+      "chosen_topic": "Bombardier beetle triggering a 100\u00b0C pulsed chemical explosion to escape from predator stomachs alive",
+      "suggested_title": "Why Swallowing This Beetle Forces Toads to Vomit #Shorts",
+      "unique_angle": "Focus on the extreme survival mechanism where a swallowed bombardier beetle endures digestive acids for up to 100 minutes before firing its 212\u00b0F hydroquinone cannon, forcing the toad to throw it up alive and unharmed.",
+      "format": "short",
+      "source_subject": "Bombardier beetle",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity biomechanical defense videos (like the Pistol Shrimp and Kangaroo Rat kick) have proven audience retention on this channel. The bombardier beetle offers dramatic macro visuals and an astonishing twist that keeps viewers watching through the hook to the reveal."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Bombardier beetle firing jet"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Bombardier beetle firing jet",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "bombardier beetle toad vomit Animation of bubbling"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "bombardier beetle toad vomit Animation of rapid"
+      }
+    ],
+    "long_media": []
   }
 ]

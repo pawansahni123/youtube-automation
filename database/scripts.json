@@ -1020,5 +1020,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-15T22:07:34.622894+00:00",
+    "topic": {
+      "chosen_topic": "Bombardier beetle triggering a 100\u00b0C pulsed chemical explosion to escape from predator stomachs alive",
+      "suggested_title": "Why Swallowing This Beetle Forces Toads to Vomit #Shorts",
+      "unique_angle": "Focus on the extreme survival mechanism where a swallowed bombardier beetle endures digestive acids for up to 100 minutes before firing its 212\u00b0F hydroquinone cannon, forcing the toad to throw it up alive and unharmed.",
+      "format": "short",
+      "source_subject": "Bombardier beetle",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity biomechanical defense videos (like the Pistol Shrimp and Kangaroo Rat kick) have proven audience retention on this channel. The bombardier beetle offers dramatic macro visuals and an astonishing twist that keeps viewers watching through the hook to the reveal."
+    },
+    "short_script": {
+      "title": "Why Swallowing This Beetle Forces Toads to Vomit",
+      "estimated_word_count": 87,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This beetle fires boiling spray.",
+          "visual_suggestion": "Bombardier beetle firing jet"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Close-up shows pulsed 100\u00b0C spray.",
+          "visual_suggestion": "Close-up of pulsed 100\u00b0C spray"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Hydroquinone and hydrogen peroxide react exothermically, raising the mixture near 100\u00b0C and vaporizing about a fifth; pulses come from rapid valve oscillations, each pulse a microexplosion driven by pressure.",
+          "visual_suggestion": "Animation of bubbling mixture near 100\u00b0C with pulsed jets"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "The spray pulses about 500 times per second, stores enough reactants for about 20 discharges, and 1,4-benzoquinone irritates eyes and respiratory systems; some species aim through 270\u00b0; if swallowed, digestive acids last up to 100 minutes before it fires, forcing the predator to vomit it alive and unharmed.",
+          "visual_suggestion": "Animation of rapid pulses, discharge counter, and aimed spray"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

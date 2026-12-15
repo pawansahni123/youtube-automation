@@ -1314,5 +1314,51 @@
         "url": "https://en.wikipedia.org/wiki/Maratus"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-15T22:03:01.458481+00:00",
+    "topic": {
+      "chosen_topic": "Bombardier beetle triggering a 100\u00b0C pulsed chemical explosion to escape from predator stomachs alive",
+      "suggested_title": "Why Swallowing This Beetle Forces Toads to Vomit #Shorts",
+      "unique_angle": "Focus on the extreme survival mechanism where a swallowed bombardier beetle endures digestive acids for up to 100 minutes before firing its 212\u00b0F hydroquinone cannon, forcing the toad to throw it up alive and unharmed.",
+      "format": "short",
+      "source_subject": "Bombardier beetle",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity biomechanical defense videos (like the Pistol Shrimp and Kangaroo Rat kick) have proven audience retention on this channel. The bombardier beetle offers dramatic macro visuals and an astonishing twist that keeps viewers watching through the hook to the reveal."
+    },
+    "research": {
+      "core_fact": "Bombardier beetles fire a rapid, pulsed jet of boiling-hot chemicals at 100\u00b0C when attacked.",
+      "source_excerpt": "This reaction is very exothermic, and the released energy raises the temperature of the mixture to near 100 \u00b0C, vaporizing about a fifth of it.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This beetle fires a 212\u00b0F chemical machine gun.",
+        "Watch a beetle survive by exploding inside predators.",
+        "Nature's tiniest artillery: a pulsed 100\u00b0C spray."
+      ],
+      "key_facts": [
+        {
+          "fact": "The beetle's spray reaches 100\u00b0C through an exothermic reaction of hydroquinone and hydrogen peroxide.",
+          "why_it_matters": "Viewers can visually grasp extreme heat in a tiny insect, making the mechanism instantly shocking."
+        }
+      ],
+      "supporting_points": [
+        "The spray pulses at ~500 pulses per second via rapid valve oscillations.",
+        "Each pulse is a microexplosion driven by pressure, not muscle.",
+        "The beetle stores enough reactants for ~20 discharges.",
+        "The main component, 1,4-benzoquinone, irritates eyes and respiratory systems.",
+        "Some species can aim the jet through 270\u00b0 for precise defense."
+      ],
+      "suggested_structure": [
+        "Hook: Show high-speed footage of the beetle firing its boiling spray.",
+        "Payoff: Reveal the temperature and pulse rate with on-screen numbers.",
+        "Explanation: Briefly illustrate the internal valve mechanism that creates the pulses."
+      ],
+      "cta_suggestion": "Subscribe for more nature's wildest defenses in 60 seconds.",
+      "reference": {
+        "title": "Bombardier beetle",
+        "url": "https://en.wikipedia.org/wiki/Bombardier_beetle"
+      }
+    }
   }
 ]
