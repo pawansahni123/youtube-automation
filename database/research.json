@@ -1642,5 +1642,72 @@
         "url": "https://en.wikipedia.org/wiki/Kangaroo"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-16T21:25:32.447802+00:00",
+    "topic": {
+      "chosen_topic": "Emerald cockroach wasp performing precision brain surgery on a cockroach to turn it into a compliant host for its larva",
+      "suggested_title": "This Wasp Does Brain Surgery to Make Zombie Cockroaches #Shorts",
+      "unique_angle": "Focus on the wasp's two-sting sequence: first sting disables the front legs, second sting targets two specific brain ganglia to delete the escape reflex while leaving motor function intact \u2014 then the wasp leads the zombified roach by its antenna like a dog on a leash to a burrow.",
+      "format": "short",
+      "source_subject": "Ampulex compressa",
+      "related_short_title": "Secretarybird's 15ms Snake Stomp: 5x Body Weight Force in Slow Motion #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending videos show high velocity for extreme animal adaptations (ibex climbing 6.5k views/hr, penguin warning 17.5k views/hr). Our published history covers many classic 'weird animal' mechanics but has no parasitoid mind-control examples. The emerald cockroach wasp's surgically precise venom delivery is a visually distinct, millisecond-scale behavior with existing premium stock footage (BBC, NatGeo) that mirrors the 'specialized natural weapon' pattern proven by the Secretarybird short's analytics performance."
+    },
+    "research": {
+      "core_fact": "The wasp leads its stung, still-walking cockroach to her burrow by pulling one antenna like a leash.",
+      "source_excerpt": "The wasp, which is too small to carry the roach, then leads the victim to the wasp's burrow, by pulling one of the roach's antennae in a manner similar to a leash.",
+      "long_plan": {
+        "angle": "Why can the zombified roach still walk, right itself, and swim, but never choose to escape?",
+        "footage_queries": [
+          "emerald cockroach wasp stinging cockroach head",
+          "cockroach grooming itself macro",
+          "jewel wasp pulling cockroach antenna"
+        ]
+      },
+      "hook_ideas": [
+        "This wasp walks a cockroach like a dog on a leash.",
+        "She doesn't kill it. She rewires its brain.",
+        "This roach can still walk \u2014 but it will never run."
+      ],
+      "key_facts": [
+        {
+          "fact": "The first sting hits a thoracic nerve cluster, paralyzing only the front legs for 2 to 3 minutes.",
+          "why_it_matters": "It is the anesthesia step: the roach is pinned still just long enough for the wasp to aim the real strike."
+        },
+        {
+          "fact": "The second sting is delivered into the brain section that controls the escape reflex.",
+          "why_it_matters": "This is mind control, not paralysis \u2014 the roach's body still works, which is far creepier."
+        },
+        {
+          "fact": "The venom blocks receptors for octopamine, the neurotransmitter behind sudden escape movements.",
+          "why_it_matters": "One chemical switch silenced and the survival instinct disappears \u2014 viewers instantly grasp the mechanism."
+        },
+        {
+          "fact": "The wasp is too small to carry the roach, so the antenna leash is her only way to move it.",
+          "why_it_matters": "The leash walk stops being random cruelty and becomes a precise solution to a logistics problem."
+        }
+      ],
+      "supporting_points": [
+        "The two-sting sequence: sting one pins the front legs at the thoracic ganglion; sting two targets the head ganglia and deletes the escape reflex.",
+        "Right after the brain sting, the roach grooms itself extensively and then turns sluggish \u2014 the visible moment it stops being a victim and becomes a vehicle.",
+        "Stung roaches can right themselves and swim, and will even jump when startled \u2014 but they never run. The body obeys; the will doesn't.",
+        "The wasp actively searches for the SEG, the specific head ganglion, during the second sting \u2014 the strike is aimed, not lucky.",
+        "Before the walk, she chews off half of each antenna and drinks the exuding hemolymph \u2014 her patient is also her snack.",
+        "In the burrow she lays an egg between the roach's legs and plugs the entrance with debris \u2014 more to keep other predators out than to keep the roach in, because it isn't going anywhere."
+      ],
+      "suggested_structure": [
+        "Hook: 'This wasp walks a cockroach like a dog on a leash' \u2014 open on the antenna-pull shot.",
+        "Payoff: reveal the twist \u2014 the roach can still walk, it just will never flee, because its brain was already stung.",
+        "Explanation: two stings \u2014 the first paralyzes the front legs, the second hits the brain's escape-reflex center and silences octopamine.",
+        "Close: she steers the living, compliant roach into her burrow, lays one egg, and seals the door."
+      ],
+      "cta_suggestion": "Follow for more real mind control in nature \u2014 and tell us which parasite you want covered next.",
+      "reference": {
+        "title": "Emerald cockroach wasp",
+        "url": "https://en.wikipedia.org/wiki/Emerald_cockroach_wasp"
+      }
+    }
   }
 ]

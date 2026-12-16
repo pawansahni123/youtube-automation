@@ -1417,5 +1417,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-16T21:34:28.906957+00:00",
+    "topic": {
+      "chosen_topic": "Emerald cockroach wasp performing precision brain surgery on a cockroach to turn it into a compliant host for its larva",
+      "suggested_title": "This Wasp Does Brain Surgery to Make Zombie Cockroaches #Shorts",
+      "unique_angle": "Focus on the wasp's two-sting sequence: first sting disables the front legs, second sting targets two specific brain ganglia to delete the escape reflex while leaving motor function intact \u2014 then the wasp leads the zombified roach by its antenna like a dog on a leash to a burrow.",
+      "format": "short",
+      "source_subject": "Ampulex compressa",
+      "related_short_title": "Secretarybird's 15ms Snake Stomp: 5x Body Weight Force in Slow Motion #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending videos show high velocity for extreme animal adaptations (ibex climbing 6.5k views/hr, penguin warning 17.5k views/hr). Our published history covers many classic 'weird animal' mechanics but has no parasitoid mind-control examples. The emerald cockroach wasp's surgically precise venom delivery is a visually distinct, millisecond-scale behavior with existing premium stock footage (BBC, NatGeo) that mirrors the 'specialized natural weapon' pattern proven by the Secretarybird short's analytics performance."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Emerald cockroach wasp pulling one cockroach"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Emerald cockroach wasp pulling one cockroach",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "emerald cockroach wasp cockroach larva Wasp stinging roach"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "emerald cockroach wasp cockroach larva Wasp stinging roach"
+      }
+    ],
+    "long_media": []
   }
 ]
