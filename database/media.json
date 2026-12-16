@@ -1327,5 +1327,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-16T14:08:26.882122+00:00",
+    "topic": {
+      "chosen_topic": "Horned lizard squirting blood from its eyes as a defense mechanism",
+      "suggested_title": "Never Touch This Lizard\u2014It Shoots Blood From Its Eyes! \ud83e\ude78 #Shorts",
+      "unique_angle": "Frame it as a 'never touch' warning like the viral penguin trend: the lizard deliberately spikes its own blood pressure until tiny vessels around its eyelids burst, firing a aimed stream up to 5 feet that tastes foul to canine predators\u2014an observable, high-shock action perfect for short-form retention.",
+      "format": "short",
+      "source_subject": "Horned lizard",
+      "related_short_title": "Why Climbing a Tree Won't Save You From a Tiger \ud83d\udc2f #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending data shows 'Never touch' warning formats (penguin, 13.3k views/hr) and extreme animal defenses (ibex cliffs, 2.6k views/hr) drive high velocity. The horned lizard's ocular blood-squirting is a single, filmable action with built-in shock value, aligns with the 'warning' title style that already works for this channel ('Why Climbing a Tree Won't Save You From a Tiger'), and hasn't been covered in the extensive published list. Stock footage exists from multiple nature documentaries capturing the exact moment of ejection."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "horned lizard squirting blood from eyes"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "horned lizard squirting blood from eyes",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "horned lizard blood desert horned lizard head"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "horned lizard blood desert horned lizard puffed"
+      }
+    ],
+    "long_media": []
   }
 ]

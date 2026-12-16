@@ -1525,5 +1525,70 @@
         "url": "https://en.wikipedia.org/wiki/Chinchilla"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-16T14:01:52.193090+00:00",
+    "topic": {
+      "chosen_topic": "Horned lizard squirting blood from its eyes as a defense mechanism",
+      "suggested_title": "Never Touch This Lizard\u2014It Shoots Blood From Its Eyes! \ud83e\ude78 #Shorts",
+      "unique_angle": "Frame it as a 'never touch' warning like the viral penguin trend: the lizard deliberately spikes its own blood pressure until tiny vessels around its eyelids burst, firing a aimed stream up to 5 feet that tastes foul to canine predators\u2014an observable, high-shock action perfect for short-form retention.",
+      "format": "short",
+      "source_subject": "Horned lizard",
+      "related_short_title": "Why Climbing a Tree Won't Save You From a Tiger \ud83d\udc2f #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending data shows 'Never touch' warning formats (penguin, 13.3k views/hr) and extreme animal defenses (ibex cliffs, 2.6k views/hr) drive high velocity. The horned lizard's ocular blood-squirting is a single, filmable action with built-in shock value, aligns with the 'warning' title style that already works for this channel ('Why Climbing a Tree Won't Save You From a Tiger'), and hasn't been covered in the extensive published list. Stock footage exists from multiple nature documentaries capturing the exact moment of ejection."
+    },
+    "research": {
+      "core_fact": "Horned lizards can squirt an aimed stream of blood from the corners of their eyes up to 5 feet.",
+      "source_excerpt": "At least eight species (P. asio, P. cornutum, P. coronatum, P. ditmarsi, P. hernandesi, P. orbiculare, P. solare, and P. taurus) are also able to squirt an aimed stream of blood from the corners of the eyes for a distance up to 5 ft (1.5 m).",
+      "long_plan": {
+        "angle": "What other defenses do horned lizards use before squirting blood?",
+        "footage_queries": [
+          "horned lizard camouflage desert",
+          "horned lizard puffing up body",
+          "horned lizard squirting blood eyes"
+        ]
+      },
+      "hook_ideas": [
+        "Never touch this lizard\u2014it shoots blood from its eyes.",
+        "This lizard spikes its blood pressure until tiny eye vessels burst.",
+        "Watch blood shoot five feet from a lizard's eyelids."
+      ],
+      "key_facts": [
+        {
+          "fact": "Horned lizards can fire an aimed stream of blood from their eye corners up to 5 feet.",
+          "why_it_matters": "It\u2019s a shocking, visible defense that instantly grabs and holds attention."
+        },
+        {
+          "fact": "They restrict blood flow leaving the head, spiking pressure until tiny eyelid vessels rupture.",
+          "why_it_matters": "It turns their own circulatory system into a short-range weapon."
+        },
+        {
+          "fact": "The blood tastes foul to canine and feline predators.",
+          "why_it_matters": "It explains why the gross spray works especially on dogs and cats."
+        },
+        {
+          "fact": "It appears to have no effect against predatory birds.",
+          "why_it_matters": "It shows the defense is specialized, not a universal cure-all."
+        }
+      ],
+      "supporting_points": [
+        "Their first defense is camouflage and staying motionless to avoid detection.",
+        "If approached too closely, they run in short bursts and stop abruptly to confuse a predator's vision.",
+        "If that fails, they puff up their bodies to appear larger and harder to swallow.",
+        "Blood squirting is a last-resort defense used only after those tactics fail.",
+        "Three closely related horned lizard species cannot squirt blood or do so extremely rarely."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Follow for more shocking animal defenses.",
+      "reference": {
+        "title": "Horned lizard",
+        "url": "https://en.wikipedia.org/wiki/Horned_lizard"
+      }
+    }
   }
 ]
