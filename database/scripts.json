@@ -1061,5 +1061,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-16T01:32:01.063367+00:00",
+    "topic": {
+      "chosen_topic": "Trap-jaw ant's record-breaking mandible strike that doubles as an escape catapult",
+      "suggested_title": "This Ant's Jaws Snap at 145 MPH \u2014 And It Uses Them to Fly #Shorts",
+      "unique_angle": "Frame the strike as a dual-purpose survival tool: the fastest recorded movement in the animal kingdom (0.13 ms) both pulverizes prey and, when snapped against the ground, launches the ant 8 cm into the air \u2014 a built-in ejection seat powered by latch-mediated spring actuation.",
+      "format": "short",
+      "source_subject": "Odontomachus",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending velocity data shows extreme, measurable animal mechanisms (15 ms stomp, 60 ms kick, sonic boom) dominate the 'amazing animal facts' niche. The trap-jaw ant's 0.13 ms mandible strike \u2014 the fastest in nature \u2014 fits this pattern perfectly, offers high-speed stock footage, and introduces a novel physics-based escape behavior not yet covered. The Pistol Shrimp short proves audience appetite for cavitation/spring-loaded biomechanics."
+    },
+    "short_script": {
+      "title": "This Ant's 143 MPH Jaws Double as an Ejection Seat #Shorts",
+      "estimated_word_count": 90,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This ant jumps with its face.",
+          "visual_suggestion": "trap-jaw ant snapping jaws against ground and launching backward"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Its jaws snapped against the ground.",
+          "visual_suggestion": "slow motion close-up of trap-jaw ant mandibles striking substrate"
+        },
+        {
+          "label": "Mechanism",
+          "narration": "Trap-jaw ants lock their mandibles open at 180 degrees using an internal latch. When trigger hairs are touched, the latch releases. Those jaws snap shut at 143 miles per hour in just 130 microseconds, generating forces roughly 300 times the ant's body weight.",
+          "visual_suggestion": "macro shot of trap-jaw ant with mandibles locked open at 180 degrees"
+        },
+        {
+          "label": "Consequence",
+          "narration": "Banging them against the ground creates an escape catapult that flings the ant backwards away from predators. Yet, remarkably, it can also use those same mandibles for delicate tasks like grooming larvae.",
+          "visual_suggestion": "trap-jaw ant tumbling through the air followed by ant gently grooming larvae"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
