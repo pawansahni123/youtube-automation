@@ -1462,5 +1462,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-16T22:27:05.834458+00:00",
+    "topic": {
+      "chosen_topic": "Ostrich's lethal kick",
+      "suggested_title": "Ostrich's Kick: The Lethal Weapon That Can Kill a Lion",
+      "unique_angle": "An ostrich's kick is so powerful that it can kill a lion, making it a standout defensive action.",
+      "format": "short",
+      "source_subject": "Ostrich",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Picked from trending animal fact videos; ostrich is not in recent picks, and its kick is a clear wildlife action likely to have stock video."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "ostrich sprinting across savanna"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "ostrich sprinting across savanna",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "ostrich lion kick running across open"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "ostrich lion kick kicking with legs"
+      }
+    ],
+    "long_media": []
   }
 ]

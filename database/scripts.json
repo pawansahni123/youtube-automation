@@ -1322,5 +1322,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-16T22:26:41.393526+00:00",
+    "topic": {
+      "chosen_topic": "Ostrich's lethal kick",
+      "suggested_title": "Ostrich's Kick: The Lethal Weapon That Can Kill a Lion",
+      "unique_angle": "An ostrich's kick is so powerful that it can kill a lion, making it a standout defensive action.",
+      "format": "short",
+      "source_subject": "Ostrich",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Picked from trending animal fact videos; ostrich is not in recent picks, and its kick is a clear wildlife action likely to have stock video."
+    },
+    "short_script": {
+      "title": "Ostrich's Kick: The Lethal Weapon That Can Kill a Lion",
+      "estimated_word_count": 65,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Ostriches hit 70 km/h in seconds.",
+          "visual_suggestion": "ostrich sprinting across savanna"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Legs blur as it sprints across savanna.",
+          "visual_suggestion": "ostrich legs sprinting"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Ostriches are the fastest birds on land, sprinting at 70 kilometers per hour across the open savannas of Sub-Saharan Africa. These flightless birds can weigh up to 145 kilograms and still really outrun almost anything on two legs.",
+          "visual_suggestion": "ostrich running across open plain"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "Those powerful legs also deliver a lethal kick strong enough to kill a lion.",
+          "visual_suggestion": "ostrich kicking with legs"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

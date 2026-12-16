@@ -1709,5 +1709,57 @@
         "url": "https://en.wikipedia.org/wiki/Emerald_cockroach_wasp"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-16T22:25:12.816183+00:00",
+    "topic": {
+      "chosen_topic": "Ostrich's lethal kick",
+      "suggested_title": "Ostrich's Kick: The Lethal Weapon That Can Kill a Lion",
+      "unique_angle": "An ostrich's kick is so powerful that it can kill a lion, making it a standout defensive action.",
+      "format": "short",
+      "source_subject": "Ostrich",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Picked from trending animal fact videos; ostrich is not in recent picks, and its kick is a clear wildlife action likely to have stock video."
+    },
+    "research": {
+      "core_fact": "an ostrich running at 70 km/h, the fastest land bird speed",
+      "source_excerpt": "With the ability to run at 70 km/h (43 mph), they are the fastest birds on land.",
+      "long_plan": {
+        "angle": "What enables the world's largest bird to sprint so fast?",
+        "footage_queries": [
+          "ostrich running full speed in savanna",
+          "ostrich leg anatomy close-up",
+          "ostrich escaping a predator chase"
+        ]
+      },
+      "hook_ideas": [
+        "Ostriches hit 70 km/h in seconds",
+        "The fastest bird on solid ground",
+        "Outrun a lion, the natural way"
+      ],
+      "key_facts": [
+        {
+          "fact": "Ostriches can sprint at 70 km/h, making them the fastest birds on land",
+          "why_it_matters": "It reveals the speed record of the world's largest bird, capturing immediate wonder"
+        }
+      ],
+      "supporting_points": [
+        "Ostriches are the heaviest living birds, with adults reaching 145 kg",
+        "They can sprint at 70 km/h, making them the fastest land birds",
+        "Native to the open savannas of Sub-Saharan Africa, where speed aids survival",
+        "Significant farming industries in Namibia and South Africa leverage their size and physiology"
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more jaw-dropping animal insights",
+      "reference": {
+        "title": "Ostrich",
+        "url": "https://en.wikipedia.org/wiki/Ostrich"
+      }
+    }
   }
 ]

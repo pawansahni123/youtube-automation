@@ -1423,5 +1423,66 @@
       ]
     },
     "script_timestamp": "2026-12-16T21:34:13.583508+00:00"
+  },
+  {
+    "timestamp": "2026-12-16T22:28:37.943911+00:00",
+    "topic": {
+      "chosen_topic": "Ostrich's lethal kick",
+      "suggested_title": "Ostrich's Kick: The Lethal Weapon That Can Kill a Lion",
+      "unique_angle": "An ostrich's kick is so powerful that it can kill a lion, making it a standout defensive action.",
+      "format": "short",
+      "source_subject": "Ostrich",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Picked from trending animal fact videos; ostrich is not in recent picks, and its kick is a clear wildlife action likely to have stock video."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed",
+          "why": "Includes main keywords 'Ostrich', 'kick', 'lion' and promises a shocking fact, boosting curiosity and search relevance."
+        },
+        {
+          "title": "How an Ostrich's Kick Is Strong Enough to Kill a Lion",
+          "why": "Focuses on the lethal aspect while mentioning the kick, appealing to viewers interested in animal defense."
+        },
+        {
+          "title": "The Fastest Bird on Land \u2013 Ostrich Kicks That Can Slay a Lion",
+          "why": "Highlights the record-breaking speed and the bird's status as the fastest land bird, attracting speed enthusiasts."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "Ever wondered if an ostrich's kick could actually kill a lion? This video reveals the terrifying speed and power behind the world's largest bird.\n\nOstriches sprint at 70 km/h, making them the fastest birds on land, weighing up to 145 kilograms, and their legs blur as they race across Sub-Saharan savannas, delivering a kick strong enough to inflict fatal wounds on predators like lions. With a stride that outruns almost anything on two legs, these flightless giants demonstrate both raw speed and lethal force.\n\nSubscribe for more wild animal facts, surprising defenses, and the science behind nature's most impressive moves - hit the bell and let's explore how ostrich kicks can turn the tide against a lion!\n\nFollow us for daily wildlife highlights and stay tuned for upcoming videos on big cats and feathered foes. #OstrichKick #LionSlain #SavannaSpeed #AnimalPower #WildlifeFact",
+      "tags": [
+        "ostrich",
+        "lion",
+        "kick",
+        "speed",
+        "70kmh",
+        "savanna",
+        "fastestbird",
+        "flightlessbird",
+        "animalfacts",
+        "wildlife",
+        "predator",
+        "hunting",
+        "ostrichkick",
+        "lethal",
+        "africananimal",
+        "birdpower",
+        "savannaflight",
+        "naturevideo",
+        "viralfact",
+        "wildlifedefense"
+      ],
+      "hashtags": [
+        "#OstrichKick",
+        "#LionSlain",
+        "#SavannaSpeed",
+        "#AnimalPower",
+        "#WildlifeFact"
+      ]
+    },
+    "script_timestamp": "2026-12-16T22:26:41.393526+00:00"
   }
 ]
