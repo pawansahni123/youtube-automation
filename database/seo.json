@@ -1125,5 +1125,66 @@
       ]
     },
     "script_timestamp": "2026-12-16T01:32:01.063367+00:00"
+  },
+  {
+    "timestamp": "2026-12-16T06:06:33.044360+00:00",
+    "topic": {
+      "chosen_topic": "Giant panda pinching and rotating bamboo stalks with an enlarged wrist sesamoid bone acting as a pseudo-thumb",
+      "suggested_title": "Why Pandas Grip Bamboo With a Fake Thumb #Shorts",
+      "unique_angle": "Open on one close-up action only: a panda pinching a bamboo stalk between its real fingers and an apparent sixth thumb, then rotating and peeling it. Reveal that the extra digit is not a finger at all but an enlarged wrist bone evolved to do a thumb's job, making the bamboo grip observable from start to finish.",
+      "format": "short",
+      "source_subject": "Giant panda",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts dominates trending velocity, including a panda video at about 10058 views/hr, but panda bamboo-grasping close-ups are far more available as stock than scarce kangaroo-birth footage. No panda or pseudo-thumb mechanism appears in recent topics, and the single observable feeding action fits the channel's successful close-up animal-mechanism format for a US audience. No supplied audience title covers pandas or bear anatomy, so related_short_title is null."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "Why Pandas Grip Bamboo With a Fake Thumb \u2013 The Hidden Wrist Bone",
+          "why": "Front\u2011loads the main curiosity (fake thumb) and includes the key keyword \u201cpanda\u201d for search."
+        },
+        {
+          "title": "Panda's Secret Sixth Digit: How a Wrist Bone Became a Thumb",
+          "why": "Highlights the unique angle (sixth digit) and uses \u201csecret\u201d to boost CTR without misrepresenting content."
+        },
+        {
+          "title": "Giant Panda Adaptation: The Fake Thumb That Peels Bamboo",
+          "why": "Targets broader \u201cgiant panda adaptation\u201d searches while staying accurate to the bamboo\u2011peeling focus."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "Watch a giant panda pinch and rotate a bamboo stalk using what looks like a sixth finger \u2014 but it\u2019s actually an enlarged wrist sesamoid bone acting as a pseudo\u2011thumb.\n\nThis close\u2011up reveals the evolutionary hack that lets pandas hold, rotate, and peel bamboo with precision despite lacking a true opposable thumb. The modified sesamoid bone functions like a thumb, enabling a diet that\u2019s almost exclusively bamboo.\n\nIf you love hidden animal facts and evolutionary surprises, hit like and subscribe for more deep\u2011dives into nature\u2019s clever designs.\n\n#Panda #FakeThumb #AnimalFacts #Evolution #Nature #WildlifeScience #BambooFeeding",
+      "tags": [
+        "giant panda",
+        "panda fake thumb",
+        "sesamoid bone",
+        "panda adaptation",
+        "bamboo eating",
+        "animal evolution",
+        "wildlife facts",
+        "nature documentary",
+        "panda anatomy",
+        "pseudo thumb",
+        "panda feeding behavior",
+        "evolutionary biology",
+        "animal science",
+        "wildlife education",
+        "panda video",
+        "hidden animal facts",
+        "nature shorts",
+        "science facts",
+        "panda biology",
+        "wildlife shorts"
+      ],
+      "hashtags": [
+        "#Panda",
+        "#FakeThumb",
+        "#AnimalFacts",
+        "#Evolution",
+        "#Nature"
+      ]
+    },
+    "script_timestamp": "2026-12-16T06:04:49.887770+00:00"
   }
 ]

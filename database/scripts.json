@@ -1102,5 +1102,56 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-16T06:04:49.887770+00:00",
+    "topic": {
+      "chosen_topic": "Giant panda pinching and rotating bamboo stalks with an enlarged wrist sesamoid bone acting as a pseudo-thumb",
+      "suggested_title": "Why Pandas Grip Bamboo With a Fake Thumb #Shorts",
+      "unique_angle": "Open on one close-up action only: a panda pinching a bamboo stalk between its real fingers and an apparent sixth thumb, then rotating and peeling it. Reveal that the extra digit is not a finger at all but an enlarged wrist bone evolved to do a thumb's job, making the bamboo grip observable from start to finish.",
+      "format": "short",
+      "source_subject": "Giant panda",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts dominates trending velocity, including a panda video at about 10058 views/hr, but panda bamboo-grasping close-ups are far more available as stock than scarce kangaroo-birth footage. No panda or pseudo-thumb mechanism appears in recent topics, and the single observable feeding action fits the channel's successful close-up animal-mechanism format for a US audience. No supplied audience title covers pandas or bear anatomy, so related_short_title is null."
+    },
+    "short_script": {
+      "title": "Why Pandas Grip Bamboo With a Fake Thumb",
+      "estimated_word_count": 123,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Panda pinches bamboo with fake thumb",
+          "visual_suggestion": "panda pinching bamboo stalk"
+        },
+        {
+          "label": "Payoff",
+          "narration": "It's a wrist bone acting like a thumb",
+          "visual_suggestion": "panda paw gripping bamboo"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "When a panda pinches bamboo, a real finger and an enlarged wrist sesamoid bone appear as a sixth digit. This adaptation evolved for bamboo feeding.",
+          "visual_suggestion": "panda paw gripping bamboo stalk"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "This bone lets pandas hold and rotate stalks for precise peeling.",
+          "visual_suggestion": "panda rotating bamboo stalk"
+        },
+        {
+          "label": "Why it matters",
+          "narration": "It enables pandas to eat almost exclusively bamboo.",
+          "visual_suggestion": "panda eating bamboo"
+        },
+        {
+          "label": "CTA",
+          "narration": "Like and subscribe for hidden animal facts",
+          "visual_suggestion": "text overlay like and subscribe"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

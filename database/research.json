@@ -1417,5 +1417,57 @@
         "url": "https://en.wikipedia.org/wiki/Odontomachus"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-16T06:04:04.753669+00:00",
+    "topic": {
+      "chosen_topic": "Giant panda pinching and rotating bamboo stalks with an enlarged wrist sesamoid bone acting as a pseudo-thumb",
+      "suggested_title": "Why Pandas Grip Bamboo With a Fake Thumb #Shorts",
+      "unique_angle": "Open on one close-up action only: a panda pinching a bamboo stalk between its real fingers and an apparent sixth thumb, then rotating and peeling it. Reveal that the extra digit is not a finger at all but an enlarged wrist bone evolved to do a thumb's job, making the bamboo grip observable from start to finish.",
+      "format": "short",
+      "source_subject": "Giant panda",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts dominates trending velocity, including a panda video at about 10058 views/hr, but panda bamboo-grasping close-ups are far more available as stock than scarce kangaroo-birth footage. No panda or pseudo-thumb mechanism appears in recent topics, and the single observable feeding action fits the channel's successful close-up animal-mechanism format for a US audience. No supplied audience title covers pandas or bear anatomy, so related_short_title is null."
+    },
+    "research": {
+      "core_fact": "When a panda pinches a bamboo stalk, you see a real finger and an enlarged wrist sesamoid bone that looks like a thumb.",
+      "source_excerpt": "The giant panda's paw has a digit similar to a thumb and five fingers; the thumb-like digit is actually a modified sesamoid bone that helps it to hold bamboo while eating.",
+      "long_plan": {
+        "angle": "What function does the enlarged wrist sesamoid bone serve in panda grip and manipulation?",
+        "footage_queries": [
+          "giant panda pinching bamboo stalk close up",
+          "panda rotating and peeling bamboo stalk",
+          "wrist sesamoid bone panda thumb"
+        ]
+      },
+      "hook_ideas": [
+        "Pandas have a secret sixth digit - watch it!",
+        "A panda pinches bamboo with a hidden thumb!",
+        "See the fake thumb that lets pandas grip bamboo perfectly."
+      ],
+      "key_facts": [
+        {
+          "fact": "The giant panda's paw contains a thumb-like digit that is a modified sesamoid bone.",
+          "why_it_matters": "This bone lets pandas pinch and rotate bamboo stalks, enabling precise peeling despite lacking a true opposable thumb."
+        }
+      ],
+      "supporting_points": [
+        "Pandas eat almost entirely bamboo, requiring a firm grip to hold and peel shoots.",
+        "The bone's position aligns with other digits, making it non-opposable but useful for grasping.",
+        "Observations show the panda rotates the stalk before peeling, demonstrating fine motor control.",
+        "Without such a specialized bone, pandas likely could not handle the thin, fibrous texture of bamboo."
+      ],
+      "suggested_structure": [
+        "Hook: Start with a surprising visual of a panda pinching bamboo.",
+        "Payoff: Reveal the hidden pseudo-thumb and its evolutionary purpose.",
+        "Explanation: Show how the bone enables grip, rotation, and peeling."
+      ],
+      "cta_suggestion": "Like and subscribe for more hidden animal facts!",
+      "reference": {
+        "title": "Giant panda",
+        "url": "https://en.wikipedia.org/wiki/Giant_panda"
+      }
+    }
   }
 ]
