@@ -1305,5 +1305,65 @@
       ]
     },
     "script_timestamp": "2026-12-16T14:05:21.803237+00:00"
+  },
+  {
+    "timestamp": "2026-12-16T16:26:41.975308+00:00",
+    "topic": {
+      "chosen_topic": "Newborn kangaroo's instinctive crawl from birth to mother's pouch",
+      "suggested_title": "The 3\u2011Minute Pouch Sprint: How a Baby Kangaroo Survives Its First Moments",
+      "unique_angle": "Examining the newborn joey's hardwired three\u2011minute crawl to the pouch, detailing the muscle\u2011by\u2011muscle sequence and sensory triggers that enable survival without maternal guidance\u2014a survival instinct almost never captured in short\u2011form formats.",
+      "format": "short",
+      "source_subject": "Kangaroo",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending video 'A Baby Kangaroo\u2019s Birth Is More Difficult Than You Think!' (velocity: 23,794.55 views/hr) dominates the amazing animal facts niche, proving strong audience appetite for this mechanism. The behavior\u2014a hairless, gram\u2011scale joey navigating to the pouch\u2014is highly visual, has abundant stock footage of the crawl sequence, and fits the 'wildlife action' preference. It is not repeated in the channel's recent publishes, offering freshness. The Wikipedia article 'Kangaroo' serves as the reference point, and the angle emphasizes the rarely\u2011covered neurological and muscular coordination of this innate survival sprint."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "The 3-Minute Pouch Sprint: A Newborn Kangaroo's Incredible Instinctive Crawl",
+          "why": "Includes the unique '3-minute' angle and key search terms for wildlife audiences"
+        },
+        {
+          "title": "Blind & Hairless: How a Newborn Joey Crawls 3 Minutes to Mom's Pouch",
+          "why": "Highlights the surprising physical state of the joey, grabs attention with factual intrigue"
+        },
+        {
+          "title": "Survival Without Guidance: The Newborn Kangaroo's 3-Minute Pouch Crawl",
+          "why": "Emphasizes the no-maternal-guidance hook, strong click-through trigger for curious viewers"
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "In the first three minutes of its life, a newborn kangaroo accomplishes something truly extraordinary - climbing blind, hairless, and only centimeters long all the way to its mother's pouch. This is not luck; it is a hardwired survival instinct that has evolved over millions of years.\n\nUsing only its tiny forelegs, the joey navigates the complex texture of its mother's fur, following sensory cues that steer it toward the safety of the pouch. The mother provides no guidance - her body simply offers the tactile map the baby needs to survive. Inside, the joey finds two types of milk tailored to its immediate needs, marking the start of a remarkable dependency relationship. This rare footage, captured almost never in short-form formats, reveals the muscle-by-muscle sequence and sensory triggers that make this three-minute crawl possible.\n\nIf you are fascinated by animal instincts and the wonders of nature, hit subscribe and join us for more deep-dives into the wild's most incredible survival stories. #Kangaroo #Joey #Pouch #Wildlife #Nature #AnimalBehavior #SurvivalInstinct",
+      "tags": [
+        "newborn kangaroo",
+        "joey crawl",
+        "kangaroo pouch",
+        "animal instincts",
+        "wildlife documentary",
+        "marsupial development",
+        "three minute crawl",
+        "blind baby animal",
+        "kangaroo birth",
+        "survival instinct animal",
+        "nature documentary",
+        "joey survival",
+        "animal facts",
+        "wildlife nature",
+        "kangaroo joey",
+        "mammal development",
+        "foreleg crawl",
+        "mother kangaroo",
+        "animal behavior"
+      ],
+      "hashtags": [
+        "#Kangaroo",
+        "#Wildlife",
+        "#Nature",
+        "#AnimalBehavior",
+        "#Joey"
+      ]
+    },
+    "script_timestamp": "2026-12-16T16:20:24.412931+00:00"
   }
 ]

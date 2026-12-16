@@ -1372,5 +1372,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-16T16:21:53.975220+00:00",
+    "topic": {
+      "chosen_topic": "Newborn kangaroo's instinctive crawl from birth to mother's pouch",
+      "suggested_title": "The 3\u2011Minute Pouch Sprint: How a Baby Kangaroo Survives Its First Moments",
+      "unique_angle": "Examining the newborn joey's hardwired three\u2011minute crawl to the pouch, detailing the muscle\u2011by\u2011muscle sequence and sensory triggers that enable survival without maternal guidance\u2014a survival instinct almost never captured in short\u2011form formats.",
+      "format": "short",
+      "source_subject": "Kangaroo",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending video 'A Baby Kangaroo\u2019s Birth Is More Difficult Than You Think!' (velocity: 23,794.55 views/hr) dominates the amazing animal facts niche, proving strong audience appetite for this mechanism. The behavior\u2014a hairless, gram\u2011scale joey navigating to the pouch\u2014is highly visual, has abundant stock footage of the crawl sequence, and fits the 'wildlife action' preference. It is not repeated in the channel's recent publishes, offering freshness. The Wikipedia article 'Kangaroo' serves as the reference point, and the angle emphasizes the rarely\u2011covered neurological and muscular coordination of this innate survival sprint."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Newborn joey crawling through mother kangaroo"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Newborn joey crawling through mother kangaroo",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "newborn kangaroo kangaroo pouch mother kangaroo Extreme close up"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "newborn kangaroo kangaroo pouch mother kangaroo Kangaroo mother standing"
+      }
+    ],
+    "long_media": []
   }
 ]

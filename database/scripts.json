@@ -1240,5 +1240,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-16T16:20:24.412931+00:00",
+    "topic": {
+      "chosen_topic": "Newborn kangaroo's instinctive crawl from birth to mother's pouch",
+      "suggested_title": "The 3\u2011Minute Pouch Sprint: How a Baby Kangaroo Survives Its First Moments",
+      "unique_angle": "Examining the newborn joey's hardwired three\u2011minute crawl to the pouch, detailing the muscle\u2011by\u2011muscle sequence and sensory triggers that enable survival without maternal guidance\u2014a survival instinct almost never captured in short\u2011form formats.",
+      "format": "short",
+      "source_subject": "Kangaroo",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending video 'A Baby Kangaroo\u2019s Birth Is More Difficult Than You Think!' (velocity: 23,794.55 views/hr) dominates the amazing animal facts niche, proving strong audience appetite for this mechanism. The behavior\u2014a hairless, gram\u2011scale joey navigating to the pouch\u2014is highly visual, has abundant stock footage of the crawl sequence, and fits the 'wildlife action' preference. It is not repeated in the channel's recent publishes, offering freshness. The Wikipedia article 'Kangaroo' serves as the reference point, and the angle emphasizes the rarely\u2011covered neurological and muscular coordination of this innate survival sprint."
+    },
+    "short_script": {
+      "title": "The 3-Minute Pouch Sprint: How a Newborn Kangaroo Survives Its First Moments",
+      "estimated_word_count": 92,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Born blind. Already climbing.",
+          "visual_suggestion": "Newborn joey crawling through mother kangaroo's fur toward the pouch"
+        },
+        {
+          "label": "Payoff",
+          "narration": "A newborn joey climbing its mother's fur to the pouch.",
+          "visual_suggestion": "Close-up replay of the joey's forelegs pulling through the thick fur toward the pouch opening"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "That joey is blind, hairless, and only a few centimeters long. Its hind legs are underdeveloped stumps, so this entire climb is powered by those tiny forelegs alone.",
+          "visual_suggestion": "Extreme close-up of the hairless joey gripping the mother's fur with its forelegs, tiny hind limbs visible"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "And the mother doesn't guide it at all. Her thick fur provides the tactile cues, steering the joey's nose and forelegs toward the pouch. Three to five minutes after birth, it slips inside \u2014 where milk awaits. A mother kangaroo can even produce two milk types at once for her newborn.",
+          "visual_suggestion": "Kangaroo mother standing still as the joey disappears into the pouch, then settled inside the pouch"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
