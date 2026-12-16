@@ -1275,5 +1275,57 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-16T07:08:17.629573+00:00",
+    "topic": {
+      "chosen_topic": "Chinchilla dust bathing: rolling and flipping end-over-end in fine dust so the dust absorbs oils from its ultra-dense fur instead of using water",
+      "suggested_title": "Why Chinchillas Take Dust Baths, Never Water Baths #Shorts",
+      "unique_angle": "Open on the full end-over-end roll in a dust bowl: one observable flip shows fine dust pulling oil from fur so dense that water would mat it and dry poorly, making dust a safer cleaner than a real bath.",
+      "format": "short",
+      "source_subject": "Chinchilla",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending Chinchilla Funny Facts video is moving at about 10248 views/hr under amazing animal facts, and dust-bathing is a specific filmable action with abundant stock video of the roll itself, unlike a difficult-to-film kangaroo birth. This grooming mechanism differs from recent predator-defense, locomotion and feeding topics such as panda pseudo-thumb, pistol shrimp, secretarybird and kangaroo-rat kicks, while the strong cat clean-drinking signal shows audience interest in a small furry animal's surprising hygiene routine."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "chinchilla rolling in dust"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "chinchilla rolling in dust",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "chinchilla dust fur close up showing"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "chinchilla dust fur rolling in bowl"
+      },
+      {
+        "section": 5,
+        "label": "Fact 3",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_05.mp4",
+        "query": "chinchilla dust fur owner placing bowl"
+      }
+    ],
+    "long_media": []
   }
 ]

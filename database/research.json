@@ -1469,5 +1469,61 @@
         "url": "https://en.wikipedia.org/wiki/Giant_panda"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-16T07:06:00.309212+00:00",
+    "topic": {
+      "chosen_topic": "Chinchilla dust bathing: rolling and flipping end-over-end in fine dust so the dust absorbs oils from its ultra-dense fur instead of using water",
+      "suggested_title": "Why Chinchillas Take Dust Baths, Never Water Baths #Shorts",
+      "unique_angle": "Open on the full end-over-end roll in a dust bowl: one observable flip shows fine dust pulling oil from fur so dense that water would mat it and dry poorly, making dust a safer cleaner than a real bath.",
+      "format": "short",
+      "source_subject": "Chinchilla",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending Chinchilla Funny Facts video is moving at about 10248 views/hr under amazing animal facts, and dust-bathing is a specific filmable action with abundant stock video of the roll itself, unlike a difficult-to-film kangaroo birth. This grooming mechanism differs from recent predator-defense, locomotion and feeding topics such as panda pseudo-thumb, pistol shrimp, secretarybird and kangaroo-rat kicks, while the strong cat clean-drinking signal shows audience interest in a small furry animal's surprising hygiene routine."
+    },
+    "research": {
+      "core_fact": "Chinchillas roll around in fine pumice dust to clean their fur instead of bathing in water.",
+      "source_excerpt": "The animals instinctively clean their fur by taking dust baths, in which they roll around in special dust made of fine pumice, a few times a week; they should not bathe in water, as mold and matting can occur.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This chinchilla takes dust baths, never water baths.",
+        "Watch this furry rodent flip in dust to stay clean.",
+        "Water could mat this coat\u2014dust keeps it fluffy."
+      ],
+      "key_facts": [
+        {
+          "fact": "Chinchillas have the densest fur of all land mammals, with about 50 hairs growing from each follicle.",
+          "why_it_matters": "Such thick fur holds moisture, so water bathing can leave it damp and matted."
+        },
+        {
+          "fact": "Chinchillas instinctively clean themselves by rolling in fine pumice dust a few times a week.",
+          "why_it_matters": "The dust absorbs skin oils and dirt without wetting the coat."
+        },
+        {
+          "fact": "Bathing a chinchilla in water can cause mold and matting in its dense fur.",
+          "why_it_matters": "This makes dust bathing the safe, natural way to keep the animal clean."
+        }
+      ],
+      "supporting_points": [
+        "Fine pumice dust absorbs oils and dirt from the coat during the roll.",
+        "The dense fur dries poorly, so water can remain trapped against the skin.",
+        "Trapped moisture can cause mold and matting in chinchilla fur.",
+        "Dust bathing is instinctive and done a few times a week instead of water bathing.",
+        "Thick fur naturally resists parasites such as fleas.",
+        "Owners provide special chinchilla dust made of fine pumice for these baths."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation",
+        "CTA"
+      ],
+      "cta_suggestion": "Subscribe for more short pet-care facts.",
+      "reference": {
+        "title": "Chinchilla",
+        "url": "https://en.wikipedia.org/wiki/Chinchilla"
+      }
+    }
   }
 ]

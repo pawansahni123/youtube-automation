@@ -1153,5 +1153,51 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-16T07:07:55.956095+00:00",
+    "topic": {
+      "chosen_topic": "Chinchilla dust bathing: rolling and flipping end-over-end in fine dust so the dust absorbs oils from its ultra-dense fur instead of using water",
+      "suggested_title": "Why Chinchillas Take Dust Baths, Never Water Baths #Shorts",
+      "unique_angle": "Open on the full end-over-end roll in a dust bowl: one observable flip shows fine dust pulling oil from fur so dense that water would mat it and dry poorly, making dust a safer cleaner than a real bath.",
+      "format": "short",
+      "source_subject": "Chinchilla",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending Chinchilla Funny Facts video is moving at about 10248 views/hr under amazing animal facts, and dust-bathing is a specific filmable action with abundant stock video of the roll itself, unlike a difficult-to-film kangaroo birth. This grooming mechanism differs from recent predator-defense, locomotion and feeding topics such as panda pseudo-thumb, pistol shrimp, secretarybird and kangaroo-rat kicks, while the strong cat clean-drinking signal shows audience interest in a small furry animal's surprising hygiene routine."
+    },
+    "short_script": {
+      "title": "Why Chinchillas Take Dust Baths, Never Water Baths #Shorts",
+      "estimated_word_count": 69,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Chinchilla flips in dust bath",
+          "visual_suggestion": "chinchilla rolling in dust"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Dust pulls oil from ultra-dense fur",
+          "visual_suggestion": "close-up of dust contacting fur"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Chinchillas have the densest fur of all land mammals, with about fifty hairs per follicle, so water stays trapped and leads to mold.",
+          "visual_suggestion": "chinchilla fur close-up showing density"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "They instinctively roll in fine pumice dust a few times each week, and the dust lifts oils and dirt without wetting the coat.",
+          "visual_suggestion": "chinchilla rolling in dust bowl"
+        },
+        {
+          "label": "Fact 3",
+          "narration": "Providing a shallow bowl of commercial chinchilla dust lets them self-clean safely.",
+          "visual_suggestion": "owner placing dust bowl for chinchilla"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

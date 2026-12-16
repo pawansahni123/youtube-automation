@@ -334,5 +334,17 @@
     "video_sha256": {
       "short": "027fb857afdcc620e74911a71d2d66b7a4ad8fcaa16dd9cd5dced4cc881df3a7"
     }
+  },
+  {
+    "timestamp": "2026-12-16T07:08:51.989542+00:00",
+    "checked_formats": [
+      "short"
+    ],
+    "passed": true,
+    "issues": [],
+    "script_timestamp": "2026-12-16T07:07:55.956095+00:00",
+    "video_sha256": {
+      "short": "294e077d69918cc15ce08e65ca046220d9dedc20fbee0136004632a152c465aa"
+    }
   }
 ]
