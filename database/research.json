@@ -1869,5 +1869,51 @@
         "url": "https://en.wikipedia.org/wiki/Hagfish"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-17T18:11:08.692096+00:00",
+    "topic": {
+      "chosen_topic": "Chameleon tongue projection",
+      "suggested_title": "How Chameleons Shoot Their Tongues 2x Their Body Length in 0.01 Seconds #Shorts",
+      "unique_angle": "Chameleon tongues accelerate from 0 to 60 mph in just 0.01 seconds, making them the fastest muscle-driven appendage relative to body size in the animal kingdom.",
+      "format": "short",
+      "source_subject": "Chameleon",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The chameleon's tongue projection is a visually spectacular, physics-defying mechanism that aligns with the high-velocity 'amazing animal facts' trend. It offers a single, observable action ideal for Shorts format, and Wikipedia's 'Chameleon' article provides a clear reference. The audience's love for surprising animal mechanics (evidenced by trending velocities over 60k views/hr) supports this choice, and the topic has not been recently covered on this channel."
+    },
+    "research": {
+      "core_fact": "Chameleons launch their tongues using stored elastic energy, not muscle power alone.",
+      "source_excerpt": "The power with which the tongue is launched, known to exceed 3000 W kg\u22121, exceeds that which muscle is able to produce, indicating the presence of an elastic power amplifier to power tongue projection.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This tongue moves faster than muscle allows.",
+        "Chameleons don't use muscles to shoot their tongues.",
+        "Watch a spring-loaded tongue hit 41 Gs."
+      ],
+      "key_facts": [
+        {
+          "fact": "Tongue projection power exceeds 3,000 watts per kilogram \u2014 far beyond what muscle can generate.",
+          "why_it_matters": "Reveals a biological spring mechanism that outperforms engineered materials."
+        }
+      ],
+      "supporting_points": [
+        "Elastic tissues in the tongue apparatus store energy like a loaded spring before release.",
+        "The recoil of these elastic elements drives most of the projection performance.",
+        "This mechanism lets chameleons strike at high speed even when cold, since elastic recoil is temperature-insensitive.",
+        "Smaller chameleons achieve proportionally longer shots \u2014 over twice their body length \u2014 thanks to relatively larger elastic apparatus.",
+        "Retraction remains muscle-powered and slows in the cold, but the prey is already secured by adhesion and suction."
+      ],
+      "suggested_structure": [
+        "Hook: Show ultra-slow footage of tongue launch with 'Muscles can't do this.'",
+        "Payoff: Reveal the elastic power amplifier \u2014 nature's crossbow.",
+        "Explanation: Elastic storage beats thermal limits, letting chameleons hunt while competitors wait for sun."
+      ],
+      "cta_suggestion": "Subscribe for more animal mechanics that break the rules.",
+      "reference": {
+        "title": "Chameleon",
+        "url": "https://en.wikipedia.org/wiki/Chameleon"
+      }
+    }
   }
 ]

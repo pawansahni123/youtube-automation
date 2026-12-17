@@ -1445,5 +1445,41 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-17T18:14:45.542395+00:00",
+    "topic": {
+      "chosen_topic": "Chameleon tongue projection",
+      "suggested_title": "How Chameleons Shoot Their Tongues 2x Their Body Length in 0.01 Seconds #Shorts",
+      "unique_angle": "Chameleon tongues accelerate from 0 to 60 mph in just 0.01 seconds, making them the fastest muscle-driven appendage relative to body size in the animal kingdom.",
+      "format": "short",
+      "source_subject": "Chameleon",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The chameleon's tongue projection is a visually spectacular, physics-defying mechanism that aligns with the high-velocity 'amazing animal facts' trend. It offers a single, observable action ideal for Shorts format, and Wikipedia's 'Chameleon' article provides a clear reference. The audience's love for surprising animal mechanics (evidenced by trending velocities over 60k views/hr) supports this choice, and the topic has not been recently covered on this channel."
+    },
+    "short_script": {
+      "title": "How Chameleons Shoot Their Tongues 2x Body Length in 0.01 Seconds",
+      "estimated_word_count": 81,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This tongue moves faster than muscle.",
+          "visual_suggestion": "Chameleon tongue launching"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Elastic tongue springing forward.",
+          "visual_suggestion": "Chameleon tongue extension"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Chameleons store energy in elastic tissues before release, not muscle contraction alone. This biological spring generates over three thousand watts per kilogram, far exceeding what muscle can produce. That power amplifier lets tongue projection happen instantly, even when cold, because elastic recoil ignores temperature. Smaller chameleons achieve proportionally longer shots over twice their body length. Retraction remains muscle-powered and slows in cold, but prey is already secured by adhesion and suction.",
+          "visual_suggestion": "Chameleon tongue recoil"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

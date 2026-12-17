@@ -1597,5 +1597,43 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-17T18:16:07.667911+00:00",
+    "topic": {
+      "chosen_topic": "Chameleon tongue projection",
+      "suggested_title": "How Chameleons Shoot Their Tongues 2x Their Body Length in 0.01 Seconds #Shorts",
+      "unique_angle": "Chameleon tongues accelerate from 0 to 60 mph in just 0.01 seconds, making them the fastest muscle-driven appendage relative to body size in the animal kingdom.",
+      "format": "short",
+      "source_subject": "Chameleon",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The chameleon's tongue projection is a visually spectacular, physics-defying mechanism that aligns with the high-velocity 'amazing animal facts' trend. It offers a single, observable action ideal for Shorts format, and Wikipedia's 'Chameleon' article provides a clear reference. The audience's love for surprising animal mechanics (evidenced by trending velocities over 60k views/hr) supports this choice, and the topic has not been recently covered on this channel."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Chameleon tongue launching"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Chameleon tongue launching",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "chameleon insect tongue recoil"
+      }
+    ],
+    "long_media": []
   }
 ]
