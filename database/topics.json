@@ -3039,5 +3039,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "The trending data shows massive velocity for snake-related content ('Yeh Saanp Poora Anda Bina Tode Kaise Nigal Jata Hai?'). While we have covered many specialized predators, we haven't addressed the fundamental 'how' of snake ingestion, which is a high-interest, visually stimulating mechanism that fits the 'amazing animal facts' niche perfectly."
     }
+  },
+  {
+    "timestamp": "2026-12-17T11:50:16.471663+00:00",
+    "candidates_considered": [
+      {
+        "title": "Yeh Saanp Poora Anda Bina Tode Kaise Nigal Jata Hai? \ud83d\ude31\ud83d\udc0d #shorts",
+        "channel": "Md Unique Hub",
+        "video_id": "zbovWvYrYZk",
+        "views": 1666267,
+        "hours_since_published": 27.3,
+        "velocity_score": 61141.85,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "A Baby Kangaroo\u2019s Birth Is More Difficult Than You Think!  | Amazing Animal Facts",
+        "channel": "Liya Decoding Tamil ",
+        "video_id": "QxBqm_Tz8Fo",
+        "views": 934100,
+        "hours_since_published": 47.2,
+        "velocity_score": 19799.23,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Never Touch a Penguin in Antarctica!#shorts #core #foryou",
+        "channel": "VIRAL FACT 21 \u0939\u093f\u0902\u0926\u0940 ",
+        "video_id": "135DusJs1Nw",
+        "views": 509316,
+        "hours_since_published": 42.2,
+        "velocity_score": 12062.67,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "100 \u0932\u0921\u093c\u0915\u093f\u092f\u094b\u0902 \u0928\u0947 \u0936\u093e\u0926\u0940 \u0938\u0947 \u092e\u0928\u093e \u0915\u093f\u092f\u093e \u2014 \u0938\u093f\u0930\u094d\u092b \u0907\u0938 \u20b91 \u0935\u093e\u0932\u0947 \u0921\u0949\u0915\u094d\u091f\u0930 \u0915\u0940 4 \u0936\u0930\u094d\u0924\u094b\u0902 \u0915\u0940 \u0935\u091c\u0939 \u0938\u0947! \ud83e\ude7a\u2764\ufe0f\u200d\ud83d\udd25 #shorts",
+        "channel": "Ai Kahani WorldX",
+        "video_id": "JRCB1sc9e-Q",
+        "views": 133849,
+        "hours_since_published": 31.6,
+        "velocity_score": 4230.41,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "How Can Ibex Goats Climb Almost Vertical Cliffs? \ud83d\ude31\ud83d\udc10 Amazing Animal Facts Bangla",
+        "channel": "Ridwan Wildlife",
+        "video_id": "vrQgWjk9iP0",
+        "views": 141647,
+        "hours_since_published": 34.7,
+        "velocity_score": 4077.25,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Electric truck #science #fun #shorts #entertainmen#viral #bts #trending #youtubeshorts #facts",
+        "channel": "FactX World ",
+        "video_id": "fFGGCfePWZo",
+        "views": 88808,
+        "hours_since_published": 23.3,
+        "velocity_score": 3808.25,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "The Shocking Truth About These Tiny Animals!#animallife #animals",
+        "channel": "Incredible World Journeys",
+        "video_id": "lYaINzxjQs4",
+        "views": 37822,
+        "hours_since_published": 15.8,
+        "velocity_score": 2390.69,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Keith Richards Unexpected Love Story That Lasted 40 Years \u2764\ufe0f | A Promise That Changed Everything",
+        "channel": "SoulNuvia",
+        "video_id": "NFleADJVEx8",
+        "views": 48168,
+        "hours_since_published": 22.9,
+        "velocity_score": 2100.86,
+        "matched_keyword": "inspiring true stories"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Hagfish deploying an instantaneous micro-fiber slime cloud that clogs a predator's gills the moment it is bitten",
+      "suggested_title": "Why Sharks Gag and Choke When Biting a Hagfish #Shorts",
+      "unique_angle": "Highlight the ultra-fast defense where protein threads uncoil upon contact with seawater, expanding into liters of suffocating slime in under 400 milliseconds to choke apex predators into spitting it out unharmed.",
+      "format": "short",
+      "source_subject": "Hagfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending content shows strong audience appetite for shocking animal defense mechanisms. Hagfish defense is visually striking, counterintuitive (a soft, jawless eel-like scavenger fending off apex predators like sharks), and supported by dramatic stock and scientific underwater footage showing predators instantly gagging on expanded slime."
+    }
   }
 ]

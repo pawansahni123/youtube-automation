@@ -1404,5 +1404,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-17T11:51:52.629036+00:00",
+    "topic": {
+      "chosen_topic": "Hagfish deploying an instantaneous micro-fiber slime cloud that clogs a predator's gills the moment it is bitten",
+      "suggested_title": "Why Sharks Gag and Choke When Biting a Hagfish #Shorts",
+      "unique_angle": "Highlight the ultra-fast defense where protein threads uncoil upon contact with seawater, expanding into liters of suffocating slime in under 400 milliseconds to choke apex predators into spitting it out unharmed.",
+      "format": "short",
+      "source_subject": "Hagfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending content shows strong audience appetite for shocking animal defense mechanisms. Hagfish defense is visually striking, counterintuitive (a soft, jawless eel-like scavenger fending off apex predators like sharks), and supported by dramatic stock and scientific underwater footage showing predators instantly gagging on expanded slime."
+    },
+    "short_script": {
+      "title": "Why Sharks Gag When Biting a Hagfish #Shorts",
+      "estimated_word_count": 79,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Watch this shark bite a hagfish.",
+          "visual_suggestion": "Shark biting hagfish underwater"
+        },
+        {
+          "label": "Payoff",
+          "narration": "That white burst is suffocating slime.",
+          "visual_suggestion": "Close-up slow-motion replay of white slime expanding inside shark mouth"
+        },
+        {
+          "label": "Explanation",
+          "narration": "Upon contact with seawater, the hagfish's slime expands ten thousand times its original volume in just zero point four seconds. Microscopic protein fibers instantly trap surrounding water into a thick, fibrous gel.",
+          "visual_suggestion": "Microscopic view of protein threads uncoiling and trapping seawater into dense slime"
+        },
+        {
+          "label": "Resolution",
+          "narration": "This dense mass directly blocks the predator's gills, preventing it from breathing. Choking and unable to respire, the attacker spits out its prey, letting the hagfish tie itself into a knot, wipe clean, and swim away unharmed.",
+          "visual_suggestion": "Shark coughing and releasing hagfish as hagfish ties into travelling knot to escape"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

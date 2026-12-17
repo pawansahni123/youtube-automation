@@ -1818,5 +1818,56 @@
         "url": "https://en.wikipedia.org/wiki/Snake"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-17T11:51:06.791041+00:00",
+    "topic": {
+      "chosen_topic": "Hagfish deploying an instantaneous micro-fiber slime cloud that clogs a predator's gills the moment it is bitten",
+      "suggested_title": "Why Sharks Gag and Choke When Biting a Hagfish #Shorts",
+      "unique_angle": "Highlight the ultra-fast defense where protein threads uncoil upon contact with seawater, expanding into liters of suffocating slime in under 400 milliseconds to choke apex predators into spitting it out unharmed.",
+      "format": "short",
+      "source_subject": "Hagfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending content shows strong audience appetite for shocking animal defense mechanisms. Hagfish defense is visually striking, counterintuitive (a soft, jawless eel-like scavenger fending off apex predators like sharks), and supported by dramatic stock and scientific underwater footage showing predators instantly gagging on expanded slime."
+    },
+    "research": {
+      "core_fact": "When released into seawater, hagfish slime expands to 10,000 times its original volume in just 0.4 seconds, rapidly clogging an attacker's gills.",
+      "source_excerpt": "When released in seawater, the slime expands to 10,000 times its original size in 0.4 seconds.",
+      "long_plan": null,
+      "hook_ideas": [
+        "What happens when a shark tries to swallow the slimiest animal alive?",
+        "This creature can choke a predator in under half a second.",
+        "Watch an apex predator instantly regret biting into a hagfish."
+      ],
+      "key_facts": [
+        {
+          "fact": "Hagfish slime expands to 10,000 times its volume in only 0.4 seconds upon hitting seawater.",
+          "why_it_matters": "The reaction is faster than a blink, instantly turning a mouthful of water into a suffocating mass."
+        },
+        {
+          "fact": "The slime's microscopic protein fibers trap water and clog the gills of attacking fish.",
+          "why_it_matters": "It targets the predator's respiratory system directly, forcing it to spit out the hagfish to survive."
+        }
+      ],
+      "supporting_points": [
+        "Specialized glands on the hagfish's skin exude a milky, fibrous fluid containing protein threads.",
+        "These keratin-like filaments entrain surrounding seawater into a durable, viscoelastic substance.",
+        "The dense fibrous slime blocks the predator's gill pouches, immediately impairing its ability to respire.",
+        "The attacker is forced to cough and release the hagfish to avoid suffocation.",
+        "Hagfish can then tie themselves into a travelling knot to wipe off any excess slime and swim away."
+      ],
+      "suggested_structure": [
+        "Hook: Show footage of a predatory fish snapping at a hagfish and immediately choking.",
+        "Payoff: Highlight the instant white slime cloud that expands 10,000 times in 0.4 seconds.",
+        "Explanation: Detail how the expanding protein fibers trap seawater and physically block gill respiration.",
+        "Resolution: Show the predator gagging and retreating while the hagfish escapes completely unharmed."
+      ],
+      "cta_suggestion": "Subscribe for more incredible deep-sea defense mechanisms!",
+      "reference": {
+        "title": "Hagfish",
+        "url": "https://en.wikipedia.org/wiki/Hagfish"
+      }
+    }
   }
 ]
