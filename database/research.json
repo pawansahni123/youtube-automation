@@ -1915,5 +1915,58 @@
         "url": "https://en.wikipedia.org/wiki/Chameleon"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-17T19:14:32.816981+00:00",
+    "topic": {
+      "chosen_topic": "Pufferfish rapid inflation defense mechanism",
+      "suggested_title": "How Pufferfish Inflate Instantly: The Water-Powered Defense #Shorts",
+      "unique_angle": "Pufferfish can double their body size in under a second by rapidly ingesting water through their gill openings, using specialized stomach expansion\u2014an instantly observable inflation that deters predators by making them too large to swallow.",
+      "format": "short",
+      "source_subject": "Pufferfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Pufferfish inflation is an unusual, visually striking behavior not previously covered in the channel's recent uploads, yet it aligns with the high-velocity 'amazing animal facts' trend (e.g., snake emergence at 61k velocity/hr, animal speed matching at 14k). The inflation action is easily captured on stock video from nature documentaries and amateur footage, making it ideal for Shorts. It offers a fresh angle on defense mechanics without repeating covered topics like horned lizard blood-squirting or pangolin armor, and the rapid, observable action fits the Shorts format's demand for immediate visual impact."
+    },
+    "research": {
+      "core_fact": "Pufferfish rapidly fill their elastic stomach with water, becoming almost spherical and doubling in size within a second.",
+      "source_excerpt": "The pufferfish's secondary defense mechanism, used if successfully pursued, is to fill its extremely elastic stomach with water (or air when outside the water) until it is much larger and almost spherical in shape.",
+      "long_plan": {
+        "angle": "How does a pufferfish instantly become a balloon to deter predators?",
+        "footage_queries": [
+          "pufferfish inflating underwater slow motion",
+          "close up of pufferfish taking in water",
+          "balloon fish swelling in real time"
+        ]
+      },
+      "hook_ideas": [
+        "Watch a tiny fish balloon into a giant sphere in seconds!",
+        "See the instant water gulp that saves a pufferfish!",
+        "Tiny fish turns into a spiky balloon in a blink!"
+      ],
+      "key_facts": [
+        {
+          "fact": "Pufferfish can double their body size in under a second by rapidly ingesting water.",
+          "why_it_matters": "The sudden size makes them too large for predators to swallow, providing instant defense."
+        }
+      ],
+      "supporting_points": [
+        "The inflated body becomes spherical, exposing hidden spines that deter attacks.",
+        "Water is sucked in through the mouth and gill openings, not lungs.",
+        "The elastic stomach can expand several times its normal volume.",
+        "The defense is triggered only when the fish feels threatened.",
+        "The rapid inflation is visible as the fish swells instantly on camera."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Like and subscribe for more amazing animal secrets!",
+      "reference": {
+        "title": "Tetraodontidae",
+        "url": "https://en.wikipedia.org/wiki/Tetraodontidae"
+      }
+    }
   }
 ]

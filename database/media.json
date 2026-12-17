@@ -1635,5 +1635,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-17T19:15:47.194531+00:00",
+    "topic": {
+      "chosen_topic": "Pufferfish rapid inflation defense mechanism",
+      "suggested_title": "How Pufferfish Inflate Instantly: The Water-Powered Defense #Shorts",
+      "unique_angle": "Pufferfish can double their body size in under a second by rapidly ingesting water through their gill openings, using specialized stomach expansion\u2014an instantly observable inflation that deters predators by making them too large to swallow.",
+      "format": "short",
+      "source_subject": "Pufferfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Pufferfish inflation is an unusual, visually striking behavior not previously covered in the channel's recent uploads, yet it aligns with the high-velocity 'amazing animal facts' trend (e.g., snake emergence at 61k velocity/hr, animal speed matching at 14k). The inflation action is easily captured on stock video from nature documentaries and amateur footage, making it ideal for Shorts. It offers a fresh angle on defense mechanics without repeating covered topics like horned lizard blood-squirting or pangolin armor, and the rapid, observable action fits the Shorts format's demand for immediate visual impact."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "pufferfish rapidly inflating underwater"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "pufferfish rapidly inflating underwater",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "pufferfish blowfish coral reef gulping water through"
+      },
+      {
+        "section": 4,
+        "label": "Consequence",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "pufferfish blowfish coral reef inflated with spines"
+      }
+    ],
+    "long_media": []
   }
 ]
