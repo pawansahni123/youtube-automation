@@ -1363,5 +1363,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-17T09:11:53.670857+00:00",
+    "topic": {
+      "chosen_topic": "The way snakes swallow prey whole by unhinging their jaws and using cranial kinesis.",
+      "suggested_title": "How Snakes Swallow Prey Much Bigger Than Their Own Heads \ud83d\udc0d",
+      "unique_angle": "Focusing on the 'impossible' physics of how a snake's skull isn't just unhinged, but actually uses independent moving bones to walk its mouth around the prey.",
+      "format": "short",
+      "source_subject": "Snake",
+      "related_short_title": "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending data shows massive velocity for snake-related content ('Yeh Saanp Poora Anda Bina Tode Kaise Nigal Jata Hai?'). While we have covered many specialized predators, we haven't addressed the fundamental 'how' of snake ingestion, which is a high-interest, visually stimulating mechanism that fits the 'amazing animal facts' niche perfectly."
+    },
+    "short_script": {
+      "title": "Snake Jaw Myth: No Unhinging Needed",
+      "estimated_word_count": 88,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Snakes do not unhinge.",
+          "visual_suggestion": "snake swallowing prey"
+        },
+        {
+          "label": "Payoff",
+          "narration": "The close-up shows the split lower jaw separating.",
+          "visual_suggestion": "close-up of snake lower jaw"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "A snake does not dislocate its jaw to feed. Its lower jaw is split into two halves, joined at the chin by a stretchy elastic ligament. That elastic ligament allows the halves to separate.",
+          "visual_suggestion": "snake skull with lower jaw halves"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "The two halves are independent, so each side can shift separately over the prey. The upper and lower jaws connect through the quadrate bone, allowing extreme mobility. This lets snakes consume prey with a larger diameter than their own head and body.",
+          "visual_suggestion": "snake eating prey"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

@@ -1507,5 +1507,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-17T09:13:18.893907+00:00",
+    "topic": {
+      "chosen_topic": "The way snakes swallow prey whole by unhinging their jaws and using cranial kinesis.",
+      "suggested_title": "How Snakes Swallow Prey Much Bigger Than Their Own Heads \ud83d\udc0d",
+      "unique_angle": "Focusing on the 'impossible' physics of how a snake's skull isn't just unhinged, but actually uses independent moving bones to walk its mouth around the prey.",
+      "format": "short",
+      "source_subject": "Snake",
+      "related_short_title": "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending data shows massive velocity for snake-related content ('Yeh Saanp Poora Anda Bina Tode Kaise Nigal Jata Hai?'). While we have covered many specialized predators, we haven't addressed the fundamental 'how' of snake ingestion, which is a high-interest, visually stimulating mechanism that fits the 'amazing animal facts' niche perfectly."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "snake swallowing prey"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "snake swallowing prey",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "snake python snake skull skull with lower"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "snake python snake skull eating prey"
+      }
+    ],
+    "long_media": []
   }
 ]

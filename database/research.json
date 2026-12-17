@@ -1761,5 +1761,62 @@
         "url": "https://en.wikipedia.org/wiki/Ostrich"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-17T08:56:17.568819+00:00",
+    "topic": {
+      "chosen_topic": "The way snakes swallow prey whole by unhinging their jaws and using cranial kinesis.",
+      "suggested_title": "How Snakes Swallow Prey Much Bigger Than Their Own Heads \ud83d\udc0d",
+      "unique_angle": "Focusing on the 'impossible' physics of how a snake's skull isn't just unhinged, but actually uses independent moving bones to walk its mouth around the prey.",
+      "format": "short",
+      "source_subject": "Snake",
+      "related_short_title": "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending data shows massive velocity for snake-related content ('Yeh Saanp Poora Anda Bina Tode Kaise Nigal Jata Hai?'). While we have covered many specialized predators, we haven't addressed the fundamental 'how' of snake ingestion, which is a high-interest, visually stimulating mechanism that fits the 'amazing animal facts' niche perfectly."
+    },
+    "research": {
+      "core_fact": "A snake does not dislocate its jaw to feed; instead, its lower jaw consists of two separate halves joined at the chin by a stretchy elastic ligament.",
+      "source_excerpt": "Between the two halves of the lower jaw at the chin there is an elastic ligament that allows for a separation.",
+      "long_plan": {
+        "angle": "How snakes detect prey through ground vibrations and chemical trails without external ears",
+        "footage_queries": [
+          "rattlesnake resting jaw on sand",
+          "garter snake flicking forked tongue",
+          "green anaconda tongue flicking underwater"
+        ]
+      },
+      "hook_ideas": [
+        "Snakes do not actually unhinge or dislocate their jaws.",
+        "Think snakes dislocate their jaws to eat? That is completely false.",
+        "Here is how a snake's skull actually stretches around massive meals."
+      ],
+      "key_facts": [
+        {
+          "fact": "A snake's lower jaw is split into two halves linked by an elastic ligament rather than a fused chin joint.",
+          "why_it_matters": "It debunks the universal myth that snakes must break or dislocate their jaw bones to swallow large prey."
+        },
+        {
+          "fact": "The upper and lower jaws are connected by an elongated hinge called the quadrate bone, allowing extreme mobility.",
+          "why_it_matters": "It explains the structural mechanics behind cranial kinesis that permit prey wider than the snake's body to pass through."
+        }
+      ],
+      "supporting_points": [
+        "Snakes have skulls with fewer fused sutures and hypermobile articulations compared to their lizard relatives.",
+        "The quadrate bone acts as an extra movable joint between the upper skull and lower jaw.",
+        "Because the two halves of the lower jaw are independent, each side can shift separately over the prey.",
+        "The braincase remains completely closed and heavily protected while the surrounding facial bones flex.",
+        "This jaw structure lets snakes consume prey with a larger diameter than their own head and body."
+      ],
+      "suggested_structure": [
+        "Hook: Bust the myth that snakes dislocate their jaws to swallow prey.",
+        "Payoff: Reveal the split lower jaw expanding outward via the chin's elastic ligament.",
+        "Explanation: Detail how the quadrate bone hinge and independent jaw sides operate together."
+      ],
+      "cta_suggestion": "Subscribe to see more myths about animal anatomy busted!",
+      "reference": {
+        "title": "Snake",
+        "url": "https://en.wikipedia.org/wiki/Snake"
+      }
+    }
   }
 ]
