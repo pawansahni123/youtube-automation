@@ -1680,5 +1680,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-18T08:46:33.829468+00:00",
+    "topic": {
+      "chosen_topic": "Bombardier beetle spraying a boiling 100\u00b0C chemical jet from a steerable abdominal turret to repel predators",
+      "suggested_title": "Why You Should Never Touch a Bombardier Beetle \ud83d\udca5 #Shorts",
+      "unique_angle": "Explains the insect's internal dual-chamber engine: mixing hydroquinone and hydrogen peroxide to trigger a 212\u00b0F chemical blast at 500 pulses per second without incinerating its own body.",
+      "format": "short",
+      "source_subject": "Bombardier beetle",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity trends are dominated by extreme animal abilities (over 14k views/hr). The Bombardier beetle's pulsed chemical defense provides visually striking, high-retention mechanics distinct from previously covered topics like the horned lizard or hagfish."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Bombardier beetle spraying chemical jet from"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Bombardier beetle spraying chemical jet from",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Chemical Reaction",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "bombardier beetle beetle toad Diagram showing internal"
+      },
+      {
+        "section": 4,
+        "label": "Turret Defense",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "bombardier beetle beetle toad Macro shot of"
+      }
+    ],
+    "long_media": []
   }
 ]

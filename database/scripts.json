@@ -1522,5 +1522,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-18T08:43:43.649774+00:00",
+    "topic": {
+      "chosen_topic": "Bombardier beetle spraying a boiling 100\u00b0C chemical jet from a steerable abdominal turret to repel predators",
+      "suggested_title": "Why You Should Never Touch a Bombardier Beetle \ud83d\udca5 #Shorts",
+      "unique_angle": "Explains the insect's internal dual-chamber engine: mixing hydroquinone and hydrogen peroxide to trigger a 212\u00b0F chemical blast at 500 pulses per second without incinerating its own body.",
+      "format": "short",
+      "source_subject": "Bombardier beetle",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-velocity trends are dominated by extreme animal abilities (over 14k views/hr). The Bombardier beetle's pulsed chemical defense provides visually striking, high-retention mechanics distinct from previously covered topics like the horned lizard or hagfish."
+    },
+    "short_script": {
+      "title": "Why You Should Never Touch a Bombardier Beetle",
+      "estimated_word_count": 81,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This beetle shoots boiling liquid.",
+          "visual_suggestion": "Bombardier beetle spraying chemical jet from abdomen"
+        },
+        {
+          "label": "Payoff",
+          "narration": "That blast is near one hundred degrees Celsius.",
+          "visual_suggestion": "Slow motion close-up replay of bombardier beetle releasing steaming chemical spray"
+        },
+        {
+          "label": "Chemical Reaction",
+          "narration": "Inside separate chambers, it stores hydroquinone and hydrogen peroxide. When attacked, it mixes them with catalytic enzymes, creating an exothermic reaction that vaporizes a fifth of the fluid into steam.",
+          "visual_suggestion": "Diagram showing internal dual chambers and reaction chamber of a bombardier beetle"
+        },
+        {
+          "label": "Turret Defense",
+          "narration": "Extreme pressure seals its internal valves for protection while ejecting seventy rapid microexplosions at five hundred pulses per second. Best of all, its abdominal tip can swivel two hundred seventy degrees to aim at anything.",
+          "visual_suggestion": "Macro shot of bombardier beetle swiveling its abdomen tip to spray an approaching predator"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
