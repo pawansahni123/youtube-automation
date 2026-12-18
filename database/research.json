@@ -2137,5 +2137,50 @@
         "url": "https://en.wikipedia.org/wiki/Beaver"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-18T19:12:16.864673+00:00",
+    "topic": {
+      "chosen_topic": "Beavers cutting down huge trees without machines",
+      "suggested_title": "How Beavers Fell Giant Trees Without Machines: Nature\u2019s Chainsaw #Shorts",
+      "unique_angle": "The orange iron-reinforced incisors of beavers act like built-in chainsaws, but the real feat is their precise jaw leverage and gnawing rhythm that topples massive trees in seconds\u2014no electricity or human tools required.",
+      "format": "short",
+      "source_subject": "Beaver",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending video 'How Beavers Cut Down Huge Trees Without Machines #shorts #nature #wildlife' achieves 37,449.56 views/hr velocity, the highest among animal fact trends, yet the channel's published beaver topic focuses on tooth coloration, not the cutting mechanism. This choice targets the observable action with abundant stock video of beavers gnawing trees, avoids repeating the teeth theme, and leverages the strong audience interest in high-velocity animal mechanics."
+    },
+    "research": {
+      "core_fact": "Beavers alternate left and right side bites when gnawing down trees.",
+      "source_excerpt": "When chewing down a tree, beavers switch between biting with the left and right side of the mouth.",
+      "long_plan": null,
+      "hook_ideas": [
+        "Watch a beaver switch gnawing sides mid-bite",
+        "Nature\u2019s built-in tree-feller switches sides",
+        "No chainsaw needed\u2014just alternating bites"
+      ],
+      "key_facts": [
+        {
+          "fact": "Beavers gnaw trees by alternating left and right mouth sides",
+          "why_it_matters": "It reveals the secret behind their speed and precision without tools"
+        }
+      ],
+      "supporting_points": [
+        "Beavers\u2019 orange enamel-reinforced incisors stay sharp through constant gnawing on wood",
+        "Powerful neck muscles drive the alternating bite motion for effective leverage",
+        "Cut branches are carried using the same jaw and neck strength after the tree falls",
+        "Beavers can handle trees up to 15 cm wide, relying on this rhythmic switching pattern"
+      ],
+      "suggested_structure": [
+        "Hook: Quick clip of a beaver switching gnawing sides mid-bite",
+        "Payoff: Shows how the left-right rhythm enables rapid tree felling without machines",
+        "Explanation: Iron-reinforced incisors and coordinated jaw leverage work as a natural cutting system"
+      ],
+      "cta_suggestion": "Follow for more animal mechanics caught on camera",
+      "reference": {
+        "title": "Beaver",
+        "url": "https://en.wikipedia.org/wiki/Beaver"
+      }
+    }
   }
 ]

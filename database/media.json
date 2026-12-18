@@ -1822,5 +1822,57 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-18T19:16:07.925966+00:00",
+    "topic": {
+      "chosen_topic": "Beavers cutting down huge trees without machines",
+      "suggested_title": "How Beavers Fell Giant Trees Without Machines: Nature\u2019s Chainsaw #Shorts",
+      "unique_angle": "The orange iron-reinforced incisors of beavers act like built-in chainsaws, but the real feat is their precise jaw leverage and gnawing rhythm that topples massive trees in seconds\u2014no electricity or human tools required.",
+      "format": "short",
+      "source_subject": "Beaver",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending video 'How Beavers Cut Down Huge Trees Without Machines #shorts #nature #wildlife' achieves 37,449.56 views/hr velocity, the highest among animal fact trends, yet the channel's published beaver topic focuses on tooth coloration, not the cutting mechanism. This choice targets the observable action with abundant stock video of beavers gnawing trees, avoids repeating the teeth theme, and leverages the strong audience interest in high-velocity animal mechanics."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "beaver gnawing tree trunk switching sides"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "beaver gnawing tree trunk switching sides",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "beaver tree water close up orange"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "beaver tree water felling large trunk"
+      },
+      {
+        "section": 5,
+        "label": "Fact 3",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_05.mp4",
+        "query": "beaver tree water carrying branch in"
+      }
+    ],
+    "long_media": []
   }
 ]

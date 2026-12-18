@@ -3561,5 +3561,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Beavers felling trees is currently the highest-velocity trend in the animal facts niche (over 36,000 views/hour). Focusing on the surprising chemical and mechanical secret behind this feat\u2014iron-infused orange enamel that self-sharpens\u2014provides an intriguing visual hook with abundant close-up stock footage of beaver gnawing behavior."
     }
+  },
+  {
+    "timestamp": "2026-12-18T19:10:58.754621+00:00",
+    "candidates_considered": [
+      {
+        "title": "How Beavers Cut Down Huge Trees Without Machines #shorts #nature #wildlife",
+        "channel": "Arjun UK",
+        "video_id": "KNsInY0blV0",
+        "views": 470674,
+        "hours_since_published": 12.6,
+        "velocity_score": 37449.56,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83d\udc3e Amazing Animals You\u2019ve Never Seen Before! \ud83e\udd81\ud83d\udc2f | Animal World \ud83c\udf0d#AnimalTransformation\u00a0\u00a0#Shorts",
+        "channel": "Animals King",
+        "video_id": "KOUQEimmoUc",
+        "views": 718780,
+        "hours_since_published": 29.6,
+        "velocity_score": 24256.12,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Which Animal Matches Your Speed? \u26a1\ud83d\udd25 #animals #facts #shorts #shortsfeed #shorts",
+        "channel": "Higher Sight ",
+        "video_id": "4AIQY_Rx1h0",
+        "views": 618612,
+        "hours_since_published": 39.1,
+        "velocity_score": 15809.76,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Golden Snub Nosed Monkey Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "6VdhIM4gwt4",
+        "views": 183762,
+        "hours_since_published": 16.3,
+        "velocity_score": 11282.09,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "#funny #flipsters #comedy #comedy #experiment #fun #funnymoment #science",
+        "channel": "Masti Kids",
+        "video_id": "jntoTX6yr00",
+        "views": 159837,
+        "hours_since_published": 36.1,
+        "velocity_score": 4424.4,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "How Long Animals Live! \ud83d\ude31 From 1 Year to 4,309 Years! \ud83d\udc22\ud83e\udd88 #shorts #animals",
+        "channel": "AL Facts Telugu",
+        "video_id": "oNpGW585Zuk",
+        "views": 128231,
+        "hours_since_published": 39.2,
+        "velocity_score": 3269.38,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "How Do Zookeepers Bathe Tigers Without Touching Them? #trending #facts",
+        "channel": "Rare Zone",
+        "video_id": "x2jdv8gdEWw",
+        "views": 74723,
+        "hours_since_published": 31.1,
+        "velocity_score": 2401.16,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Cats Physics Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "28SCE-cM9ec",
+        "views": 92473,
+        "hours_since_published": 38.9,
+        "velocity_score": 2378.72,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Beavers cutting down huge trees without machines",
+      "suggested_title": "How Beavers Fell Giant Trees Without Machines: Nature\u2019s Chainsaw #Shorts",
+      "unique_angle": "The orange iron-reinforced incisors of beavers act like built-in chainsaws, but the real feat is their precise jaw leverage and gnawing rhythm that topples massive trees in seconds\u2014no electricity or human tools required.",
+      "format": "short",
+      "source_subject": "Beaver",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending video 'How Beavers Cut Down Huge Trees Without Machines #shorts #nature #wildlife' achieves 37,449.56 views/hr velocity, the highest among animal fact trends, yet the channel's published beaver topic focuses on tooth coloration, not the cutting mechanism. This choice targets the observable action with abundant stock video of beavers gnawing trees, avoids repeating the teeth theme, and leverages the strong audience interest in high-velocity animal mechanics."
+    }
   }
 ]

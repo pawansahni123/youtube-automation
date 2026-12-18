@@ -1650,5 +1650,51 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-18T19:15:47.123654+00:00",
+    "topic": {
+      "chosen_topic": "Beavers cutting down huge trees without machines",
+      "suggested_title": "How Beavers Fell Giant Trees Without Machines: Nature\u2019s Chainsaw #Shorts",
+      "unique_angle": "The orange iron-reinforced incisors of beavers act like built-in chainsaws, but the real feat is their precise jaw leverage and gnawing rhythm that topples massive trees in seconds\u2014no electricity or human tools required.",
+      "format": "short",
+      "source_subject": "Beaver",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending video 'How Beavers Cut Down Huge Trees Without Machines #shorts #nature #wildlife' achieves 37,449.56 views/hr velocity, the highest among animal fact trends, yet the channel's published beaver topic focuses on tooth coloration, not the cutting mechanism. This choice targets the observable action with abundant stock video of beavers gnawing trees, avoids repeating the teeth theme, and leverages the strong audience interest in high-velocity animal mechanics."
+    },
+    "short_script": {
+      "title": "Beavers Fell Giant Trees Without Machines: Nature's Chainsaw",
+      "estimated_word_count": 65,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Watch a beaver switch gnawing sides.",
+          "visual_suggestion": "beaver gnawing tree trunk switching sides"
+        },
+        {
+          "label": "Payoff",
+          "narration": "The left-right rhythm topples trees without machines.",
+          "visual_suggestion": "close-up beaver jaws alternating left and right bites on wood"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Their orange, iron-reinforced incisors act like built-in chainsaws, staying razor-sharp from constant gnawing on wood all day.",
+          "visual_suggestion": "close-up beaver orange incisors gnawing wood"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "Powerful neck muscles drive that alternating bite for leverage, letting them fell massive trees up to 15 centimeters wide without machines.",
+          "visual_suggestion": "beaver felling large tree trunk"
+        },
+        {
+          "label": "Fact 3",
+          "narration": "After the tree falls, they carry branches using the same jaw and neck strength.",
+          "visual_suggestion": "beaver carrying branch in mouth"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
