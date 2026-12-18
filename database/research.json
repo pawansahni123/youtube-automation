@@ -2077,5 +2077,65 @@
         "url": "https://en.wikipedia.org/wiki/Cuttlefish"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-18T17:53:13.962234+00:00",
+    "topic": {
+      "chosen_topic": "Beavers have iron-reinforced orange enamel on their front incisors that self-sharpens into a chisel edge as they gnaw through trees",
+      "suggested_title": "Why Beavers Have Rusty Orange Teeth #Shorts",
+      "unique_angle": "Most people assume a beaver's orange teeth are stained or decaying, but the color actually comes from iron infused directly into the enamel, creating self-sharpening chisels tough enough to fell mature hardwood trees without breaking.",
+      "format": "short",
+      "source_subject": "Beaver",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Beavers felling trees is currently the highest-velocity trend in the animal facts niche (over 36,000 views/hour). Focusing on the surprising chemical and mechanical secret behind this feat\u2014iron-infused orange enamel that self-sharpens\u2014provides an intriguing visual hook with abundant close-up stock footage of beaver gnawing behavior."
+    },
+    "research": {
+      "core_fact": "A beaver's front incisors are visibly orange because iron compounds color their thick enamel.",
+      "source_excerpt": "The incisors are covered in a thick enamel that is colored orange or reddish-brown by iron compounds.",
+      "long_plan": null,
+      "hook_ideas": [
+        "Those aren't rotten teeth \u2014 beavers are born with iron-reinforced chisels.",
+        "A beaver's teeth are orange because they're literally infused with iron.",
+        "That rusty color is iron \u2014 nature's armor on a rodent's chisels."
+      ],
+      "key_facts": [
+        {
+          "fact": "The orange or reddish-brown color of a beaver's incisors comes from iron compounds built into the thick enamel.",
+          "why_it_matters": "It instantly corrects the common assumption that the teeth are stained or decaying \u2014 a genuine surprise moment in the first seconds."
+        },
+        {
+          "fact": "Beavers have four chisel-shaped incisors that continue to grow throughout their lives.",
+          "why_it_matters": "It frames the teeth as constantly renewed tools built for a lifetime of cutting wood, which makes the gnawing obsession make sense."
+        },
+        {
+          "fact": "Beavers can cut down a tree up to 15 cm (6 in) wide in less than 50 minutes.",
+          "why_it_matters": "It gives viewers a concrete measure of the cutting power behind those iron-tinted chisels."
+        },
+        {
+          "fact": "While chewing down a tree, beavers switch between biting with the left and right side of the mouth.",
+          "why_it_matters": "It's a subtle, visible behavior viewers can look for in the footage, encouraging a rewatch."
+        }
+      ],
+      "supporting_points": [
+        "The color is in the enamel itself, not a surface stain \u2014 the iron compounds are part of the tooth's structure, so the orange is there for life.",
+        "Those four incisors never stop growing, so a beaver's whole lifestyle revolves around putting them to work on wood.",
+        "The teeth are true working chisels: with them, a beaver can fell a tree up to 15 cm (6 in) wide in under 50 minutes, while trees 25 cm (10 in) or wider may take hours.",
+        "Alternating bites between the left and right sides of the mouth keeps the gnawing steady as the beaver works through a trunk.",
+        "The bite is anchored by a large skull, powerful chewing muscles, and lower incisor roots nearly as long as the entire lower jaw.",
+        "A beaver's lips close behind the incisors, letting it cut and bite wood even while submerged without taking in water."
+      ],
+      "suggested_structure": [
+        "Hook (0-2s): Extreme close-up of a beaver mid-gnaw with orange teeth flashing \u2014 'Those aren't rotten teeth.'",
+        "Payoff (2-8s): Reveal the fact \u2014 the orange color is iron, built directly into the thick enamel.",
+        "Explanation (8-25s): Gnawing footage while explaining the mechanism \u2014 iron-colored enamel on chisel-shaped incisors that grow for life, felling trees in under an hour; slow-mo of the left-right bite switching.",
+        "Closer (25-30s): One-line recap \u2014 'Stained? No. Reinforced.' \u2014 then the CTA."
+      ],
+      "cta_suggestion": "Follow for more animal facts that sound made up but are 100% real.",
+      "reference": {
+        "title": "Beaver",
+        "url": "https://en.wikipedia.org/wiki/Beaver"
+      }
+    }
   }
 ]

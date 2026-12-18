@@ -1609,5 +1609,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-18T17:54:20.326097+00:00",
+    "topic": {
+      "chosen_topic": "Beavers have iron-reinforced orange enamel on their front incisors that self-sharpens into a chisel edge as they gnaw through trees",
+      "suggested_title": "Why Beavers Have Rusty Orange Teeth #Shorts",
+      "unique_angle": "Most people assume a beaver's orange teeth are stained or decaying, but the color actually comes from iron infused directly into the enamel, creating self-sharpening chisels tough enough to fell mature hardwood trees without breaking.",
+      "format": "short",
+      "source_subject": "Beaver",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Beavers felling trees is currently the highest-velocity trend in the animal facts niche (over 36,000 views/hour). Focusing on the surprising chemical and mechanical secret behind this feat\u2014iron-infused orange enamel that self-sharpens\u2014provides an intriguing visual hook with abundant close-up stock footage of beaver gnawing behavior."
+    },
+    "short_script": {
+      "title": "Why Beavers Have Rusty Orange Teeth #Shorts",
+      "estimated_word_count": 65,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Those aren't rotten teeth.",
+          "visual_suggestion": "beaver gnawing tree trunk"
+        },
+        {
+          "label": "Payoff",
+          "narration": "The orange is iron built into the enamel.",
+          "visual_suggestion": "close-up of beaver's orange front teeth"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Those four incisors grow for life. The iron-colored enamel forms thick chisel edges as the beaver gnaws through hardwood trunks.",
+          "visual_suggestion": "beaver chewing tree trunk"
+        },
+        {
+          "label": "Closer",
+          "narration": "With those chisels, a beaver can fell a tree up to six inches wide in under fifty minutes. Stained? No. Reinforced. Nature built these orange teeth to last a lifetime of cutting wood.",
+          "visual_suggestion": "beaver standing by felled tree"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

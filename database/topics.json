@@ -3474,5 +3474,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Cuttlefish camouflage is a visually striking, high\u2011speed natural mechanism that fits the 'amazing animal facts' niche and has abundant stock footage of the instant color change. It isn\u2019t covered by any of the recent titles, ensuring freshness, and the rapid 200\u202fms transformation provides a compelling hook for short\u2011form content that aligns with the channel\u2019s high\u2011velocity trends."
     }
+  },
+  {
+    "timestamp": "2026-12-18T17:48:27.834915+00:00",
+    "candidates_considered": [
+      {
+        "title": "How Beavers Cut Down Huge Trees Without Machines #shorts #nature #wildlife",
+        "channel": "Arjun UK",
+        "video_id": "KNsInY0blV0",
+        "views": 410534,
+        "hours_since_published": 11.2,
+        "velocity_score": 36590.55,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83d\udc3e Amazing Animals You\u2019ve Never Seen Before! \ud83e\udd81\ud83d\udc2f | Animal World \ud83c\udf0d#AnimalTransformation\u00a0\u00a0#Shorts",
+        "channel": "Animals King",
+        "video_id": "KOUQEimmoUc",
+        "views": 697038,
+        "hours_since_published": 28.3,
+        "velocity_score": 24643.91,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Which Animal Matches Your Speed? \u26a1\ud83d\udd25 #animals #facts #shorts #shortsfeed #shorts",
+        "channel": "Higher Sight ",
+        "video_id": "4AIQY_Rx1h0",
+        "views": 593104,
+        "hours_since_published": 37.8,
+        "velocity_score": 15698.91,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Golden Snub Nosed Monkey Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "6VdhIM4gwt4",
+        "views": 172068,
+        "hours_since_published": 14.9,
+        "velocity_score": 11517.74,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "#funny #flipsters #comedy #comedy #experiment #fun #funnymoment #science",
+        "channel": "Masti Kids",
+        "video_id": "jntoTX6yr00",
+        "views": 154899,
+        "hours_since_published": 34.8,
+        "velocity_score": 4453.98,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "How Long Animals Live! \ud83d\ude31 From 1 Year to 4,309 Years! \ud83d\udc22\ud83e\udd88 #shorts #animals",
+        "channel": "AL Facts Telugu",
+        "video_id": "oNpGW585Zuk",
+        "views": 123154,
+        "hours_since_published": 37.9,
+        "velocity_score": 3251.74,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83d\udd25\u0c1c\u0c02\u0c24\u0c41\u0c35\u0c41\u0c32\u0c41 \u0c1a\u0c47\u0c38\u0c3f\u0c28 Funny Moments\ud83d\ude02| part 10 | Telugu  Shorts Animals funny #Shorts #funny #comedy #trend",
+        "channel": "Shashi facts telugu ",
+        "video_id": "agA1tGSKoIE",
+        "views": 81428,
+        "hours_since_published": 31.0,
+        "velocity_score": 2624.57,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "How Do Zookeepers Bathe Tigers Without Touching Them? #trending #facts",
+        "channel": "Rare Zone",
+        "video_id": "x2jdv8gdEWw",
+        "views": 74200,
+        "hours_since_published": 29.8,
+        "velocity_score": 2492.35,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Beavers have iron-reinforced orange enamel on their front incisors that self-sharpens into a chisel edge as they gnaw through trees",
+      "suggested_title": "Why Beavers Have Rusty Orange Teeth #Shorts",
+      "unique_angle": "Most people assume a beaver's orange teeth are stained or decaying, but the color actually comes from iron infused directly into the enamel, creating self-sharpening chisels tough enough to fell mature hardwood trees without breaking.",
+      "format": "short",
+      "source_subject": "Beaver",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Beavers felling trees is currently the highest-velocity trend in the animal facts niche (over 36,000 views/hour). Focusing on the surprising chemical and mechanical secret behind this feat\u2014iron-infused orange enamel that self-sharpens\u2014provides an intriguing visual hook with abundant close-up stock footage of beaver gnawing behavior."
+    }
   }
 ]

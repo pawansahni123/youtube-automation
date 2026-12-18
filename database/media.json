@@ -1777,5 +1777,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-18T17:55:26.737694+00:00",
+    "topic": {
+      "chosen_topic": "Beavers have iron-reinforced orange enamel on their front incisors that self-sharpens into a chisel edge as they gnaw through trees",
+      "suggested_title": "Why Beavers Have Rusty Orange Teeth #Shorts",
+      "unique_angle": "Most people assume a beaver's orange teeth are stained or decaying, but the color actually comes from iron infused directly into the enamel, creating self-sharpening chisels tough enough to fell mature hardwood trees without breaking.",
+      "format": "short",
+      "source_subject": "Beaver",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Beavers felling trees is currently the highest-velocity trend in the animal facts niche (over 36,000 views/hour). Focusing on the surprising chemical and mechanical secret behind this feat\u2014iron-infused orange enamel that self-sharpens\u2014provides an intriguing visual hook with abundant close-up stock footage of beaver gnawing behavior."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "beaver gnawing tree trunk"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "beaver gnawing tree trunk",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "beaver teeth tree trunk chewing tree trunk"
+      },
+      {
+        "section": 4,
+        "label": "Closer",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "beaver teeth tree trunk standing by felled"
+      }
+    ],
+    "long_media": []
   }
 ]
