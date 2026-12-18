@@ -1725,5 +1725,57 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-18T11:49:54.471747+00:00",
+    "topic": {
+      "chosen_topic": "Cuttlefish's rapid color\u2011changing camouflage",
+      "suggested_title": "Cuttlefish' Instant Invisibility: The Science Behind Their Flash-Changing Skin",
+      "unique_angle": "Highlight how cuttlefish can switch their skin pattern and texture in under 200\u202fms using specialized chromatophore cells, creating a real\u2011time invisibility cloak that outperforms the human eye and fuels stunning underwater footage.",
+      "format": "short",
+      "source_subject": "Cuttlefish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Cuttlefish camouflage is a visually striking, high\u2011speed natural mechanism that fits the 'amazing animal facts' niche and has abundant stock footage of the instant color change. It isn\u2019t covered by any of the recent titles, ensuring freshness, and the rapid 200\u202fms transformation provides a compelling hook for short\u2011form content that aligns with the channel\u2019s high\u2011velocity trends."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "cuttlefish changing color"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "cuttlefish changing color",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "cuttlefish chromatophores coral reef camouflage on sand"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "cuttlefish chromatophores coral reef signaling display"
+      },
+      {
+        "section": 5,
+        "label": "Fact 3",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_05.mp4",
+        "query": "cuttlefish chromatophores coral reef engineers testing adaptive"
+      }
+    ],
+    "long_media": []
   }
 ]

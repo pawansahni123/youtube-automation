@@ -1563,5 +1563,51 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-18T11:49:42.435987+00:00",
+    "topic": {
+      "chosen_topic": "Cuttlefish's rapid color\u2011changing camouflage",
+      "suggested_title": "Cuttlefish' Instant Invisibility: The Science Behind Their Flash-Changing Skin",
+      "unique_angle": "Highlight how cuttlefish can switch their skin pattern and texture in under 200\u202fms using specialized chromatophore cells, creating a real\u2011time invisibility cloak that outperforms the human eye and fuels stunning underwater footage.",
+      "format": "short",
+      "source_subject": "Cuttlefish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Cuttlefish camouflage is a visually striking, high\u2011speed natural mechanism that fits the 'amazing animal facts' niche and has abundant stock footage of the instant color change. It isn\u2019t covered by any of the recent titles, ensuring freshness, and the rapid 200\u202fms transformation provides a compelling hook for short\u2011form content that aligns with the channel\u2019s high\u2011velocity trends."
+    },
+    "short_script": {
+      "title": "Cuttlefish Instant Invisibility: One\u2011Second Camouflage Revealed",
+      "estimated_word_count": 65,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Watch cuttlefish vanish instantly",
+          "visual_suggestion": "cuttlefish changing color"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Skin shifts color and texture in milliseconds",
+          "visual_suggestion": "cuttlefish skin texture change"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Within a single second the cuttlefish matches sand, algae, or rock in real time by expanding pigment sacs across its mantle.",
+          "visual_suggestion": "cuttlefish camouflage on sand"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "The same rapid display also sends warning flashes to predators and signals to mates, making its skin a living communication screen.",
+          "visual_suggestion": "cuttlefish signaling display"
+        },
+        {
+          "label": "Fact 3",
+          "narration": "Engineers copy this mechanism to design adaptive camouflage fabrics and responsive displays.",
+          "visual_suggestion": "engineers testing adaptive fabric"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
