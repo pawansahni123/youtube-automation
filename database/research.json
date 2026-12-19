@@ -2332,5 +2332,57 @@
         "url": "https://en.wikipedia.org/wiki/Great_grey_owl"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-19T18:46:49.773060+00:00",
+    "topic": {
+      "chosen_topic": "Hippopotamuses cannot swim or float due to their extremely dense skeletal structure; instead, they gallop and bounce along riverbeds underwater like astronauts on the moon",
+      "suggested_title": "Why Hippos Can't Actually Swim #Shorts",
+      "unique_angle": "Subvert the common assumption that hippos are aquatic swimmers by revealing they are too dense to float, showing how they actually 'moonwalk' and gallop along the bottom of riverbeds at 5 mph.",
+      "format": "short",
+      "source_subject": "Hippopotamus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Top trends show massive engagement for wildlife physics and surprising animal mechanics. Hippopotamus underwater locomotion defies everyday intuition (people assume aquatic giants swim), creating an instant curiosity hook with abundant, high-retention underwater stock footage."
+    },
+    "research": {
+      "core_fact": "A hippo sinks and moves along the bottom of the water.",
+      "source_excerpt": "Their skeletal structures are graviportal, adapted to carrying their enormous weight, and their dense bones and low centre of gravity allows them to sink and move along the bottom of the water.",
+      "long_plan": null,
+      "hook_ideas": [
+        "Hippos don't swim; they sink and move along the riverbed bottom.",
+        "You think hippos float? Their dense bones keep them bottom-walking.",
+        "This hippo's dense bones let it sink along the bottom."
+      ],
+      "key_facts": [
+        {
+          "fact": "Hippos have dense bones and a low centre of gravity.",
+          "why_it_matters": "This is the mechanism that lets them sink and move along the bottom of the water."
+        },
+        {
+          "fact": "Hippos have small legs (relative to other megafauna) because the water in which they live reduces the weight burden.",
+          "why_it_matters": "This supports the idea that water reduces the weight burden, helping them stay low and move along the bottom."
+        },
+        {
+          "fact": "The eyes, ears, and nostrils of hippos are placed high on the roof of their skulls.",
+          "why_it_matters": "This allows those organs to remain above the surface while the rest of the body is submerged."
+        }
+      ],
+      "supporting_points": [
+        "Their skeletal structures are graviportal, adapted to carrying their enormous weight.",
+        "Their dense bones and low centre of gravity allow them to sink and move along the bottom of the water.",
+        "Hippos have small legs (relative to other megafauna) because the water in which they live reduces the weight burden."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Follow for more surprising animal facts.",
+      "reference": {
+        "title": "Hippopotamus",
+        "url": "https://en.wikipedia.org/wiki/Hippopotamus"
+      }
+    }
   }
 ]

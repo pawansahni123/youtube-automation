@@ -1824,5 +1824,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-19T18:47:51.641034+00:00",
+    "topic": {
+      "chosen_topic": "Hippopotamuses cannot swim or float due to their extremely dense skeletal structure; instead, they gallop and bounce along riverbeds underwater like astronauts on the moon",
+      "suggested_title": "Why Hippos Can't Actually Swim #Shorts",
+      "unique_angle": "Subvert the common assumption that hippos are aquatic swimmers by revealing they are too dense to float, showing how they actually 'moonwalk' and gallop along the bottom of riverbeds at 5 mph.",
+      "format": "short",
+      "source_subject": "Hippopotamus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Top trends show massive engagement for wildlife physics and surprising animal mechanics. Hippopotamus underwater locomotion defies everyday intuition (people assume aquatic giants swim), creating an instant curiosity hook with abundant, high-retention underwater stock footage."
+    },
+    "short_script": {
+      "title": "Why Hippos Can't Actually Swim",
+      "estimated_word_count": 69,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Hippos don't swim, they sink.",
+          "visual_suggestion": "hippo walking underwater along riverbed"
+        },
+        {
+          "label": "Payoff",
+          "narration": "They gallop along the riverbed bottom instead.",
+          "visual_suggestion": "hippo bouncing along riverbed bottom underwater"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "A hippo's skeleton is graviportal, made of extremely dense bone to support its massive weight on land, and its low center of gravity helps it sink.",
+          "visual_suggestion": "close-up of hippo legs moving along underwater riverbed"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "That density means they cannot float, so they walk and bounce along the riverbed bottom at five miles per hour, with eyes and nostrils high enough to breathe above the surface.",
+          "visual_suggestion": "hippo eyes and nostrils above water surface"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

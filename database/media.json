@@ -2016,5 +2016,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-19T18:48:03.257371+00:00",
+    "topic": {
+      "chosen_topic": "Hippopotamuses cannot swim or float due to their extremely dense skeletal structure; instead, they gallop and bounce along riverbeds underwater like astronauts on the moon",
+      "suggested_title": "Why Hippos Can't Actually Swim #Shorts",
+      "unique_angle": "Subvert the common assumption that hippos are aquatic swimmers by revealing they are too dense to float, showing how they actually 'moonwalk' and gallop along the bottom of riverbeds at 5 mph.",
+      "format": "short",
+      "source_subject": "Hippopotamus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Top trends show massive engagement for wildlife physics and surprising animal mechanics. Hippopotamus underwater locomotion defies everyday intuition (people assume aquatic giants swim), creating an instant curiosity hook with abundant, high-retention underwater stock footage."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "hippo walking underwater along riverbed"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "hippo walking underwater along riverbed",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "hippopotamus riverbed underwater close up of"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "hippopotamus riverbed underwater hippo eyes and"
+      }
+    ],
+    "long_media": []
   }
 ]

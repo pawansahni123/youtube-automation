@@ -3909,5 +3909,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Animal mechanism videos showcasing unique hunting feats are performing strongly both on the channel and across trending Shorts. This topic provides an entirely fresh mechanism (acoustic triangulation through snow) distinct from recent strike/defense uploads, and has an abundance of readily available, dramatic slow-motion stock footage of owls hovering and punching headfirst into snowbanks."
     }
+  },
+  {
+    "timestamp": "2026-12-19T18:41:10.744147+00:00",
+    "candidates_considered": [
+      {
+        "title": "How Beavers Cut Down Huge Trees Without Machines #shorts #nature #wildlife",
+        "channel": "Arjun UK",
+        "video_id": "KNsInY0blV0",
+        "views": 732665,
+        "hours_since_published": 36.1,
+        "velocity_score": 20301.61,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Funny Secrets About Hamsters \ud83d\ude02\ud83d\udc39 |#shorts |",
+        "channel": "GENERAL FACTS XYZ",
+        "video_id": "smWvPTFI7rs",
+        "views": 381589,
+        "hours_since_published": 27.1,
+        "velocity_score": 14056.79,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "3 Animals That Have the STRANGEST Motherhood Stories! \ud83d\ude31 | Interesting Tamil Facts #Shorts #facts",
+        "channel": "Madhan Facts ",
+        "video_id": "jNg-0PJngLk",
+        "views": 310937,
+        "hours_since_published": 30.7,
+        "velocity_score": 10112.92,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "INCREDIBLE ANIMAL TRANSFORMATIONS! From Baby to Fully Grown \ud83d\udc3e #animals #transformation",
+        "channel": "WildDudeYT",
+        "video_id": "zIwFZrul_pQ",
+        "views": 219369,
+        "hours_since_published": 29.6,
+        "velocity_score": 7420.07,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Golden Snub Nosed Monkey Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "6VdhIM4gwt4",
+        "views": 243791,
+        "hours_since_published": 39.8,
+        "velocity_score": 6124.06,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "This Drawing Literally Floats on Water! \ud83d\ude31 #Science #Shorts",
+        "channel": "Power_zone_80",
+        "video_id": "fLt9p2-LF3Q",
+        "views": 108342,
+        "hours_since_published": 18.2,
+        "velocity_score": 5968.14,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "Sufyan Paya ki Kahani | Har Mushkil ke Baad Asaani...",
+        "channel": "Zia Tabarak",
+        "video_id": "RLOcR_L5_ps",
+        "views": 125239,
+        "hours_since_published": 27.7,
+        "velocity_score": 4521.87,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "\ud83c\udf88 Kenapa Balon Udara Bisa Terbang Tanpa Mesin?! Ternyata Ini Rahasianya! \ud83d\ude31 #Shorts",
+        "channel": "Nalumi Kids",
+        "video_id": "USZqs9oLHPw",
+        "views": 39385,
+        "hours_since_published": 9.7,
+        "velocity_score": 4079.21,
+        "matched_keyword": "fun science facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Hippopotamuses cannot swim or float due to their extremely dense skeletal structure; instead, they gallop and bounce along riverbeds underwater like astronauts on the moon",
+      "suggested_title": "Why Hippos Can't Actually Swim #Shorts",
+      "unique_angle": "Subvert the common assumption that hippos are aquatic swimmers by revealing they are too dense to float, showing how they actually 'moonwalk' and gallop along the bottom of riverbeds at 5 mph.",
+      "format": "short",
+      "source_subject": "Hippopotamus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Top trends show massive engagement for wildlife physics and surprising animal mechanics. Hippopotamus underwater locomotion defies everyday intuition (people assume aquatic giants swim), creating an instant curiosity hook with abundant, high-retention underwater stock footage."
+    }
   }
 ]
