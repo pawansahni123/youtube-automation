@@ -1778,5 +1778,51 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-19T17:18:18.187745+00:00",
+    "topic": {
+      "chosen_topic": "Great grey owl using acoustic triangulation and asymmetrical ears to plunge-dive through deep snow crust to catch prey it cannot see",
+      "suggested_title": "How Owls Hunt Prey Buried Under 2 Feet of Snow #Shorts",
+      "unique_angle": "Focus on the sensory mechanics: the owl is completely blind to its target, but its disc-shaped face acts like a satellite dish while offset ear openings triangulate the rodent's exact coordinates beneath hard-packed snow before executing a talons-first snow punch.",
+      "format": "short",
+      "source_subject": "Great grey owl",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Animal mechanism videos showcasing unique hunting feats are performing strongly both on the channel and across trending Shorts. This topic provides an entirely fresh mechanism (acoustic triangulation through snow) distinct from recent strike/defense uploads, and has an abundance of readily available, dramatic slow-motion stock footage of owls hovering and punching headfirst into snowbanks."
+    },
+    "short_script": {
+      "title": "Great Grey Owl Hunts Prey Buried Under Two Feet of Snow",
+      "estimated_word_count": 66,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Owl dives headfirst into deep snow.",
+          "visual_suggestion": "great grey owl diving into snow"
+        },
+        {
+          "label": "Payoff",
+          "narration": "It grabs prey hidden under the crust.",
+          "visual_suggestion": "great grey owl catching prey under snow"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Great grey owls dive into snow to capture prey hidden beneath, crashing to a depth equal to their own body size.",
+          "visual_suggestion": "great grey owl plunging into deep snow"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "They locate the rodent using only hearing, with large facial discs funneling sound like satellite dishes.",
+          "visual_suggestion": "close up of owl face and ear openings"
+        },
+        {
+          "label": "Fact 3",
+          "narration": "Offset ear openings triangulate exact coordinates beneath hard-packed snow before the owl executes a talons-first plunge.",
+          "visual_suggestion": "owl talons breaking through snow crust"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

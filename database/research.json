@@ -2286,5 +2286,51 @@
         "url": "https://en.wikipedia.org/wiki/Peregrine_falcon"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-19T17:17:15.463365+00:00",
+    "topic": {
+      "chosen_topic": "Great grey owl using acoustic triangulation and asymmetrical ears to plunge-dive through deep snow crust to catch prey it cannot see",
+      "suggested_title": "How Owls Hunt Prey Buried Under 2 Feet of Snow #Shorts",
+      "unique_angle": "Focus on the sensory mechanics: the owl is completely blind to its target, but its disc-shaped face acts like a satellite dish while offset ear openings triangulate the rodent's exact coordinates beneath hard-packed snow before executing a talons-first snow punch.",
+      "format": "short",
+      "source_subject": "Great grey owl",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Animal mechanism videos showcasing unique hunting feats are performing strongly both on the channel and across trending Shorts. This topic provides an entirely fresh mechanism (acoustic triangulation through snow) distinct from recent strike/defense uploads, and has an abundance of readily available, dramatic slow-motion stock footage of owls hovering and punching headfirst into snowbanks."
+    },
+    "research": {
+      "core_fact": "Great grey owls dive into snow to capture prey hidden beneath, crashing into a snow depth equal to their own body size.",
+      "source_excerpt": "They then can crash to a snow depth roughly equal to their own body size to grab their prey.",
+      "long_plan": null,
+      "hook_ideas": [
+        "Owls that hunt by sound under snow.",
+        "Diving headfirst into deep snow.",
+        "A face that hears in 3D."
+      ],
+      "key_facts": [
+        {
+          "fact": "Great grey owls can locate and capture prey moving beneath 60 cm of snow using only their acute hearing.",
+          "why_it_matters": "It demonstrates a predatory superpower rare in the animal kingdom."
+        }
+      ],
+      "supporting_points": [
+        "Large facial discs, called ruffs, act as sound-funneling mirrors to focus auditory signals.",
+        "Asymmetrical ear openings allow the owl to detect minute time differences, triangulating prey position in 3D.",
+        "The owl executes a precise, talons-first plunge only after pinpointing the rodent's exact location beneath hard-packed snow.",
+        "This snow-plunge behavior is rare, known almost exclusively in great grey owls and some large Strix genus members.",
+        "Hunting succeeds in total darkness, as the owl relies entirely on hearing rather than sight."
+      ],
+      "suggested_structure": [
+        "Hook: Introduce the owl's unseen snow-hunt",
+        "Payoff: Capture the moment the owl vanishes into snow after triangulating prey",
+        "Explanation: How facial discs and asymmetrical ears enable precision strikes"
+      ],
+      "cta_suggestion": "Subscribe for more fascinating animal adaptations.",
+      "reference": {
+        "title": "Great grey owl",
+        "url": "https://en.wikipedia.org/wiki/Great_grey_owl"
+      }
+    }
   }
 ]

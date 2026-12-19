@@ -1964,5 +1964,57 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-19T17:18:28.619396+00:00",
+    "topic": {
+      "chosen_topic": "Great grey owl using acoustic triangulation and asymmetrical ears to plunge-dive through deep snow crust to catch prey it cannot see",
+      "suggested_title": "How Owls Hunt Prey Buried Under 2 Feet of Snow #Shorts",
+      "unique_angle": "Focus on the sensory mechanics: the owl is completely blind to its target, but its disc-shaped face acts like a satellite dish while offset ear openings triangulate the rodent's exact coordinates beneath hard-packed snow before executing a talons-first snow punch.",
+      "format": "short",
+      "source_subject": "Great grey owl",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Animal mechanism videos showcasing unique hunting feats are performing strongly both on the channel and across trending Shorts. This topic provides an entirely fresh mechanism (acoustic triangulation through snow) distinct from recent strike/defense uploads, and has an abundance of readily available, dramatic slow-motion stock footage of owls hovering and punching headfirst into snowbanks."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "great grey owl diving into snow"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "great grey owl diving into snow",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "Great grey owl snow mouse great grey owl"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "Great grey owl snow mouse close up of"
+      },
+      {
+        "section": 5,
+        "label": "Fact 3",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_05.mp4",
+        "query": "Great grey owl snow mouse owl talons breaking"
+      }
+    ],
+    "long_media": []
   }
 ]
