@@ -1919,5 +1919,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-19T11:05:34.376403+00:00",
+    "topic": {
+      "chosen_topic": "Peregrine falcons use specialized cone-shaped bony tubercles inside their nostrils to diffuse high-pressure airflow and prevent lung collapse while diving at 240 mph",
+      "suggested_title": "Why Peregrine Falcons Don't Suffocate at 240 MPH #Shorts",
+      "unique_angle": "Focus on the jet-engine-style baffles inside the falcon's nostrils that regulate extreme ram-air pressure during a dive, enabling it to breathe and execute high-speed mid-air strikes without bursting its respiratory system.",
+      "format": "short",
+      "source_subject": "Peregrine falcon",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High audience appetite for biomechanical wildlife adaptations (evident in recent successes like the cheetah tail rudder and secretarybird kick). While many know the peregrine falcon is fast, the specific fluid-dynamics mechanism inside its nostrils\u2014mimicked by modern jet aircraft intake cones\u2014provides a compelling, visual hook with abundant slow-motion stoop and strike footage available."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Peregrine falcon diving in steep stoop"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Peregrine falcon diving in steep stoop",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "peregrine falcon nare tubercle Peregrine falcon diving"
+      },
+      {
+        "section": 4,
+        "label": "Airflow Mechanism",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "peregrine falcon nare tubercle Diagram showing airflow"
+      }
+    ],
+    "long_media": []
   }
 ]

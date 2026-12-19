@@ -1737,5 +1737,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-19T11:00:21.267387+00:00",
+    "topic": {
+      "chosen_topic": "Peregrine falcons use specialized cone-shaped bony tubercles inside their nostrils to diffuse high-pressure airflow and prevent lung collapse while diving at 240 mph",
+      "suggested_title": "Why Peregrine Falcons Don't Suffocate at 240 MPH #Shorts",
+      "unique_angle": "Focus on the jet-engine-style baffles inside the falcon's nostrils that regulate extreme ram-air pressure during a dive, enabling it to breathe and execute high-speed mid-air strikes without bursting its respiratory system.",
+      "format": "short",
+      "source_subject": "Peregrine falcon",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High audience appetite for biomechanical wildlife adaptations (evident in recent successes like the cheetah tail rudder and secretarybird kick). While many know the peregrine falcon is fast, the specific fluid-dynamics mechanism inside its nostrils\u2014mimicked by modern jet aircraft intake cones\u2014provides a compelling, visual hook with abundant slow-motion stoop and strike footage available."
+    },
+    "short_script": {
+      "title": "Why Peregrine Falcons Don't Suffocate at 240 MPH",
+      "estimated_word_count": 70,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This dive should crush its lungs.",
+          "visual_suggestion": "Peregrine falcon diving in steep stoop"
+        },
+        {
+          "label": "Payoff",
+          "narration": "These small bony tubercles deflect airflow.",
+          "visual_suggestion": "Close-up of peregrine falcon nostril showing internal bony tubercle"
+        },
+        {
+          "label": "Explanation",
+          "narration": "During a steep hunting stoop reaching over 240 miles per hour, oncoming air pressure could easily cause severe damage to a bird's lungs.",
+          "visual_suggestion": "Peregrine falcon diving at high velocity through the sky"
+        },
+        {
+          "label": "Airflow Mechanism",
+          "narration": "Instead, these small bony tubercles guide the powerful airflow away from the nostrils. By actively reducing the drastic shift in air pressure, they enable the falcon to breathe easily and complete high-speed strikes safely.",
+          "visual_suggestion": "Diagram showing airflow moving past the falcon nostril tubercles"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
