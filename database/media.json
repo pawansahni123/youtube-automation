@@ -1874,5 +1874,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-19T08:36:31.482115+00:00",
+    "topic": {
+      "chosen_topic": "Woodpeckers absorbing 1,200 g-forces of deceleration using an elongated hyoid bone that wraps completely around the brain like a shock-absorbing seatbelt",
+      "suggested_title": "Why Woodpeckers Don't Get Concussions at 1,200 Gs #Shorts",
+      "unique_angle": "Focus on the extreme deceleration force\u2014ten times greater than what causes fatal human brain damage\u2014and reveal the bizarre biomechanical solution: the bird's tongue doesn't stay in its mouth, but loops around its entire cranium to act as an internal shock absorber.",
+      "format": "short",
+      "source_subject": "Woodpecker",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-impact animal strikes and extreme physical adaptations perform exceptionally well with US audiences. Woodpecker hammering is instantly recognizable and supported by abundant slow-motion stock footage, while the hyoid tongue-loop revelation provides a shocking visual payoff distinct from recently covered predators and armor mechanisms."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "woodpecker hammering a tree trunk"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "woodpecker hammering a tree trunk",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "woodpecker hyoid bone brain anatomical diagram illustrating"
+      },
+      {
+        "section": 4,
+        "label": "Cool-down Detail",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "woodpecker hyoid bone brain thermal camera view"
+      }
+    ],
+    "long_media": []
   }
 ]

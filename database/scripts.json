@@ -1696,5 +1696,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-19T08:30:33.736802+00:00",
+    "topic": {
+      "chosen_topic": "Woodpeckers absorbing 1,200 g-forces of deceleration using an elongated hyoid bone that wraps completely around the brain like a shock-absorbing seatbelt",
+      "suggested_title": "Why Woodpeckers Don't Get Concussions at 1,200 Gs #Shorts",
+      "unique_angle": "Focus on the extreme deceleration force\u2014ten times greater than what causes fatal human brain damage\u2014and reveal the bizarre biomechanical solution: the bird's tongue doesn't stay in its mouth, but loops around its entire cranium to act as an internal shock absorber.",
+      "format": "short",
+      "source_subject": "Woodpecker",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-impact animal strikes and extreme physical adaptations perform exceptionally well with US audiences. Woodpecker hammering is instantly recognizable and supported by abundant slow-motion stock footage, while the hyoid tongue-loop revelation provides a shocking visual payoff distinct from recently covered predators and armor mechanisms."
+    },
+    "short_script": {
+      "title": "Why Woodpeckers Don't Get Concussions #Shorts",
+      "estimated_word_count": 91,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Woodpeckers hit trees at 1,000 Gs.",
+          "visual_suggestion": "woodpecker hammering a tree trunk"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Their tongue bone wraps around their brain.",
+          "visual_suggestion": "close up cross section animation of a woodpecker head revealing the elongated hyoid bone looping around the cranium"
+        },
+        {
+          "label": "Explanation",
+          "narration": "That deceleration would cause fatal brain trauma in humans. But this elongated hyoid bone subdivides, travels around both sides of the spinal column, and cradles the brain case like an internal seatbelt. It anchors inside the right nostril cavity, redirecting ninety-nine percent of the impact energy away from the skull and safely into the body.",
+          "visual_suggestion": "anatomical diagram illustrating force lines dispersing from the beak through the hyoid bone down into the bird torso"
+        },
+        {
+          "label": "Cool-down Detail",
+          "narration": "All that violent hammering converts impact energy into heat, forcing the bird to peck in brief bursts so its skull can cool down.",
+          "visual_suggestion": "thermal camera view of a woodpecker pecking wood and pausing between strikes"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

@@ -2182,5 +2182,59 @@
         "url": "https://en.wikipedia.org/wiki/Beaver"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-19T08:29:44.181819+00:00",
+    "topic": {
+      "chosen_topic": "Woodpeckers absorbing 1,200 g-forces of deceleration using an elongated hyoid bone that wraps completely around the brain like a shock-absorbing seatbelt",
+      "suggested_title": "Why Woodpeckers Don't Get Concussions at 1,200 Gs #Shorts",
+      "unique_angle": "Focus on the extreme deceleration force\u2014ten times greater than what causes fatal human brain damage\u2014and reveal the bizarre biomechanical solution: the bird's tongue doesn't stay in its mouth, but loops around its entire cranium to act as an internal shock absorber.",
+      "format": "short",
+      "source_subject": "Woodpecker",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-impact animal strikes and extreme physical adaptations perform exceptionally well with US audiences. Woodpecker hammering is instantly recognizable and supported by abundant slow-motion stock footage, while the hyoid tongue-loop revelation provides a shocking visual payoff distinct from recently covered predators and armor mechanisms."
+    },
+    "research": {
+      "core_fact": "A woodpecker's elongated tongue bone wraps entirely around its skull to cushion its brain like a built-in safety belt.",
+      "source_excerpt": "Another anatomical adaptation of woodpeckers is the enormously elongated hyoid bone which subdivides, passes on either side of the spinal column and wraps around the brain case, before ending in the right nostril cavity.",
+      "long_plan": null,
+      "hook_ideas": [
+        "How does a woodpecker hit trees at 1,000 Gs without scrambling its brain?",
+        "A woodpecker's tongue doesn't stay in its mouth\u2014it wraps around its brain.",
+        "Woodpeckers survive massive head impacts using an internal seatbelt made of bone."
+      ],
+      "key_facts": [
+        {
+          "fact": "Woodpeckers repeatedly strike wood at decelerations reaching roughly 1,000 g.",
+          "why_it_matters": "This level of deceleration would cause catastrophic, fatal brain trauma in humans."
+        },
+        {
+          "fact": "The elongated hyoid bone loops all the way around the brain case to act as a safety belt.",
+          "why_it_matters": "It explains the bizarre anatomical shock-absorber that physically cradles the bird's head."
+        },
+        {
+          "fact": "Approximately 99% of the impact energy is redirected into the body rather than the brain.",
+          "why_it_matters": "It demonstrates how the bird avoids concussions by bypassing the skull almost entirely."
+        }
+      ],
+      "supporting_points": [
+        "The hyoid bone splits, passes along both sides of the spinal column, and anchors in the right nostril cavity.",
+        "Compressible, plate-like spongy bone concentrated in the forehead and back of the skull absorbs remaining stress.",
+        "The brain sits tightly in the skull with minimal cerebrospinal fluid, preventing it from sloshing back and forth.",
+        "Because pecking transfers friction energy into heat, woodpeckers hammer in short bursts to let their skulls cool."
+      ],
+      "suggested_structure": [
+        "Hook: High-speed slow-motion footage of a woodpecker violently hammering a tree trunk.",
+        "Payoff: An anatomical skull animation showing the bizarre hyoid bone looping around the cranium.",
+        "Explanation: Detail how the hyoid bone works like a seatbelt while diverting 99% of the impact into the body.",
+        "Cool-down detail: Note that pecking heats up the skull, forcing them to hammer in brief bursts."
+      ],
+      "cta_suggestion": "Subscribe for more incredible biomechanics hidden in nature.",
+      "reference": {
+        "title": "Woodpecker",
+        "url": "https://en.wikipedia.org/wiki/Woodpecker"
+      }
+    }
   }
 ]

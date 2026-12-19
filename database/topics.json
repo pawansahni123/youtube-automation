@@ -3648,5 +3648,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "The trending video 'How Beavers Cut Down Huge Trees Without Machines #shorts #nature #wildlife' achieves 37,449.56 views/hr velocity, the highest among animal fact trends, yet the channel's published beaver topic focuses on tooth coloration, not the cutting mechanism. This choice targets the observable action with abundant stock video of beavers gnawing trees, avoids repeating the teeth theme, and leverages the strong audience interest in high-velocity animal mechanics."
     }
+  },
+  {
+    "timestamp": "2026-12-19T08:27:47.196302+00:00",
+    "candidates_considered": [
+      {
+        "title": "How Beavers Cut Down Huge Trees Without Machines #shorts #nature #wildlife",
+        "channel": "Arjun UK",
+        "video_id": "KNsInY0blV0",
+        "views": 614635,
+        "hours_since_published": 25.9,
+        "velocity_score": 23747.25,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83d\udc3e Amazing Animals You\u2019ve Never Seen Before! \ud83e\udd81\ud83d\udc2f | Animal World \ud83c\udf0d#AnimalTransformation\u00a0\u00a0#Shorts",
+        "channel": "Animals King",
+        "video_id": "KOUQEimmoUc",
+        "views": 742441,
+        "hours_since_published": 42.9,
+        "velocity_score": 17287.34,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "INCREDIBLE ANIMAL TRANSFORMATIONS! From Baby to Fully Grown \ud83d\udc3e #animals #transformation",
+        "channel": "WildDudeYT",
+        "video_id": "zIwFZrul_pQ",
+        "views": 181711,
+        "hours_since_published": 19.4,
+        "velocity_score": 9387.04,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Golden Snub Nosed Monkey Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "6VdhIM4gwt4",
+        "views": 219560,
+        "hours_since_published": 29.6,
+        "velocity_score": 7417.05,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "3 Animals That Have the STRANGEST Motherhood Stories! \ud83d\ude31 | Interesting Tamil Facts #Shorts #facts",
+        "channel": "Madhan Facts ",
+        "video_id": "jNg-0PJngLk",
+        "views": 133375,
+        "hours_since_published": 20.5,
+        "velocity_score": 6493.47,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "How does the Arctic squirrel protect itself during the winter?\ud83d\ude44#viralshorts #viralvideo",
+        "channel": "dhruwfacts",
+        "video_id": "aDsuOMRNDeY",
+        "views": 210624,
+        "hours_since_published": 42.4,
+        "velocity_score": 4971.96,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Why Even Lions Fear This Animal! \ud83d\ude31\ud83e\udda1 #shorts",
+        "channel": "Aadi and Chiku Facts ",
+        "video_id": "XDMOOjJGTvI",
+        "views": 169413,
+        "hours_since_published": 42.4,
+        "velocity_score": 3996.15,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23American Badger Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "M9RG3Hg3GsQ",
+        "views": 78926,
+        "hours_since_published": 20.7,
+        "velocity_score": 3821.9,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Woodpeckers absorbing 1,200 g-forces of deceleration using an elongated hyoid bone that wraps completely around the brain like a shock-absorbing seatbelt",
+      "suggested_title": "Why Woodpeckers Don't Get Concussions at 1,200 Gs #Shorts",
+      "unique_angle": "Focus on the extreme deceleration force\u2014ten times greater than what causes fatal human brain damage\u2014and reveal the bizarre biomechanical solution: the bird's tongue doesn't stay in its mouth, but loops around its entire cranium to act as an internal shock absorber.",
+      "format": "short",
+      "source_subject": "Woodpecker",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "High-impact animal strikes and extreme physical adaptations perform exceptionally well with US audiences. Woodpecker hammering is instantly recognizable and supported by abundant slow-motion stock footage, while the hyoid tongue-loop revelation provides a shocking visual payoff distinct from recently covered predators and armor mechanisms."
+    }
   }
 ]
