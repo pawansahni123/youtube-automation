@@ -4257,5 +4257,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "This is a wildlife action not already in the recent picks or analytics titles: sea otters using stones as hammers to crack open shellfish. It fits the amazing animal facts niche, has stock-video potential for the action, and the source lookup can use the common Wikipedia article title 'Sea otter'."
     }
+  },
+  {
+    "timestamp": "2026-12-20T18:44:08.999686+00:00",
+    "candidates_considered": [
+      {
+        "title": "Ranking the Craziest Bird Sounds Ever! \ud83e\udd2f #shorts #animalfacts #facts #animals #wildlife",
+        "channel": "ZooFlick",
+        "video_id": "sD9jZr3mvT8",
+        "views": 1108414,
+        "hours_since_published": 35.7,
+        "velocity_score": 31059.63,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "This Monkey Is More Dangerous Than You Think! \ud83d\ude31\ud83d\udd25#shorts #shortsfeed #tamil",
+        "channel": "FACTS OF RASU",
+        "video_id": "y5_CayXGUMU",
+        "views": 752099,
+        "hours_since_published": 31.2,
+        "velocity_score": 24115.63,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Birds Get Food, Squirrels Get a Free Ride!",
+        "channel": "SparkNath",
+        "video_id": "WxNOgKFwwQk",
+        "views": 737740,
+        "hours_since_published": 37.9,
+        "velocity_score": 19473.58,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Nature's Beautiful Animal Evolution \u2764\ufe0f  #shorts #animalfacts #facts #animals #wildlife #viral",
+        "channel": "ZooFlick",
+        "video_id": "RvcNnS1TGbE",
+        "views": 308549,
+        "hours_since_published": 29.7,
+        "velocity_score": 10395.18,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Southern Tamandus Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "6ZMjMYUfVDE",
+        "views": 155752,
+        "hours_since_published": 15.4,
+        "velocity_score": 10100.67,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Different Animals and Their Pregnancy Periods \ud83d\udc18\ud83d\udc0e\ud83d\udc15 | Amazing Animal Facts #youtubeshorts",
+        "channel": "Waqar Ahmad",
+        "video_id": "YyjBuP5qKBA",
+        "views": 127708,
+        "hours_since_published": 14.2,
+        "velocity_score": 8992.31,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0c2e\u0c28\u0c02 \u0c30\u0c3e\u0c15\u0c4d\u0c37\u0c38\u0c41\u0c32\u0c41 \u0c05\u0c28\u0c41\u0c15\u0c41\u0c28\u0c47 \u0c17\u0c2c\u0c4d\u0c2c\u0c3f\u0c32\u0c3e\u0c32\u0c47 \u0c2e\u0c28\u0c32\u0c4d\u0c28\u0c3f \u0c2c\u0c4d\u0c30\u0c24\u0c3f\u0c15\u0c3f\u0c38\u0c4d\u0c24\u0c41\u0c28\u0c4d\u0c28\u0c3e\u0c2f\u0c3e? \ud83d\ude31\ud83e\udd87 | The real Truth.",
+        "channel": "Limbadritalks",
+        "video_id": "vV4OPmcwhKs",
+        "views": 223470,
+        "hours_since_published": 28.7,
+        "velocity_score": 7774.75,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Amazing Animal Evolution! \ud83e\udd2f #shorts #animalfacts #facts #animals #wildlife #viral #funny",
+        "channel": "ZooFlick",
+        "video_id": "GxZ5zCjEHEc",
+        "views": 120868,
+        "hours_since_published": 16.7,
+        "velocity_score": 7245.93,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Superb lyrebird's near-perfect vocal mimicry: using the most complex vocal organ of any songbird, it replays chainsaws, camera shutters, car alarms, and up to 20 other birds' calls in rapid succession, deploying the remix during its courtship dance",
+      "suggested_title": "This Bird Perfectly Copies Chainsaws and Camera Shutters \ud83d\ude31 #Shorts",
+      "unique_angle": "Frame the lyrebird as the forest's living tape recorder, not just another 'crazy bird sound' compilation: it doesn't merely imitate other birds, it re-plays its entire environment \u2014 including human-made noises it has heard nearby \u2014 because females judge mates on imitation accuracy, so the weirder and more flawless the playlist, the better his odds of winning a mate",
+      "format": "short",
+      "source_subject": "Superb lyrebird",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Every trending video right now sits in the animal-facts niche, and the #1 velocity trend (31k views/hr) is bird-sound spectacle, so bird vocalization content is the strongest validated audience signal. Our recent picks already cover bird biology, but only the receiving end: owl hearing, woodpecker shock absorption, falcon nostrils \u2014 nothing about sound production or mimicry, so this is both a new subject and a new mechanism. The specific action (a male lyrebird in full tail display performing his mimicked playlist) is observable and licensable \u2014 stock footage of lyrebirds singing exists \u2014 whereas chasing faster trends like the monkey-danger short risks unfillable footage. It also fits our channel's proven 'animal superpower' hook formula seen in pistol shrimp, secretarybird, and archerfish titles. I set related_short_title to the bird-sounds trend because it demonstrates directly related, current audience appetite. The chainsaw/camera-shutter mimicry is accurate, evergreen, kid-friendly, and overlaps with 'fun science facts' (how the syrinx works), maximizing cross-niche reach."
+    }
   }
 ]

@@ -2551,5 +2551,64 @@
         "url": "https://en.wikipedia.org/wiki/Sea_otter"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-20T18:46:18.482634+00:00",
+    "topic": {
+      "chosen_topic": "Superb lyrebird's near-perfect vocal mimicry: using the most complex vocal organ of any songbird, it replays chainsaws, camera shutters, car alarms, and up to 20 other birds' calls in rapid succession, deploying the remix during its courtship dance",
+      "suggested_title": "This Bird Perfectly Copies Chainsaws and Camera Shutters \ud83d\ude31 #Shorts",
+      "unique_angle": "Frame the lyrebird as the forest's living tape recorder, not just another 'crazy bird sound' compilation: it doesn't merely imitate other birds, it re-plays its entire environment \u2014 including human-made noises it has heard nearby \u2014 because females judge mates on imitation accuracy, so the weirder and more flawless the playlist, the better his odds of winning a mate",
+      "format": "short",
+      "source_subject": "Superb lyrebird",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Every trending video right now sits in the animal-facts niche, and the #1 velocity trend (31k views/hr) is bird-sound spectacle, so bird vocalization content is the strongest validated audience signal. Our recent picks already cover bird biology, but only the receiving end: owl hearing, woodpecker shock absorption, falcon nostrils \u2014 nothing about sound production or mimicry, so this is both a new subject and a new mechanism. The specific action (a male lyrebird in full tail display performing his mimicked playlist) is observable and licensable \u2014 stock footage of lyrebirds singing exists \u2014 whereas chasing faster trends like the monkey-danger short risks unfillable footage. It also fits our channel's proven 'animal superpower' hook formula seen in pistol shrimp, secretarybird, and archerfish titles. I set related_short_title to the bird-sounds trend because it demonstrates directly related, current audience appetite. The chainsaw/camera-shutter mimicry is accurate, evergreen, kid-friendly, and overlaps with 'fun science facts' (how the syrinx works), maximizing cross-niche reach."
+    },
+    "research": {
+      "core_fact": "A male superb lyrebird mimics human-made sounds \u2014 a car alarm, a chainsaw, and camera shutters \u2014 entirely with his own voice.",
+      "source_excerpt": "In David Attenborough's Life of Birds (ep. 6), the superb lyrebird is described as able to imitate twenty bird species' calls, and a male is shown mimicking a car alarm, chainsaw, and various camera shutters.",
+      "long_plan": null,
+      "hook_ideas": [
+        "That chainsaw sound? It's coming from a bird.",
+        "This bird records his whole forest, then plays it back to win a mate.",
+        "His love song includes camera shutters and car alarms. It works."
+      ],
+      "key_facts": [
+        {
+          "fact": "An estimated 70\u201380% of a male lyrebird's vocalisations are imitations of other species.",
+          "why_it_matters": "Most of his 'voice' is borrowed \u2014 he isn't a singer, he's a playback machine, which instantly sells the tape-recorder frame."
+        },
+        {
+          "fact": "Females prefer males that produce more accurate mimicry and a greater diversity of imitated songs.",
+          "why_it_matters": "It gives the copies a purpose: every faked chainsaw and shutter click is an audition piece scored by picky females."
+        },
+        {
+          "fact": "One lyrebird's imitation of a laughing kookaburra was so accurate that a nearby kookaburra called back to it.",
+          "why_it_matters": "It proves the copies are good enough to fool the original \u2014 a perfect credibility beat before the reveal."
+        },
+        {
+          "fact": "Mimicry quality improves with age \u2014 adults are more accurate and have a more diverse repertoire than subadults.",
+          "why_it_matters": "A female can literally hear a male's experience in his playlist, making his mimicry a living r\u00e9sum\u00e9."
+        }
+      ],
+      "supporting_points": [
+        "Female lyrebirds visit the territories of several different males before choosing one, so every male's mimicry set functions as a live competitive audition.",
+        "There appear to be costs to developing mimetic song, which makes imitation quality an honest signal a female can trust when picking a mate.",
+        "The male stages his performance on circular mounds of bare dirt he builds on the forest floor, singing his imitations there while he dances.",
+        "His dance moves are choreographed to match different song types \u2014 coordination of movement with sound was previously thought unique to humans.",
+        "David Attenborough has called the lyrebird's voice skill 'the most elaborate, the most complex, and the most beautiful' in the animal kingdom."
+      ],
+      "suggested_structure": [
+        "Hook (0\u20132s): Open on a 'chainsaw' grinding through quiet forest audio, then cut to the lyrebird as the source \u2014 text overlay: 'That's not a chainsaw.'",
+        "Payoff (2\u201315s): Stack the mimicry \u2014 camera shutters, car alarm, then a run of other birds' calls \u2014 labeling each sound on screen as he switches.",
+        "Explanation (15\u201335s): Reframe him as the forest's living tape recorder: he replays whatever he's heard because females choose the most accurate, most diverse imitators \u2014 the more flawless the playlist, the better his odds.",
+        "Button (35\u201345s): Drop the kookaburra-calling-back detail as proof of accuracy, one-line recap, then CTA."
+      ],
+      "cta_suggestion": "Follow for more animals that sound too strange to be real \u2014 and comment what sound you'd add to his playlist.",
+      "reference": {
+        "title": "Superb lyrebird",
+        "url": "https://en.wikipedia.org/wiki/Superb_lyrebird"
+      }
+    }
   }
 ]

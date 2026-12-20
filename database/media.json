@@ -2196,5 +2196,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-20T18:58:28.552810+00:00",
+    "topic": {
+      "chosen_topic": "Superb lyrebird's near-perfect vocal mimicry: using the most complex vocal organ of any songbird, it replays chainsaws, camera shutters, car alarms, and up to 20 other birds' calls in rapid succession, deploying the remix during its courtship dance",
+      "suggested_title": "This Bird Perfectly Copies Chainsaws and Camera Shutters \ud83d\ude31 #Shorts",
+      "unique_angle": "Frame the lyrebird as the forest's living tape recorder, not just another 'crazy bird sound' compilation: it doesn't merely imitate other birds, it re-plays its entire environment \u2014 including human-made noises it has heard nearby \u2014 because females judge mates on imitation accuracy, so the weirder and more flawless the playlist, the better his odds of winning a mate",
+      "format": "short",
+      "source_subject": "Superb lyrebird",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Every trending video right now sits in the animal-facts niche, and the #1 velocity trend (31k views/hr) is bird-sound spectacle, so bird vocalization content is the strongest validated audience signal. Our recent picks already cover bird biology, but only the receiving end: owl hearing, woodpecker shock absorption, falcon nostrils \u2014 nothing about sound production or mimicry, so this is both a new subject and a new mechanism. The specific action (a male lyrebird in full tail display performing his mimicked playlist) is observable and licensable \u2014 stock footage of lyrebirds singing exists \u2014 whereas chasing faster trends like the monkey-danger short risks unfillable footage. It also fits our channel's proven 'animal superpower' hook formula seen in pistol shrimp, secretarybird, and archerfish titles. I set related_short_title to the bird-sounds trend because it demonstrates directly related, current audience appetite. The chainsaw/camera-shutter mimicry is accurate, evergreen, kid-friendly, and overlaps with 'fun science facts' (how the syrinx works), maximizing cross-niche reach."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "lyrebird imitating a chainsaw"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "lyrebird imitating a chainsaw",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "superb lyrebird chainsaw camera lyrebird mimicking car"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "superb lyrebird chainsaw camera lyrebird and nearby"
+      }
+    ],
+    "long_media": []
   }
 ]
