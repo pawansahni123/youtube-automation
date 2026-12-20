@@ -2198,5 +2198,66 @@
       ]
     },
     "script_timestamp": "2026-12-20T11:13:27.023975+00:00"
+  },
+  {
+    "timestamp": "2026-12-20T17:46:56.264141+00:00",
+    "topic": {
+      "chosen_topic": "Sea otters using stones as tools to crack open shellfish",
+      "suggested_title": "Sea Otters Use Stones as Tools to Crack Shellfish #Shorts",
+      "unique_angle": "Each sea otter carries a stone in its chest pouch and drops it on a shellfish to crack the shell, turning a meal into a tool-assisted action.",
+      "format": "short",
+      "source_subject": "Sea otter",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This is a wildlife action not already in the recent picks or analytics titles: sea otters using stones as hammers to crack open shellfish. It fits the amazing animal facts niche, has stock-video potential for the action, and the source lookup can use the common Wikipedia article title 'Sea otter'."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "Sea Otter Uses Built-in Pocket to Carry a Stone Tool and Crack Shellfish #Shorts",
+          "why": "Front-loads the unique built-in pocket and tool action; #Shorts helps Shorts visibility."
+        },
+        {
+          "title": "Sea Otter Retrieves a Stone from Its Chest Pocket to Crack Shellfish #Shorts",
+          "why": "Shows the retrieval and use sequence, matching the video's actual action."
+        },
+        {
+          "title": "Otter's Built-in Chest Pocket Stores a Rock Tool for Shellfish Cracking #Shorts",
+          "why": "Emphasizes pocket storage and tool use; targets search terms like built-in pocket, rock tool, shellfish."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "What if your body had a built-in pocket for tools? Meet the sea otter.\n\nThis short shows a sea otter using a stone as a tool to crack open shellfish. The otter carries a rock in a loose pouch of skin under its foreleg, which extends across the chest like a built-in pocket. While floating on its back, it retrieves that stone from the pocket and uses it to pound a shellfish against a rock, turning a meal into a tool-assisted action.\n\nThe left pouch is used to store collected food and hold the favorite rock, so the otter can smash hard-shelled shellfish whenever it surfaces. Sea otters are known for using tools in rare examples of mammal tool use, and this video focuses on the built-in pocket behavior.\n\nIf you enjoy quick animal intelligence videos, subscribe for more. #SeaOtter #SeaOtterTools #ToolUse #Shellfish #Shorts",
+      "tags": [
+        "sea otter",
+        "sea otter tool",
+        "sea otter uses tools",
+        "sea otter built-in pocket",
+        "sea otter stone tool",
+        "sea otter crack shellfish",
+        "sea otter shellfish tool",
+        "sea otter rock tool",
+        "sea otter chest pocket",
+        "sea otter loose pouch",
+        "sea otter left pouch",
+        "sea otter floating tool",
+        "mammal tool use",
+        "ocean animal intelligence",
+        "animal tool use",
+        "shellfish tool",
+        "sea otter short",
+        "sea otter shorts",
+        "otter tool use",
+        "wildlife tool"
+      ],
+      "hashtags": [
+        "#SeaOtter",
+        "#SeaOtterTools",
+        "#ToolUse",
+        "#Shellfish",
+        "#Shorts"
+      ]
+    },
+    "script_timestamp": "2026-12-20T17:36:17.743631+00:00"
   }
 ]

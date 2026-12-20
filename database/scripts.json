@@ -1947,5 +1947,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-20T17:36:17.743631+00:00",
+    "topic": {
+      "chosen_topic": "Sea otters using stones as tools to crack open shellfish",
+      "suggested_title": "Sea Otters Use Stones as Tools to Crack Shellfish #Shorts",
+      "unique_angle": "Each sea otter carries a stone in its chest pouch and drops it on a shellfish to crack the shell, turning a meal into a tool-assisted action.",
+      "format": "short",
+      "source_subject": "Sea otter",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This is a wildlife action not already in the recent picks or analytics titles: sea otters using stones as hammers to crack open shellfish. It fits the amazing animal facts niche, has stock-video potential for the action, and the source lookup can use the common Wikipedia article title 'Sea otter'."
+    },
+    "short_script": {
+      "title": "Sea Otters Keep Tools in Built-in Pockets #Shorts",
+      "estimated_word_count": 72,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This otter brings its own hammer.",
+          "visual_suggestion": "Sea otter floating on back cracking shellfish with rock"
+        },
+        {
+          "label": "Payoff",
+          "narration": "It pounds a clam against a rock.",
+          "visual_suggestion": "Close up slow motion of sea otter pounding clam on rock placed on chest"
+        },
+        {
+          "label": "Explanation",
+          "narration": "While floating on its back, the sea otter retrieves that stone directly from a built-in pocket. A loose pouch of skin under its foreleg extends across the chest, functioning like a portable toolbox.",
+          "visual_suggestion": "Sea otter reaching under foreleg skin pouch while floating"
+        },
+        {
+          "label": "Detail",
+          "narration": "The animal preferentially uses this left pouch to store collected food and hold onto its favorite rock, letting it smash open hard-shelled shellfish whenever it surfaces.",
+          "visual_suggestion": "Sea otter eating opened shellfish while resting on ocean surface"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
