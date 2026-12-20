@@ -1865,5 +1865,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-20T08:48:03.991134+00:00",
+    "topic": {
+      "chosen_topic": "American crow dropping walnuts on roads so passing cars crack them open",
+      "suggested_title": "Crows Are Using Cars as Nutcrackers #Shorts",
+      "unique_angle": "Instead of cracking nuts with their beaks, crows place walnuts on crosswalks, wait for traffic to crush them, then retrieve the snack when the light turns red\u2014turning road infrastructure into a tool.",
+      "format": "short",
+      "source_subject": "American crow",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The top trending velocity video is about animals getting food, and crow nut-cracking is a specific observable wildlife action with abundant stock footage. It has not appeared in recent uploads or public title signals, making it fresh while directly riding the food-acquisition trend. The American crow is a U.S.-familiar subject with a Wikipedia article under its common name."
+    },
+    "short_script": {
+      "title": "Why American Crows Crack Walnuts in Your Neighborhood #Shorts",
+      "estimated_word_count": 76,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This crow is eating a walnut.",
+          "visual_suggestion": "American crow eating a walnut"
+        },
+        {
+          "label": "Payoff",
+          "narration": "American crows love nuts and acorns.",
+          "visual_suggestion": "American crow pecking open a nut shell"
+        },
+        {
+          "label": "Diet and Habitat",
+          "narration": "While they eat insects, grains, and human food scraps, nuts carry them through autumn and winter. You can spot them feeding like this across towns and major cities.",
+          "visual_suggestion": "American crow foraging on a city sidewalk near trees"
+        },
+        {
+          "label": "Tool Use",
+          "narration": "They are also brilliant problem solvers. The American crow is one of only a few bird species observed modifying and using tools to obtain food. Seen one cracking nuts near you? Tell us in the comments.",
+          "visual_suggestion": "American crow standing over a cracked walnut shell"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

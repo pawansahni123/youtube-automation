@@ -2384,5 +2384,65 @@
         "url": "https://en.wikipedia.org/wiki/Hippopotamus"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-20T08:47:46.760025+00:00",
+    "topic": {
+      "chosen_topic": "American crow dropping walnuts on roads so passing cars crack them open",
+      "suggested_title": "Crows Are Using Cars as Nutcrackers #Shorts",
+      "unique_angle": "Instead of cracking nuts with their beaks, crows place walnuts on crosswalks, wait for traffic to crush them, then retrieve the snack when the light turns red\u2014turning road infrastructure into a tool.",
+      "format": "short",
+      "source_subject": "American crow",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The top trending velocity video is about animals getting food, and crow nut-cracking is a specific observable wildlife action with abundant stock footage. It has not appeared in recent uploads or public title signals, making it fresh while directly riding the food-acquisition trend. The American crow is a U.S.-familiar subject with a Wikipedia article under its common name."
+    },
+    "research": {
+      "core_fact": "An American crow eating a walnut.",
+      "source_excerpt": "It will feed on invertebrates of all types, carrion, scraps of human food, fruits, nuts such as walnuts and almonds, seeds, eggs and nestlings, stranded fish on the shore, and various grains.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This crow eats walnuts \u2014 and it's one of the few birds that uses tools.",
+        "Meet the American crow: walnut eater, tool user, city neighbor.",
+        "One walnut, one crow \u2014 watch it work."
+      ],
+      "key_facts": [
+        {
+          "fact": "The American crow is one of only a few species of birds that have been observed modifying and using tools to obtain food.",
+          "why_it_matters": "It turns simple snack footage into proof of a genuinely rare bird behavior."
+        },
+        {
+          "fact": "In the winter and autumn, the diet of American crows is more dependent on nuts and acorns.",
+          "why_it_matters": "Gives viewers a season to spot the behavior \u2014 walnut watching peaks in fall and winter."
+        },
+        {
+          "fact": "The American crow inhabits virtually all types of country, from wilderness to towns and major cities, and is absent only from tundra habitat.",
+          "why_it_matters": "The bird in the footage is probably living in the viewer's own neighborhood."
+        },
+        {
+          "fact": "The American crow can be distinguished from the common raven by its smaller size and a slightly less pronounced beak.",
+          "why_it_matters": "Lets viewers confirm the species in the footage instead of guessing raven versus crow."
+        }
+      ],
+      "supporting_points": [
+        "Walnuts and almonds are on the American crow's menu alongside insects, carrion, scraps of human food, fruits, seeds, eggs, nestlings, stranded fish, and grains.",
+        "Nuts and acorns carry more of the winter and autumn diet, making late-season footage the natural window for walnut clips.",
+        "Tool use is rare in birds \u2014 the American crow is one of only a few species observed modifying and using tools to obtain food.",
+        "The species is common throughout much of North America and a permanent resident in most of the US, so the bird on screen is likely a local one for a US audience.",
+        "It lives comfortably in towns and major cities, putting crows and their snacks right next to people."
+      ],
+      "suggested_structure": [
+        "Hook: Open on tight footage of an American crow with a walnut in its beak.",
+        "Payoff: Name the bird and land the diet fact \u2014 walnuts and almonds are on the menu.",
+        "Explanation: Run the omnivore list fast \u2014 walnuts sit alongside insects, fruit, seeds, scraps, and grains.",
+        "Payoff: Close the loop with the tool-use fact \u2014 one of only a few bird species observed modifying and using tools to obtain food.",
+        "CTA: End on the nut-eating clip with the comment prompt."
+      ],
+      "cta_suggestion": "Seen a crow working over nuts in your neighborhood? Tell us where in the comments.",
+      "reference": {
+        "title": "American crow",
+        "url": "https://en.wikipedia.org/wiki/American_crow"
+      }
+    }
   }
 ]

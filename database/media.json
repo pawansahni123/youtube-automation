@@ -2061,5 +2061,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-20T08:49:18.290209+00:00",
+    "topic": {
+      "chosen_topic": "American crow dropping walnuts on roads so passing cars crack them open",
+      "suggested_title": "Crows Are Using Cars as Nutcrackers #Shorts",
+      "unique_angle": "Instead of cracking nuts with their beaks, crows place walnuts on crosswalks, wait for traffic to crush them, then retrieve the snack when the light turns red\u2014turning road infrastructure into a tool.",
+      "format": "short",
+      "source_subject": "American crow",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The top trending velocity video is about animals getting food, and crow nut-cracking is a specific observable wildlife action with abundant stock footage. It has not appeared in recent uploads or public title signals, making it fresh while directly riding the food-acquisition trend. The American crow is a U.S.-familiar subject with a Wikipedia article under its common name."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "American crow eating a walnut"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "American crow eating a walnut",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Diet and Habitat",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "crow walnut car American foraging on"
+      },
+      {
+        "section": 4,
+        "label": "Tool Use",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "crow walnut car American standing over"
+      }
+    ],
+    "long_media": []
   }
 ]

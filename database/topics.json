@@ -3996,5 +3996,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Top trends show massive engagement for wildlife physics and surprising animal mechanics. Hippopotamus underwater locomotion defies everyday intuition (people assume aquatic giants swim), creating an instant curiosity hook with abundant, high-retention underwater stock footage."
     }
+  },
+  {
+    "timestamp": "2026-12-20T08:45:04.543679+00:00",
+    "candidates_considered": [
+      {
+        "title": "Birds Get Food, Squirrels Get a Free Ride!",
+        "channel": "SparkNath",
+        "video_id": "WxNOgKFwwQk",
+        "views": 530443,
+        "hours_since_published": 27.9,
+        "velocity_score": 19036.94,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Ranking the Craziest Bird Sounds Ever! \ud83e\udd2f #shorts #animalfacts #facts #animals #wildlife",
+        "channel": "ZooFlick",
+        "video_id": "sD9jZr3mvT8",
+        "views": 385325,
+        "hours_since_published": 25.7,
+        "velocity_score": 15012.83,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Funny Secrets About Hamsters \ud83d\ude02\ud83d\udc39 |#shorts |",
+        "channel": "GENERAL FACTS XYZ",
+        "video_id": "smWvPTFI7rs",
+        "views": 476411,
+        "hours_since_published": 41.2,
+        "velocity_score": 11574.22,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "This Monkey Is More Dangerous Than You Think! \ud83d\ude31\ud83d\udd25#shorts #shortsfeed #tamil",
+        "channel": "FACTS OF RASU",
+        "video_id": "y5_CayXGUMU",
+        "views": 213936,
+        "hours_since_published": 21.2,
+        "velocity_score": 10107.08,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "3 Animals That Have the STRANGEST Motherhood Stories! \ud83d\ude31 | Interesting Tamil Facts #Shorts #facts",
+        "channel": "Madhan Facts ",
+        "video_id": "jNg-0PJngLk",
+        "views": 342688,
+        "hours_since_published": 44.8,
+        "velocity_score": 7655.84,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Nature's Beautiful Animal Evolution \u2764\ufe0f  #shorts #animalfacts #facts #animals #wildlife #viral",
+        "channel": "ZooFlick",
+        "video_id": "RvcNnS1TGbE",
+        "views": 144432,
+        "hours_since_published": 19.7,
+        "velocity_score": 7345.87,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "INCREDIBLE ANIMAL TRANSFORMATIONS! From Baby to Fully Grown \ud83d\udc3e #animals #transformation",
+        "channel": "WildDudeYT",
+        "video_id": "zIwFZrul_pQ",
+        "views": 225674,
+        "hours_since_published": 43.6,
+        "velocity_score": 5178.45,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Princess Anne\u2019s Fearless Response During a Kidnapping Attempt | True Story",
+        "channel": "Mamun's Travel",
+        "video_id": "-YEwY6SgA98",
+        "views": 89875,
+        "hours_since_published": 18.7,
+        "velocity_score": 4814.43,
+        "matched_keyword": "inspiring true stories"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "American crow dropping walnuts on roads so passing cars crack them open",
+      "suggested_title": "Crows Are Using Cars as Nutcrackers #Shorts",
+      "unique_angle": "Instead of cracking nuts with their beaks, crows place walnuts on crosswalks, wait for traffic to crush them, then retrieve the snack when the light turns red\u2014turning road infrastructure into a tool.",
+      "format": "short",
+      "source_subject": "American crow",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The top trending velocity video is about animals getting food, and crow nut-cracking is a specific observable wildlife action with abundant stock footage. It has not appeared in recent uploads or public title signals, making it fresh while directly riding the food-acquisition trend. The American crow is a U.S.-familiar subject with a Wikipedia article under its common name."
+    }
   }
 ]
