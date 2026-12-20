@@ -2139,5 +2139,64 @@
       ]
     },
     "script_timestamp": "2026-12-19T18:47:51.641034+00:00"
+  },
+  {
+    "timestamp": "2026-12-20T11:19:04.993320+00:00",
+    "topic": {
+      "chosen_topic": "Honey bee waggle dance",
+      "suggested_title": "Honey Bees Perform a Waggle Dance to Show Hivemates Where to Find Food",
+      "unique_angle": "Built around the observable fact that honey bees perform a figure-eight waggle dance in the dark hive, where the dance's angle and duration communicate the direction and distance of a food source to other bees.",
+      "format": "short",
+      "source_subject": "Honey bee",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This specific wildlife action\u2014the honey bee waggle dance\u2014is a unique, stock-friendly animal behavior within the amazing animal facts niche and is distinct from the recently published topics."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "How Honey Bees Share Directions by Dancing: The Figure-Eight Waggle Dance",
+          "why": "Matches the original working title and clearly explains the unique figure-eight waggle dance method."
+        },
+        {
+          "title": "The Secret Language of Bees: Waggle Dance Reveals Exact Direction & Distance",
+          "why": "Highlights the hidden communication system and attracts curious non-bee viewers."
+        },
+        {
+          "title": "Why Honey Bees Switch to a Round Dance When Food Is Nearby \u2013 And the Waggle Dance For Faraway Flowers",
+          "why": "Covers the contrast between round and waggle dances, showing nuanced spatial information."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "Hey there! Did you know that a single honey bee performs a figure-eight waggle dance inside the dark hive to point out exactly where the sweetest flowers are? This tiny choreography translates distance and direction into simple body movements that every worker can follow.\n\nIn the colony, returning workers share the location of nectar sources using a patterned dance language. The angle of the waggle run and the duration of the shake tell nestmates how far away the food is and which way to fly. When the resource is right next to the hive, they simply do a round dance; for distant blooms or during swarming, the detailed waggle dance guides them precisely. This makes honey bee communication a core evolutionary trait across all living honey bee species.\n\nIf you love discovering the hidden strategies of insects, hit the like button and subscribe for more bite-size science videos that explain nature's clever tricks. Ring the bell so you never miss a buzz!\n#HoneyBees #WaggleDance #BeeCommunication #Pollination #ScienceExplained #InsectLife #BeeBehavior",
+      "tags": [
+        "honey bee",
+        "waggle dance",
+        "bee communication",
+        "insect behavior",
+        "pollination",
+        "nature documentary",
+        "bees",
+        "bee biology",
+        "hive life",
+        "entomology",
+        "bee dance",
+        "foraging",
+        "social insects",
+        "bee science",
+        "beekeeping",
+        "apiary",
+        "natural world",
+        "bee behavior"
+      ],
+      "hashtags": [
+        "#HoneyBees",
+        "#WaggleDance",
+        "#BeeCommunication",
+        "#Pollination",
+        "#ScienceVideos"
+      ]
+    },
+    "script_timestamp": "2026-12-20T11:13:27.023975+00:00"
   }
 ]

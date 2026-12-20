@@ -2106,5 +2106,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-20T11:14:58.257839+00:00",
+    "topic": {
+      "chosen_topic": "Honey bee waggle dance",
+      "suggested_title": "Honey Bees Perform a Waggle Dance to Show Hivemates Where to Find Food",
+      "unique_angle": "Built around the observable fact that honey bees perform a figure-eight waggle dance in the dark hive, where the dance's angle and duration communicate the direction and distance of a food source to other bees.",
+      "format": "short",
+      "source_subject": "Honey bee",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This specific wildlife action\u2014the honey bee waggle dance\u2014is a unique, stock-friendly animal behavior within the amazing animal facts niche and is distinct from the recently published topics."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "honey bee performing waggle dance on"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "honey bee performing waggle dance on",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "honey bee waggle dance hive worker bees touching"
+      },
+      {
+        "section": 4,
+        "label": "Detail",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "honey bee waggle dance hive honey bee swarm"
+      }
+    ],
+    "long_media": []
   }
 ]

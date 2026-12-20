@@ -2633,5 +2633,16 @@
     "unique_angle": "Subvert the common assumption that hippos are aquatic swimmers by revealing they are too dense to float, showing how they actually 'moonwalk' and gallop along the bottom of riverbeds at 5 mph.",
     "video_sha256": "805f01bc99197c3e6898d08065a5397da8495d24a061f40a1a97bdd68a0645e1",
     "script_timestamp": "2026-12-19T18:47:51.641034+00:00"
+  },
+  {
+    "timestamp": "2026-12-20T11:19:07.479695+00:00",
+    "video_id": "Ep64ARCSXys",
+    "video_url": "https://www.youtube.com/watch?v=Ep64ARCSXys",
+    "format": "short",
+    "title": "How Honey Bees Share Directions by Dancing: The Figure-Eight Waggle Dance #Shorts",
+    "topic": "Honey bee waggle dance",
+    "unique_angle": "Built around the observable fact that honey bees perform a figure-eight waggle dance in the dark hive, where the dance's angle and duration communicate the direction and distance of a food source to other bees.",
+    "video_sha256": "e95efd0613bdaf911115b84c947f9e365feafcb0ac98e561104c9f70d04ee5ef",
+    "script_timestamp": "2026-12-20T11:13:27.023975+00:00"
   }
 ]

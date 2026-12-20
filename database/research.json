@@ -2444,5 +2444,58 @@
         "url": "https://en.wikipedia.org/wiki/American_crow"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-20T11:12:03.274521+00:00",
+    "topic": {
+      "chosen_topic": "Honey bee waggle dance",
+      "suggested_title": "Honey Bees Perform a Waggle Dance to Show Hivemates Where to Find Food",
+      "unique_angle": "Built around the observable fact that honey bees perform a figure-eight waggle dance in the dark hive, where the dance's angle and duration communicate the direction and distance of a food source to other bees.",
+      "format": "short",
+      "source_subject": "Honey bee",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This specific wildlife action\u2014the honey bee waggle dance\u2014is a unique, stock-friendly animal behavior within the amazing animal facts niche and is distinct from the recently published topics."
+    },
+    "research": {
+      "core_fact": "Honey bees perform a dance language inside the hive to communicate the distance and direction of resources like food or water.",
+      "source_excerpt": "They also rely on a sophisticated dance language that conveys information about the distance and direction to a specific location (typically a nutritional source, e.g., flowers or water).",
+      "long_plan": null,
+      "hook_ideas": [
+        "Did you know honey bees give each other precise directions by dancing?",
+        "Watch this honey bee perform a dance to tell the hive where food is.",
+        "Honey bees do not use sounds to share locations\u2014they use a dance language."
+      ],
+      "key_facts": [
+        {
+          "fact": "Honey bees communicate both the distance and direction of resources through a patterned dance language.",
+          "why_it_matters": "It translates complex spatial navigation coordinates into observable body movements inside the colony."
+        },
+        {
+          "fact": "All living species of honey bees exhibit some form of dancing communication.",
+          "why_it_matters": "It highlights that this sophisticated movement-based language is a core evolutionary trait of honey bees."
+        },
+        {
+          "fact": "Bees switch to a less specific round dance when food is very close to the hive.",
+          "why_it_matters": "It demonstrates that their dance patterns visibly alter based on resource distance."
+        }
+      ],
+      "supporting_points": [
+        "Returning worker bees cooperate to find resources and share findings directly on the honeycomb.",
+        "The dance directs nestmates to nutritional targets like flower patches as well as necessary water sources.",
+        "If floral resources are right next to the colony, workers shift from waggle movements to a round dance.",
+        "The same dance language is employed during swarming so scouts can report the location and quality of potential nesting sites."
+      ],
+      "suggested_structure": [
+        "Hook: Close-up footage of a bee vibrating and circling on the comb while nestmates gather close.",
+        "Payoff: Reveal that this dance directly conveys the distance and direction to food or water.",
+        "Explanation: Clarify how the dance changes to a round dance for close resources and also guides swarms to new nests."
+      ],
+      "cta_suggestion": "Subscribe to explore more fascinating ways animals communicate in nature.",
+      "reference": {
+        "title": "Honey bee",
+        "url": "https://en.wikipedia.org/wiki/Honey_bee"
+      }
+    }
   }
 ]

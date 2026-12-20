@@ -4083,5 +4083,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "The top trending velocity video is about animals getting food, and crow nut-cracking is a specific observable wildlife action with abundant stock footage. It has not appeared in recent uploads or public title signals, making it fresh while directly riding the food-acquisition trend. The American crow is a U.S.-familiar subject with a Wikipedia article under its common name."
     }
+  },
+  {
+    "timestamp": "2026-12-20T11:09:59.593801+00:00",
+    "candidates_considered": [
+      {
+        "title": "Ranking the Craziest Bird Sounds Ever! \ud83e\udd2f #shorts #animalfacts #facts #animals #wildlife",
+        "channel": "ZooFlick",
+        "video_id": "sD9jZr3mvT8",
+        "views": 603008,
+        "hours_since_published": 28.0,
+        "velocity_score": 21554.61,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Birds Get Food, Squirrels Get a Free Ride!",
+        "channel": "SparkNath",
+        "video_id": "WxNOgKFwwQk",
+        "views": 610202,
+        "hours_since_published": 30.2,
+        "velocity_score": 20223.23,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "This Monkey Is More Dangerous Than You Think! \ud83d\ude31\ud83d\udd25#shorts #shortsfeed #tamil",
+        "channel": "FACTS OF RASU",
+        "video_id": "y5_CayXGUMU",
+        "views": 431363,
+        "hours_since_published": 23.5,
+        "velocity_score": 18374.34,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Funny Secrets About Hamsters \ud83d\ude02\ud83d\udc39 |#shorts |",
+        "channel": "GENERAL FACTS XYZ",
+        "video_id": "smWvPTFI7rs",
+        "views": 543647,
+        "hours_since_published": 43.5,
+        "velocity_score": 12506.02,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Nature's Beautiful Animal Evolution \u2764\ufe0f  #shorts #animalfacts #facts #animals #wildlife #viral",
+        "channel": "ZooFlick",
+        "video_id": "RvcNnS1TGbE",
+        "views": 221704,
+        "hours_since_published": 22.0,
+        "velocity_score": 10090.71,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "3 Animals That Have the STRANGEST Motherhood Stories! \ud83d\ude31 | Interesting Tamil Facts #Shorts #facts",
+        "channel": "Madhan Facts ",
+        "video_id": "jNg-0PJngLk",
+        "views": 376790,
+        "hours_since_published": 47.1,
+        "velocity_score": 8004.7,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Princess Anne\u2019s Fearless Response During a Kidnapping Attempt | True Story",
+        "channel": "Mamun's Travel",
+        "video_id": "-YEwY6SgA98",
+        "views": 108629,
+        "hours_since_published": 21.0,
+        "velocity_score": 5178.42,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "INCREDIBLE ANIMAL TRANSFORMATIONS! From Baby to Fully Grown \ud83d\udc3e #animals #transformation",
+        "channel": "WildDudeYT",
+        "video_id": "zIwFZrul_pQ",
+        "views": 227158,
+        "hours_since_published": 45.9,
+        "velocity_score": 4950.18,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Honey bee waggle dance",
+      "suggested_title": "Honey Bees Perform a Waggle Dance to Show Hivemates Where to Find Food",
+      "unique_angle": "Built around the observable fact that honey bees perform a figure-eight waggle dance in the dark hive, where the dance's angle and duration communicate the direction and distance of a food source to other bees.",
+      "format": "short",
+      "source_subject": "Honey bee",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This specific wildlife action\u2014the honey bee waggle dance\u2014is a unique, stock-friendly animal behavior within the amazing animal facts niche and is distinct from the recently published topics."
+    }
   }
 ]

@@ -1906,5 +1906,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-20T11:13:27.023975+00:00",
+    "topic": {
+      "chosen_topic": "Honey bee waggle dance",
+      "suggested_title": "Honey Bees Perform a Waggle Dance to Show Hivemates Where to Find Food",
+      "unique_angle": "Built around the observable fact that honey bees perform a figure-eight waggle dance in the dark hive, where the dance's angle and duration communicate the direction and distance of a food source to other bees.",
+      "format": "short",
+      "source_subject": "Honey bee",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This specific wildlife action\u2014the honey bee waggle dance\u2014is a unique, stock-friendly animal behavior within the amazing animal facts niche and is distinct from the recently published topics."
+    },
+    "short_script": {
+      "title": "How Honey Bees Share Directions by Dancing",
+      "estimated_word_count": 76,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Watch this honey bee dance.",
+          "visual_suggestion": "honey bee performing waggle dance on honeycomb"
+        },
+        {
+          "label": "Payoff",
+          "narration": "She is sharing the location of food.",
+          "visual_suggestion": "close up of honey bee waggle dance surrounded by worker bees on comb"
+        },
+        {
+          "label": "Explanation",
+          "narration": "Inside the hive, returning workers cooperate by sharing findings directly on the comb. This sophisticated dance language communicates both the distance and direction to nutritional resources like flowers and water.",
+          "visual_suggestion": "worker bees touching dancing bee on dark honeycomb"
+        },
+        {
+          "label": "Detail",
+          "narration": "When resources are right next to the hive, workers switch to a round dance instead. But for distant flowers, or scouting new homes during swarming, the dance language directs nestmates exactly where to fly.",
+          "visual_suggestion": "honey bee swarm clustered on tree branch"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
