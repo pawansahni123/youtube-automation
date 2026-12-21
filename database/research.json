@@ -2662,5 +2662,66 @@
         "url": "https://en.wikipedia.org/wiki/Chimpanzee"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-21T13:23:28.881530+00:00",
+    "topic": {
+      "chosen_topic": "Secretarybird delivering a 15-millisecond lethal stomp with five times its body weight to kill venomous snakes before they can strike",
+      "suggested_title": "The 15-Millisecond Stomp That Crushes Cobras #Shorts",
+      "unique_angle": "Focus on the precise biomechanics of its strike: delivering up to 195 Newtons of force in just 15 milliseconds\u2014a contact time ten times faster than a human blink\u2014giving venomous vipers zero reaction window to bite back.",
+      "format": "short",
+      "source_subject": "Secretarybird",
+      "related_short_title": "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Our channel's top-performing video on the ostrich's lethal kick proves viewers are fascinated by bird combat mechanics and high-impact kicking power. The secretarybird's hunting technique provides an equally cinematic, highly visual predator-prey dynamic with abundant stock footage of stomping strikes against venomous snakes."
+    },
+    "research": {
+      "core_fact": "A secretarybird can stomp prey with a force equal to five times its body weight in a contact time of only 10 to 15 milliseconds.",
+      "source_excerpt": "An adult male trained to strike at a rubber snake on a force plate was found to hit with a force equal to five times its own body weight, with a contact period of only 10\u201315 milliseconds.",
+      "long_plan": {
+        "angle": "How do secretarybirds physically overpower venomous snakes on foot without getting bitten?",
+        "footage_queries": [
+          "secretary bird stomping snake savanna",
+          "secretary bird walking grassland long strides",
+          "secretary bird spreading wings kicking prey"
+        ]
+      },
+      "hook_ideas": [
+        "This bird kills venomous cobras with a 15-millisecond stomp.",
+        "Meet the giant raptor that stomps snakes with five times its body weight.",
+        "A secretarybird's strike is so fast, striking vipers never see it coming."
+      ],
+      "key_facts": [
+        {
+          "fact": "A secretarybird can deliver a strike with a force equal to five times its own body weight.",
+          "why_it_matters": "That explosive force is enough to shatter or immobilize prey instantly."
+        },
+        {
+          "fact": "The impact contact period lasts only 10 to 15 milliseconds.",
+          "why_it_matters": "It lands and retracts roughly ten times faster than the blink of a human eye."
+        },
+        {
+          "fact": "Secretarybirds have legs nearly twice as long as other ground birds of equivalent mass.",
+          "why_it_matters": "Those elongated limbs provide the mechanical leverage needed for high-impact stomping."
+        }
+      ],
+      "supporting_points": [
+        "Unlike most raptors that strike from flight, secretarybirds hunt primarily on foot across open grasslands.",
+        "They specialize in repeatedly stomping target prey until it is killed or immobilized.",
+        "The lightning-fast contact duration requires precise visual targeting to hit the victim's head.",
+        "Venomous reptiles like cobras and adders are crushed before they have a window to strike back."
+      ],
+      "suggested_structure": [
+        "Hook: Show a secretarybird delivering a lightning-fast kick directly to a snake.",
+        "Payoff: Reveal the strike lands in 15 milliseconds with five times the bird's body weight.",
+        "Explanation: Detail how its unusually long legs generate rapid downward force to crush prey before it retaliates.",
+        "Outro: Highlight why terrestrial venomous snakes stand little chance against this visual precision."
+      ],
+      "cta_suggestion": "Subscribe for more incredible biomechanics from the animal kingdom.",
+      "reference": {
+        "title": "Secretarybird",
+        "url": "https://en.wikipedia.org/wiki/Secretarybird"
+      }
+    }
   }
 ]

@@ -2065,5 +2065,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-21T13:24:17.083214+00:00",
+    "topic": {
+      "chosen_topic": "Secretarybird delivering a 15-millisecond lethal stomp with five times its body weight to kill venomous snakes before they can strike",
+      "suggested_title": "The 15-Millisecond Stomp That Crushes Cobras #Shorts",
+      "unique_angle": "Focus on the precise biomechanics of its strike: delivering up to 195 Newtons of force in just 15 milliseconds\u2014a contact time ten times faster than a human blink\u2014giving venomous vipers zero reaction window to bite back.",
+      "format": "short",
+      "source_subject": "Secretarybird",
+      "related_short_title": "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Our channel's top-performing video on the ostrich's lethal kick proves viewers are fascinated by bird combat mechanics and high-impact kicking power. The secretarybird's hunting technique provides an equally cinematic, highly visual predator-prey dynamic with abundant stock footage of stomping strikes against venomous snakes."
+    },
+    "short_script": {
+      "title": "The 15-Millisecond Stomp That Crushes Cobras",
+      "estimated_word_count": 84,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This bird stomps snakes instantly.",
+          "visual_suggestion": "Secretarybird stomping snake on ground"
+        },
+        {
+          "label": "Payoff",
+          "narration": "That strike delivers five times its body weight.",
+          "visual_suggestion": "Slow motion close-up of secretarybird foot impacting rubber snake target"
+        },
+        {
+          "label": "Explanation",
+          "narration": "The entire contact lasts just ten to fifteen milliseconds, roughly ten times faster than you can blink. Unlike typical raptors, secretarybirds hunt on foot, using legs twice as long as similar birds to generate massive downward leverage.",
+          "visual_suggestion": "Secretarybird striding through open savanna grassland tracking prey"
+        },
+        {
+          "label": "Consequence",
+          "narration": "With pinpoint targeting aimed straight at the head, venomous cobras are crushed before they have a window to strike back. The lethal impact finishes the fight in milliseconds.",
+          "visual_suggestion": "Secretarybird delivering rapid stomps to snake in grass"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
