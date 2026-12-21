@@ -2723,5 +2723,65 @@
         "url": "https://en.wikipedia.org/wiki/Secretarybird"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-21T21:25:54.211647+00:00",
+    "topic": {
+      "chosen_topic": "Thorny devil using capillary skin grooves to drink water through its feet and skin from desert sand",
+      "suggested_title": "Why This Lizard Drinks Water Through Its Feet #Shorts",
+      "unique_angle": "Instead of drinking from puddles, this spiky desert lizard steps onto wet sand or morning dew and uses microscopic capillary channels between its scales to pull water uphill against gravity straight into its mouth.",
+      "format": "short",
+      "source_subject": "Thorny devil",
+      "related_short_title": "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Our analytics show strong viewer engagement with extreme lizard adaptations ('Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts'), while trending animal content is surging with bizarre evolutionary traits. The thorny devil's passive capillary drinking system is a mind-bending biomechanical feat that has not yet been covered on the channel, offering exceptional macro visual appeal for stock footage."
+    },
+    "research": {
+      "core_fact": "The thorny devil absorbs water from damp sand.",
+      "source_excerpt": "Capillary action also allows the thorny devil to absorb water from damp sand.",
+      "long_plan": {
+        "angle": "How does a thorny devil collect water from damp sand without drinking puddles?",
+        "footage_queries": [
+          "thorny devil stepping on damp sand",
+          "thorny devil absorbing water from sand",
+          "thorny devil using capillary channels to absorb water"
+        ]
+      },
+      "hook_ideas": [
+        "This spiny lizard drinks water from sand, not puddles.",
+        "Its ridged skin channels move water to its mouth.",
+        "See how a thorny devil absorbs damp sand as its main water source."
+      ],
+      "key_facts": [
+        {
+          "fact": "Absorption through sand is the thorny devil's main source of water intake.",
+          "why_it_matters": "It flips the usual puddle-drinking expectation on its head."
+        },
+        {
+          "fact": "Capillary action also allows the thorny devil to absorb water from damp sand.",
+          "why_it_matters": "It shows the sand itself can supply water through a passive transport mechanism."
+        },
+        {
+          "fact": "The thorny devil's scales are ridged, enabling the animal to collect water by simply touching it with any part of the body, usually the limbs.",
+          "why_it_matters": "It reveals that contact with sand or dew, not drinking, is the starting point."
+        }
+      ],
+      "supporting_points": [
+        "Dew can form on the skin in the early morning as the lizard begins to warm outside.",
+        "Capillary action transports collected water to the mouth through channels in the skin.",
+        "Small channels located between the scales collect water and allow moisture to spread across wider surface areas.",
+        "During rainfalls, capillary action allows absorption from all over the body, but absorption through sand is still the main source."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Follow for more desert survival secrets.",
+      "reference": {
+        "title": "Thorny devil",
+        "url": "https://en.wikipedia.org/wiki/Thorny_devil"
+      }
+    }
   }
 ]

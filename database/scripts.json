@@ -2106,5 +2106,61 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-21T21:27:06.467965+00:00",
+    "topic": {
+      "chosen_topic": "Thorny devil using capillary skin grooves to drink water through its feet and skin from desert sand",
+      "suggested_title": "Why This Lizard Drinks Water Through Its Feet #Shorts",
+      "unique_angle": "Instead of drinking from puddles, this spiky desert lizard steps onto wet sand or morning dew and uses microscopic capillary channels between its scales to pull water uphill against gravity straight into its mouth.",
+      "format": "short",
+      "source_subject": "Thorny devil",
+      "related_short_title": "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Our analytics show strong viewer engagement with extreme lizard adaptations ('Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts'), while trending animal content is surging with bizarre evolutionary traits. The thorny devil's passive capillary drinking system is a mind-bending biomechanical feat that has not yet been covered on the channel, offering exceptional macro visual appeal for stock footage."
+    },
+    "short_script": {
+      "title": "Why This Lizard Drinks Water Through Its Feet",
+      "estimated_word_count": 71,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This lizard drinks sand water.",
+          "visual_suggestion": "thorny devil stepping onto damp sand"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Water climbs its feet into its mouth.",
+          "visual_suggestion": "macro view of skin grooves with water flowing"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "The thorny devil\u2019s ridged scales collect moisture from damp sand.",
+          "visual_suggestion": "close-up of thorny devil on wet sand"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "Capillary action moves the water through tiny channels between its scales to its mouth.",
+          "visual_suggestion": "macro view of skin grooves with water flowing"
+        },
+        {
+          "label": "Fact 3",
+          "narration": "It can also absorb dew that forms on its skin each morning.",
+          "visual_suggestion": "dew droplets on thorny devil's back"
+        },
+        {
+          "label": "Fact 4",
+          "narration": "During rain, water spreads across its entire body via the same channels.",
+          "visual_suggestion": "rain falling on thorny devil in desert"
+        },
+        {
+          "label": "Fact 5",
+          "narration": "This passive water harvest lets the lizard survive the harsh desert.",
+          "visual_suggestion": "thorny devil standing in arid desert"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

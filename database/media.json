@@ -2324,5 +2324,71 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-21T21:27:22.205240+00:00",
+    "topic": {
+      "chosen_topic": "Thorny devil using capillary skin grooves to drink water through its feet and skin from desert sand",
+      "suggested_title": "Why This Lizard Drinks Water Through Its Feet #Shorts",
+      "unique_angle": "Instead of drinking from puddles, this spiky desert lizard steps onto wet sand or morning dew and uses microscopic capillary channels between its scales to pull water uphill against gravity straight into its mouth.",
+      "format": "short",
+      "source_subject": "Thorny devil",
+      "related_short_title": "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Our analytics show strong viewer engagement with extreme lizard adaptations ('Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts'), while trending animal content is surging with bizarre evolutionary traits. The thorny devil's passive capillary drinking system is a mind-bending biomechanical feat that has not yet been covered on the channel, offering exceptional macro visual appeal for stock footage."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "thorny devil stepping onto damp sand"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "thorny devil stepping onto damp sand",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "thorny devil lizard desert sand close up of"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "thorny devil lizard desert sand macro view of"
+      },
+      {
+        "section": 5,
+        "label": "Fact 3",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_05.mp4",
+        "query": "thorny devil lizard desert sand dew droplets on"
+      },
+      {
+        "section": 6,
+        "label": "Fact 4",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_06.mp4",
+        "query": "thorny devil lizard desert sand rain falling on"
+      },
+      {
+        "section": 7,
+        "label": "Fact 5",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_07.mp4",
+        "query": "thorny devil lizard desert sand thorny devil standing"
+      }
+    ],
+    "long_media": []
   }
 ]
