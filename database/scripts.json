@@ -2162,5 +2162,41 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-21T22:18:22.397600+00:00",
+    "topic": {
+      "chosen_topic": "Bottlenose dolphins forming bubble nets to trap fish",
+      "suggested_title": "Dolphins Build Bubble Nets to Trap Fish \u2013 Aerial Hunting #Shorts",
+      "unique_angle": "They herd fish inside a rising curtain of air bubbles, then take turns rushing in to catch them",
+      "format": "short",
+      "source_subject": "Bottlenose dolphin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual cooperative hunting action is absent from the recent picks, is likely to have stock footage, and fits the amazing animal facts niche."
+    },
+    "short_script": {
+      "title": "Dolphins Build Bubble Nets to Trap Fish \u2013 Aerial Hunting #Shorts",
+      "estimated_word_count": 66,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Dolphins build bubble nets!",
+          "visual_suggestion": "stock footage: bottlenose dolphin forming rising bubble curtain, eyes focused"
+        },
+        {
+          "label": "Payoff",
+          "narration": "They crawl onto wet sand to grab fish.",
+          "visual_suggestion": "close\u2011up of dolphin rolling on sand, reaching for stranded fish"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "They circle the school, spinning a tiny whirlpool that squeezes the fish together. After the vortex forms, the dolphins surge forward and slam their bodies onto a dry mud flat, shoving the fish onto the shore. The dolphins then roll on their sides and snatch the trapped bait, leaving them stranded on the beach.",
+          "visual_suggestion": "dolphins circling, whirlpool formation, then charging onto mud surface"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

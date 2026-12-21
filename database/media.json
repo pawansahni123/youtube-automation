@@ -2390,5 +2390,43 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-21T22:19:07.222403+00:00",
+    "topic": {
+      "chosen_topic": "Bottlenose dolphins forming bubble nets to trap fish",
+      "suggested_title": "Dolphins Build Bubble Nets to Trap Fish \u2013 Aerial Hunting #Shorts",
+      "unique_angle": "They herd fish inside a rising curtain of air bubbles, then take turns rushing in to catch them",
+      "format": "short",
+      "source_subject": "Bottlenose dolphin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual cooperative hunting action is absent from the recent picks, is likely to have stock footage, and fits the amazing animal facts niche."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "stock footage bottlenose dolphin forming rising"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "stock footage bottlenose dolphin forming rising",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "Bottlenose dolphins bubble nets fish dolphins circling whirlpool"
+      }
+    ],
+    "long_media": []
   }
 ]

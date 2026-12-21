@@ -2783,5 +2783,58 @@
         "url": "https://en.wikipedia.org/wiki/Thorny_devil"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-21T22:17:47.536643+00:00",
+    "topic": {
+      "chosen_topic": "Bottlenose dolphins forming bubble nets to trap fish",
+      "suggested_title": "Dolphins Build Bubble Nets to Trap Fish \u2013 Aerial Hunting #Shorts",
+      "unique_angle": "They herd fish inside a rising curtain of air bubbles, then take turns rushing in to catch them",
+      "format": "short",
+      "source_subject": "Bottlenose dolphin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual cooperative hunting action is absent from the recent picks, is likely to have stock footage, and fits the amazing animal facts niche."
+    },
+    "research": {
+      "core_fact": "Dolphins push their bodies up onto a mud flat, forcing fish onto the mud.",
+      "source_excerpt": "Then, the dolphins will charge at the school and push their bodies up onto a mud-flat, forcing the fish on the mud-flat, as well.",
+      "long_plan": {
+        "angle": "How do dolphins use a mud flat to trap fish?",
+        "footage_queries": [
+          "bottlenose dolphins strand feeding mud flat",
+          "dolphins pushing onto mud flat",
+          "dolphins herding fish in whirlpool"
+        ]
+      },
+      "hook_ideas": [
+        "Watch dolphins turn mud into a fish trap!",
+        "See how dolphins force fish onto shore.",
+        "Dolphins use a mud flat to catch fish."
+      ],
+      "key_facts": [
+        {
+          "fact": "Dolphins push their bodies up onto a mud flat, forcing fish onto the mud.",
+          "why_it_matters": "It shows a unique cooperative hunting technique that lets them capture fish that can't escape in water."
+        }
+      ],
+      "supporting_points": [
+        "They circle the fish school, creating a mini whirlpool that concentrates the fish.",
+        "After the whirlpool forms, dolphins charge and launch themselves onto the mud, pushing fish onto land.",
+        "The dolphins then crawl on their sides to eat the stranded fish.",
+        "This method works only at low tide when the mud flat is exposed.",
+        "The technique is inherited and not taught, showing cultural transmission."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Visual payoff: dolphins push onto mud",
+        "Explanation: creating a whirlpool and forcing fish onto land"
+      ],
+      "cta_suggestion": "Subscribe for more amazing animal behaviors!",
+      "reference": {
+        "title": "Bottlenose dolphin",
+        "url": "https://en.wikipedia.org/wiki/Bottlenose_dolphin"
+      }
+    }
   }
 ]
