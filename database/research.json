@@ -2610,5 +2610,57 @@
         "url": "https://en.wikipedia.org/wiki/Superb_lyrebird"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-21T09:40:12.835932+00:00",
+    "topic": {
+      "chosen_topic": "Chimpanzee termite fishing",
+      "suggested_title": "Chimpanzee Uses a Stick to Fish for Termites #Shorts",
+      "unique_angle": "A wild chimpanzee turns a twig into a rake to extract termites, showing tool use without hands.",
+      "format": "short",
+      "source_subject": "Chimpanzee",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This is a distinct animal action not repeated in the recent picks, and the stick-as-tool behavior is visually compelling for short-form wildlife fact content."
+    },
+    "research": {
+      "core_fact": "A chimpanzee modifies a twig and uses it to extract termites from a mound.",
+      "source_excerpt": "In 1960, a chimpanzee from the Kasakela chimpanzee community was the first nonhuman animal reported making a tool, by modifying a twig to use as an instrument for extracting termites from their mound.",
+      "long_plan": {
+        "angle": "How does a chimpanzee modify a twig to fish for termites?",
+        "footage_queries": [
+          "wild chimpanzee fishing termites",
+          "ape modifying stick for termites",
+          "great ape tool use behavior"
+        ]
+      },
+      "hook_ideas": [
+        "Watch a chimp turn a twig into a termite tool.",
+        "See the first nonhuman tool user fish for food.",
+        "Chimps use sticks just like people do."
+      ],
+      "key_facts": [
+        {
+          "fact": "In 1960, a chimpanzee was the first nonhuman animal observed making a tool.",
+          "why_it_matters": "It rewrites the boundary between humans and other animals."
+        }
+      ],
+      "supporting_points": [
+        "Chimpanzees deliberately select flexible plant materials to craft termite-fishing sticks.",
+        "At some sites like Ta\u00ef, chimpanzees simply use their hands to extract termites instead of tools.",
+        "The same twig-modifying technique is used to fish for ants across different chimp populations.",
+        "The 1960 observation at Kasakela community marked the first reported case of nonhuman tool use."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more wild animal tool use!",
+      "reference": {
+        "title": "Chimpanzee",
+        "url": "https://en.wikipedia.org/wiki/Chimpanzee"
+      }
+    }
   }
 ]

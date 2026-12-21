@@ -2241,5 +2241,43 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-21T09:52:02.313941+00:00",
+    "topic": {
+      "chosen_topic": "Chimpanzee termite fishing",
+      "suggested_title": "Chimpanzee Uses a Stick to Fish for Termites #Shorts",
+      "unique_angle": "A wild chimpanzee turns a twig into a rake to extract termites, showing tool use without hands.",
+      "format": "short",
+      "source_subject": "Chimpanzee",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This is a distinct animal action not repeated in the recent picks, and the stick-as-tool behavior is visually compelling for short-form wildlife fact content."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "chimpanzee modifying twig for termites"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "chimpanzee modifying twig for termites",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Consequence",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "chimpanzee stick termite mound termite fishing"
+      }
+    ],
+    "long_media": []
   }
 ]

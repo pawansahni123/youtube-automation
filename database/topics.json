@@ -4344,5 +4344,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Every trending video right now sits in the animal-facts niche, and the #1 velocity trend (31k views/hr) is bird-sound spectacle, so bird vocalization content is the strongest validated audience signal. Our recent picks already cover bird biology, but only the receiving end: owl hearing, woodpecker shock absorption, falcon nostrils \u2014 nothing about sound production or mimicry, so this is both a new subject and a new mechanism. The specific action (a male lyrebird in full tail display performing his mimicked playlist) is observable and licensable \u2014 stock footage of lyrebirds singing exists \u2014 whereas chasing faster trends like the monkey-danger short risks unfillable footage. It also fits our channel's proven 'animal superpower' hook formula seen in pistol shrimp, secretarybird, and archerfish titles. I set related_short_title to the bird-sounds trend because it demonstrates directly related, current audience appetite. The chainsaw/camera-shutter mimicry is accurate, evergreen, kid-friendly, and overlaps with 'fun science facts' (how the syrinx works), maximizing cross-niche reach."
     }
+  },
+  {
+    "timestamp": "2026-12-21T09:33:34.038203+00:00",
+    "candidates_considered": [
+      {
+        "title": "This Monkey Is More Dangerous Than You Think! \ud83d\ude31\ud83d\udd25#shorts #shortsfeed #tamil",
+        "channel": "FACTS OF RASU",
+        "video_id": "y5_CayXGUMU",
+        "views": 897635,
+        "hours_since_published": 45.9,
+        "velocity_score": 19550.89,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Different Animals and Their Pregnancy Periods \ud83d\udc18\ud83d\udc0e\ud83d\udc15 | Amazing Animal Facts #youtubeshorts",
+        "channel": "Waqar Ahmad",
+        "video_id": "YyjBuP5qKBA",
+        "views": 341485,
+        "hours_since_published": 28.9,
+        "velocity_score": 11804.87,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Nature's Beautiful Animal Evolution \u2764\ufe0f  #shorts #animalfacts #facts #animals #wildlife #viral",
+        "channel": "ZooFlick",
+        "video_id": "RvcNnS1TGbE",
+        "views": 344091,
+        "hours_since_published": 44.4,
+        "velocity_score": 7748.5,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Amazing Animal Evolution! \ud83e\udd2f #shorts #animalfacts #facts #animals #wildlife #viral #funny",
+        "channel": "ZooFlick",
+        "video_id": "GxZ5zCjEHEc",
+        "views": 210450,
+        "hours_since_published": 31.4,
+        "velocity_score": 6700.87,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Red Howler Monkey Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "Wm9RWPG1Fxo",
+        "views": 133716,
+        "hours_since_published": 21.1,
+        "velocity_score": 6344.03,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "#animalkingdom #bears #beehive #honey #animalfacts #fyp",
+        "channel": "Ankita Bhuwania",
+        "video_id": "vDCpDcBTps4",
+        "views": 273893,
+        "hours_since_published": 43.9,
+        "velocity_score": 6233.98,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Southern Tamandus Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "6ZMjMYUfVDE",
+        "views": 186551,
+        "hours_since_published": 30.1,
+        "velocity_score": 6188.35,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0c2e\u0c28\u0c02 \u0c30\u0c3e\u0c15\u0c4d\u0c37\u0c38\u0c41\u0c32\u0c41 \u0c05\u0c28\u0c41\u0c15\u0c41\u0c28\u0c47 \u0c17\u0c2c\u0c4d\u0c2c\u0c3f\u0c32\u0c3e\u0c32\u0c47 \u0c2e\u0c28\u0c32\u0c4d\u0c28\u0c3f \u0c2c\u0c4d\u0c30\u0c24\u0c3f\u0c15\u0c3f\u0c38\u0c4d\u0c24\u0c41\u0c28\u0c4d\u0c28\u0c3e\u0c2f\u0c3e? \ud83d\ude31\ud83e\udd87 | The real Truth.",
+        "channel": "Limbadritalks",
+        "video_id": "vV4OPmcwhKs",
+        "views": 260477,
+        "hours_since_published": 43.5,
+        "velocity_score": 5992.31,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Chimpanzee termite fishing",
+      "suggested_title": "Chimpanzee Uses a Stick to Fish for Termites #Shorts",
+      "unique_angle": "A wild chimpanzee turns a twig into a rake to extract termites, showing tool use without hands.",
+      "format": "short",
+      "source_subject": "Chimpanzee",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This is a distinct animal action not repeated in the recent picks, and the stick-as-tool behavior is visually compelling for short-form wildlife fact content."
+    }
   }
 ]

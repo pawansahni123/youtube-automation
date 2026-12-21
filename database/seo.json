@@ -2320,5 +2320,66 @@
       ]
     },
     "script_timestamp": "2026-12-20T18:58:05.128876+00:00"
+  },
+  {
+    "timestamp": "2026-12-21T09:58:22.154831+00:00",
+    "topic": {
+      "chosen_topic": "Chimpanzee termite fishing",
+      "suggested_title": "Chimpanzee Uses a Stick to Fish for Termites #Shorts",
+      "unique_angle": "A wild chimpanzee turns a twig into a rake to extract termites, showing tool use without hands.",
+      "format": "short",
+      "source_subject": "Chimpanzee",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This is a distinct animal action not repeated in the recent picks, and the stick-as-tool behavior is visually compelling for short-form wildlife fact content."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "Chimp Crafts a Twig Into a Termite Rake - Wild Tool Use Caught on Camera",
+          "why": "Front-loads the unique rake angle and the keyword 'chimp'; the curiosity gap 'caught on camera' lifts CTR without overpromising, and it stays true to the footage."
+        },
+        {
+          "title": "Chimpanzee Uses a Stick to Fish for Termites (1960 Discovery Explained)",
+          "why": "Keeps the working title's proven search phrasing and adds the 1960 milestone, a highly searched hook in animal-intelligence content that matches the video's historical segment."
+        },
+        {
+          "title": "Tool Use Isn't Just for Humans - Watch a Chimpanzee Fish for Termites",
+          "why": "Leads with the narration's core stake - the rewritten boundary between human and animal intelligence - while keeping 'chimpanzee' and 'fish for termites' searchable and accurate."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "Watch a wild chimpanzee turn a simple twig into a termite rake - tool-first termite fishing, no fingers required.\n\nIn this video, a chimp crafts a termite stick, deliberately selecting flexible plant material and shaping a twig into a termite-fishing tool. Close-up footage shows termites extracted from the mound one by one. This is the behavior that made history: in 1960, observers documented a chimpanzee from the Kasakela community modifying a twig into a termite-fishing tool - the first nonhuman animal ever observed making a tool. That breakthrough rewrote the line between human and animal intelligence and proved tool use isn't exclusive to people.\n\nSince then, researchers have recorded many species using crafted instruments, and chimpanzees still deliberately select flexible plant materials to craft their sticks. If you love animal intelligence, primate behavior, and wildlife tool use, subscribe for more close-up nature footage and science stories.\n\n#Chimpanzee #TermiteFishing #ToolUse #Wildlife #AnimalIntelligence #Primates #Nature",
+      "tags": [
+        "chimpanzee termite fishing",
+        "chimpanzee tool use",
+        "chimp crafts termite stick",
+        "termite fishing chimps",
+        "chimpanzee uses stick tool",
+        "wild chimpanzee tool use",
+        "animal tool use",
+        "first animal observed making tool",
+        "1960 chimpanzee observation",
+        "Kasakela community chimpanzees",
+        "Gombe chimpanzees",
+        "termite mound footage",
+        "primate intelligence",
+        "animal intelligence documentary",
+        "chimpanzee rake tool",
+        "flexible plant material tools",
+        "nonhuman tool making",
+        "chimpanzee behavior close up",
+        "wildlife science video",
+        "chimpanzee fishing termites mound"
+      ],
+      "hashtags": [
+        "#ChimpanzeeToolUse",
+        "#TermiteFishing",
+        "#Wildlife",
+        "#AnimalIntelligence",
+        "#ChimpTools"
+      ]
+    },
+    "script_timestamp": "2026-12-21T09:47:55.079113+00:00"
   }
 ]
