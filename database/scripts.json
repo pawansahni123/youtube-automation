@@ -2326,5 +2326,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-22T20:37:05.780838+00:00",
+    "topic": {
+      "chosen_topic": "Dung beetle navigating using the Milky Way",
+      "suggested_title": "This Beetle Uses the Milky Way as a GPS \ud83c\udf0c\ud83e\udeb2 #Shorts",
+      "unique_angle": "The only known insect to orient itself by the galaxy: it photographs the Milky Way's brightness gradient with its tiny eyes, then rolls its dung ball in a straight line using the cosmic stripe as a celestial map\u2014no landmarks needed.",
+      "format": "short",
+      "source_subject": "Dung beetle",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending data shows 'amazing animal facts' dominates velocity (12k+ views/hr) with novelty-driven titles like 'Amazing Animals You've Never Seen Before.' Our recent uploads cover 35+ specific animal mechanisms but none involve celestial navigation or insects using the night sky. The dung beetle's Milky Way compass crosses into 'space facts for kids' and 'fun science facts,' offering a high-concept, visually distinct narrative (beetle + stars) with ample stock footage from BBC/NatGeo. It avoids repetition of recent biomechanics (strikes, inflation, mimicry) and taps the 'never seen before' curiosity gap."
+    },
+    "short_script": {
+      "title": "This Beetle Uses the Milky Way as a GPS",
+      "estimated_word_count": 73,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Dung beetle rolls straight",
+          "visual_suggestion": "dung beetle rolling dung ball"
+        },
+        {
+          "label": "Payoff",
+          "narration": "It keeps rolling straight under the Milky Way",
+          "visual_suggestion": "close-up of dung beetle rolling dung ball under starry sky"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Dung beetles are the only known insects that can orient their travel path using the Milky Way.",
+          "visual_suggestion": "dung beetle rolling dung ball under starry sky"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "After shaping a dung ball, a beetle rolls it away in a straight line despite obstacles to prevent rivals from stealing it. Even on moonless nights, beetles can maintain their heading as long as the Milky Way or bright star clusters remain visible overhead.",
+          "visual_suggestion": "dung beetle rolling dung ball past obstacles in dark"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
