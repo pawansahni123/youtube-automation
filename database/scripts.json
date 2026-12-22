@@ -2198,5 +2198,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-22T09:49:21.995784+00:00",
+    "topic": {
+      "chosen_topic": "Octopus folding its body to slip through a gap smaller than its own head",
+      "suggested_title": "Octopus Fits Through a Hole Smaller Than Its Head by Folding Its Body #Shorts",
+      "unique_angle": "It has no rigid skeleton, so it can collapse its soft body until only its beak needs to pass through the opening.",
+      "format": "short",
+      "source_subject": "Octopus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This is an unusual, highly visual animal action not already covered in the recent picks, and stock footage of an octopus threading itself through a tiny gap is likely to exist."
+    },
+    "short_script": {
+      "title": "Octopus Fits Through Hole Smaller Than Its Head",
+      "estimated_word_count": 68,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "No bones, just soft tissue.",
+          "visual_suggestion": "octopus squeezing through gap"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Only the hard beak passes through.",
+          "visual_suggestion": "close-up of octopus beak passing through opening"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "An octopus can radically deform its soft body to squeeze through a gap little more than 2.5 centimeters, or one inch, in diameter.",
+          "visual_suggestion": "octopus body compressing through narrow hole"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "Most of its body is soft tissue. With no rigid shell or skeleton, its muscular arms squash and coil until only the chitinous beak at the center of its arms must clear the opening.",
+          "visual_suggestion": "octopus arms coiling around hard beak"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

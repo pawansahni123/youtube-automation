@@ -4692,5 +4692,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "This unusual cooperative hunting action is absent from the recent picks, is likely to have stock footage, and fits the amazing animal facts niche."
     }
+  },
+  {
+    "timestamp": "2026-12-22T09:40:22.364173+00:00",
+    "candidates_considered": [
+      {
+        "title": "\ud83e\udd23Hedgehog Rubbing Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "nJ9N4KB3PRE",
+        "views": 149722,
+        "hours_since_published": 27.5,
+        "velocity_score": 5437.11,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Red Howler Monkey Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "Wm9RWPG1Fxo",
+        "views": 193717,
+        "hours_since_published": 45.1,
+        "velocity_score": 4292.49,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Boss Bani Jeevansathi Part 3 \u2764\ufe0f Inspiring Story #Shorts #Story #Kindness",
+        "channel": "Mr ScreenWala",
+        "video_id": "7lg54k7lcw0",
+        "views": 182393,
+        "hours_since_published": 42.6,
+        "velocity_score": 4278.44,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "This is what true strength looks like: Debbie Reynolds\u2019 comeback story. #womenempowerment #shorts",
+        "channel": "TruePulse",
+        "video_id": "kp_KQuRru7s",
+        "views": 53885,
+        "hours_since_published": 13.5,
+        "velocity_score": 4003.47,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "\u0645\u0646 \u0623\u0633\u064a\u0648\u0637 \u0625\u0644\u0649 \u0642\u0645\u0629 \u0627\u0644\u0645\u062c\u062f.. \u062d\u0643\u0627\u064a\u0629 \u0645\u0644\u0647\u0645\u0629 \u0644\u0627 \u062a\u0639\u0631\u0641\u0647\u0627! \u2728 #\u0642\u0635\u0635_\u0648\u0627\u0642\u0639\u064a\u0629 #\u0645\u0635\u0631",
+        "channel": "\u0627\u0644\u0645\u0644\u064a\u0648\u0646 \u0645\u0639\u0644\u0648\u0645\u0629 | One Million Facts",
+        "video_id": "vQ71GETCtmo",
+        "views": 174365,
+        "hours_since_published": 47.6,
+        "velocity_score": 3664.51,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "\ud83d\udd25\u0c1c\u0c02\u0c24\u0c41\u0c35\u0c41\u0c32\u0c41 \u0c1a\u0c47\u0c38\u0c3f\u0c28 Funny Moments\ud83d\ude02| part 11 | Telugu  Shorts Animals funny #Shorts #funny #comedy #trend",
+        "channel": "Shashi facts telugu\ud83d\udd25",
+        "video_id": "P6wMFeR3oKg",
+        "views": 114448,
+        "hours_since_published": 46.7,
+        "velocity_score": 2451.08,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Python's Great Escape! \ud83d\ude31",
+        "channel": "Sparky Vox",
+        "video_id": "PuNs3t9NCGQ",
+        "views": 109162,
+        "hours_since_published": 47.5,
+        "velocity_score": 2299.88,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u092c\u093e\u0918 \u0915\u094b \u0928\u0939\u0932\u093e\u0928\u093e \u0907\u0924\u0928\u093e \u092e\u0941\u0936\u094d\u0915\u093f\u0932 \u0915\u094d\u092f\u094b\u0902 \u0939\u0948? Amazing Animal Facts #ytshorts",
+        "channel": "Fact Ticker",
+        "video_id": "k1aiBwK8niE",
+        "views": 89646,
+        "hours_since_published": 42.4,
+        "velocity_score": 2112.16,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Octopus folding its body to slip through a gap smaller than its own head",
+      "suggested_title": "Octopus Fits Through a Hole Smaller Than Its Head by Folding Its Body #Shorts",
+      "unique_angle": "It has no rigid skeleton, so it can collapse its soft body until only its beak needs to pass through the opening.",
+      "format": "short",
+      "source_subject": "Octopus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This is an unusual, highly visual animal action not already covered in the recent picks, and stock footage of an octopus threading itself through a tiny gap is likely to exist."
+    }
   }
 ]
