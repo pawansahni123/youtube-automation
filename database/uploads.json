@@ -2721,5 +2721,16 @@
     "unique_angle": "Archerfish don't just spit water\u2014they instinctively calculate Snell's Law, adjusting their aim to account for light bending at the water's surface so their jet hits the target, not the apparent position. It's a living physics engine with a built-in rangefinder.",
     "video_sha256": "11df828ee54657c2577fde2946e80b113a7bab0afe999959dcab4acdcdc99410",
     "script_timestamp": "2026-12-22T13:11:41.850533+00:00"
+  },
+  {
+    "timestamp": "2026-12-22T19:43:17.909520+00:00",
+    "video_id": "Cxf9qDvJiFs",
+    "video_url": "https://www.youtube.com/watch?v=Cxf9qDvJiFs",
+    "format": "short",
+    "title": "Electric Eels Use 860\u2011Volt Doublet Pulses to Hijack Prey Nerves \u2013 Not Just Shock #Shorts",
+    "topic": "Electric eel using high-voltage doublets to remotely hijack prey motor neurons and force involuntary twitches that reveal hidden fish in murky water",
+    "unique_angle": "Focus on the discovery that electric eels don't just shock to kill\u2014they fire millisecond 'doublet' pulses of electricity that hijack nearby prey's nervous system, forcing hidden fish to involuntarily spasm so the eel can pinpoint and devour them.",
+    "video_sha256": "9ac6b33df3d326d8ad097e752b4a4df4c2ca117b6afd24d6ea24f76043f5641a",
+    "script_timestamp": "2026-12-22T19:41:49.148329+00:00"
   }
 ]

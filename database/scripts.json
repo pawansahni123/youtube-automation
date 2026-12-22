@@ -2285,5 +2285,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-22T19:41:49.148329+00:00",
+    "topic": {
+      "chosen_topic": "Electric eel using high-voltage doublets to remotely hijack prey motor neurons and force involuntary twitches that reveal hidden fish in murky water",
+      "suggested_title": "How Electric Eels Use 860 Volts to Remotely Control Prey #Shorts",
+      "unique_angle": "Focus on the discovery that electric eels don't just shock to kill\u2014they fire millisecond 'doublet' pulses of electricity that hijack nearby prey's nervous system, forcing hidden fish to involuntarily spasm so the eel can pinpoint and devour them.",
+      "format": "short",
+      "source_subject": "Electric eel",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Animal facts are dominating current view velocity trends, and our audience has shown strong engagement with stealth biological weaponry (seen in the pistol shrimp and pufferfish videos). Unlike previously covered defensive animals, the electric eel's neuro-hijacking pulse is an active predatory mechanism with abundant, dramatic slow-motion and bioluminescent-style scientific stock footage perfect for high-retention US Shorts."
+    },
+    "short_script": {
+      "title": "How Electric Eels Use 860 Volts to Remotely Control Prey",
+      "estimated_word_count": 74,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Electric eels remotely hijack prey muscles.",
+          "visual_suggestion": "electric eel swimming towards hidden fish in muddy river bottom"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Electrical pulses force hidden fish to twitch.",
+          "visual_suggestion": "close up of small fish twitching involuntarily in murky water"
+        },
+        {
+          "label": "Explanation",
+          "narration": "By discharging fast two-millisecond bursts, the eel stimulates the nervous system of nearby resting prey. Over six thousand stacked electrocytes generate up to eight hundred sixty volts directly through murky river water.",
+          "visual_suggestion": "diagram showing electric eel electrocytes discharging voltage into surrounding water"
+        },
+        {
+          "label": "Resolution",
+          "narration": "The resulting involuntary muscle spasms instantly reveal the fish's hiding spot. The eel then curls its body around the prey to concentrate the current and completely stun it.",
+          "visual_suggestion": "electric eel curling its body around prey to deliver electric shock"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
