@@ -4779,5 +4779,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "This is an unusual, highly visual animal action not already covered in the recent picks, and stock footage of an octopus threading itself through a tiny gap is likely to exist."
     }
+  },
+  {
+    "timestamp": "2026-12-22T12:56:25.914088+00:00",
+    "candidates_considered": [
+      {
+        "title": "\ud83e\udd23Hedgehog Rubbing Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "nJ9N4KB3PRE",
+        "views": 156771,
+        "hours_since_published": 31.0,
+        "velocity_score": 5065.11,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The Woman Who Turned 15 Years of Isolation Into Art | Sonabai Rajwar |  #chhattisgarh",
+        "channel": "Explore 'n Journal",
+        "video_id": "WXASb68qI0k",
+        "views": 110750,
+        "hours_since_published": 24.4,
+        "velocity_score": 4542.8,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "Boss Bani Jeevansathi Part 3 \u2764\ufe0f Inspiring Story #Shorts #Story #Kindness",
+        "channel": "Mr ScreenWala",
+        "video_id": "7lg54k7lcw0",
+        "views": 198498,
+        "hours_since_published": 46.0,
+        "velocity_score": 4310.98,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "This is what true strength looks like: Debbie Reynolds\u2019 comeback story. #womenempowerment #shorts",
+        "channel": "TruePulse",
+        "video_id": "kp_KQuRru7s",
+        "views": 58556,
+        "hours_since_published": 16.9,
+        "velocity_score": 3470.26,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "\ud83d\udc18 Why Doesn't an Elephant Crush Its Own Feet? \ud83d\ude31 | Animal Facts #shorts",
+        "channel": "REAL TWIST WORLD",
+        "video_id": "kCVArbViXBI",
+        "views": 44253,
+        "hours_since_published": 20.8,
+        "velocity_score": 2124.68,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u092c\u093e\u0918 \u0915\u094b \u0928\u0939\u0932\u093e\u0928\u093e \u0907\u0924\u0928\u093e \u092e\u0941\u0936\u094d\u0915\u093f\u0932 \u0915\u094d\u092f\u094b\u0902 \u0939\u0948? Amazing Animal Facts #ytshorts",
+        "channel": "Fact Ticker",
+        "video_id": "k1aiBwK8niE",
+        "views": 92165,
+        "hours_since_published": 45.9,
+        "velocity_score": 2009.84,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83d\ude33\ud83d\udd25\u0906\u0917 \u0915\u093e \u0924\u0942\u092b\u093e\u0928!\ud83d\ude31 #sciencefacts #scienceexperiment #science #experiment",
+        "channel": "Physics by Pankaj Sir",
+        "video_id": "W6s4begWgX0",
+        "views": 86552,
+        "hours_since_published": 46.8,
+        "velocity_score": 1850.26,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "Jennifer: A Priceless Act of Kindness \u2764\ufe0f #Kindness #InspiringStory #GoodPeople #Farm #Humanity",
+        "channel": "The Untold Story",
+        "video_id": "s5iiEaXn4Ic",
+        "views": 60455,
+        "hours_since_published": 34.9,
+        "velocity_score": 1733.36,
+        "matched_keyword": "inspiring true stories"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Archerfish shooting water jets to knock down aerial prey while correcting for light refraction at the air-water interface",
+      "suggested_title": "This Fish Does Physics Homework Before Every Meal #Shorts",
+      "unique_angle": "Archerfish don't just spit water\u2014they instinctively calculate Snell's Law, adjusting their aim to account for light bending at the water's surface so their jet hits the target, not the apparent position. It's a living physics engine with a built-in rangefinder.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending data shows high velocity for biomechanics-focused animal facts (elephant feet 2124 views/hr, cat drinking physics in analytics). Archerfish combines tool use, fluid dynamics, and optical physics in one visible action with abundant stock footage. The 'physics homework' framing mirrors the successful 'why cats don't make a mess' angle\u2014counter-intuitive science made accessible. No prior video covers this species, and it bridges 'amazing animal facts' and 'fun science facts' niches."
+    }
   }
 ]

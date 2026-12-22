@@ -2239,5 +2239,51 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-22T13:11:41.850533+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish shooting water jets to knock down aerial prey while correcting for light refraction at the air-water interface",
+      "suggested_title": "This Fish Does Physics Homework Before Every Meal #Shorts",
+      "unique_angle": "Archerfish don't just spit water\u2014they instinctively calculate Snell's Law, adjusting their aim to account for light bending at the water's surface so their jet hits the target, not the apparent position. It's a living physics engine with a built-in rangefinder.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending data shows high velocity for biomechanics-focused animal facts (elephant feet 2124 views/hr, cat drinking physics in analytics). Archerfish combines tool use, fluid dynamics, and optical physics in one visible action with abundant stock footage. The 'physics homework' framing mirrors the successful 'why cats don't make a mess' angle\u2014counter-intuitive science made accessible. No prior video covers this species, and it bridges 'amazing animal facts' and 'fun science facts' niches."
+    },
+    "short_script": {
+      "title": "Archerfish Physics Homework Before Meals",
+      "estimated_word_count": 75,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Physics homework before meals",
+          "visual_suggestion": "archerfish spitting water at flying insect"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Jet becomes a compact blob just before impact",
+          "visual_suggestion": "slow motion close-up of water jet becoming a compact blob"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "The fish shapes a narrow tongue channel, forcing a speed differential that makes the front slower and rear faster, forming a compact blob just before impact, adjusting for distance.",
+          "visual_suggestion": "archerfish forming narrow tongue channel and moving gill covers to push water"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "It forms a mouth groove and uses gill cover muscles to push water through, creating the speed difference.",
+          "visual_suggestion": "water jet with slower leading edge overtaken by faster trailing edge"
+        },
+        {
+          "label": "Fact 3",
+          "narration": "Young fish start at 2.5 cm, miss often, then fire multiple shots, refining aim each time.",
+          "visual_suggestion": "young archerfish repeatedly firing water jets and correcting aim"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

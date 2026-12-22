@@ -2710,5 +2710,16 @@
     "unique_angle": "It has no rigid skeleton, so it can collapse its soft body until only its beak needs to pass through the opening.",
     "video_sha256": "c59aa8688dcdccc35064e486f8da4da544e5cc719acd1b0ab12269194bfa670a",
     "script_timestamp": "2026-12-22T09:49:21.995784+00:00"
+  },
+  {
+    "timestamp": "2026-12-22T13:14:21.634723+00:00",
+    "video_id": "Z3g0GMURsQU",
+    "video_url": "https://www.youtube.com/watch?v=Z3g0GMURsQU",
+    "format": "short",
+    "title": "Archerfish Physics: How a Tiny Fish Calculates Snell's Law Before Meals #Shorts",
+    "topic": "Archerfish shooting water jets to knock down aerial prey while correcting for light refraction at the air-water interface",
+    "unique_angle": "Archerfish don't just spit water\u2014they instinctively calculate Snell's Law, adjusting their aim to account for light bending at the water's surface so their jet hits the target, not the apparent position. It's a living physics engine with a built-in rangefinder.",
+    "video_sha256": "11df828ee54657c2577fde2946e80b113a7bab0afe999959dcab4acdcdc99410",
+    "script_timestamp": "2026-12-22T13:11:41.850533+00:00"
   }
 ]

@@ -2890,5 +2890,57 @@
         "url": "https://en.wikipedia.org/wiki/Octopus"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-22T12:58:00.547181+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish shooting water jets to knock down aerial prey while correcting for light refraction at the air-water interface",
+      "suggested_title": "This Fish Does Physics Homework Before Every Meal #Shorts",
+      "unique_angle": "Archerfish don't just spit water\u2014they instinctively calculate Snell's Law, adjusting their aim to account for light bending at the water's surface so their jet hits the target, not the apparent position. It's a living physics engine with a built-in rangefinder.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending data shows high velocity for biomechanics-focused animal facts (elephant feet 2124 views/hr, cat drinking physics in analytics). Archerfish combines tool use, fluid dynamics, and optical physics in one visible action with abundant stock footage. The 'physics homework' framing mirrors the successful 'why cats don't make a mess' angle\u2014counter-intuitive science made accessible. No prior video covers this species, and it bridges 'amazing animal facts' and 'fun science facts' niches."
+    },
+    "research": {
+      "core_fact": "The archerfish's water jet transforms into a compact blob just before hitting its target",
+      "source_excerpt": "This speed differential causes the stream to become a blob directly before impact as the slower leading water is overtaken by the faster trailing water, and it is varied by the fish to account for differences in range.",
+      "long_plan": {
+        "angle": "How does the archerfish vary its water jet blob to hit targets at different ranges?",
+        "footage_queries": [
+          "archerfish shooting water jet at close range",
+          "archerfish spitting water at distant insect",
+          "archerfish young practicing water shot"
+        ]
+      },
+      "hook_ideas": [
+        "This fish does physics homework before every meal",
+        "Archerfish compensate for light bend to hit prey",
+        "A water jet blob that defies gravity"
+      ],
+      "key_facts": [
+        {
+          "fact": "Archerfish intentionally vary water speed within their jet to create a hitting blob, instinctively compensating for air-water refraction",
+          "why_it_matters": "It reveals the fish as a living physics engine that instinctively solves refraction challenges before every meal"
+        }
+      ],
+      "supporting_points": [
+        "The fish forms a groove in the roof of its mouth and shapes its tongue into a narrow channel to control water flow",
+        "Contracting gill covers forces water through the channel, creating a speed differential between front and rear of the jet",
+        "The slower leading water is overtaken by faster trailing water, forming a blob directly before impact",
+        "This blob formation is deliberately varied by the fish to adjust for differing ranges",
+        "Young archerfish begin shooting at about 2.5 cm but are inaccurate, learning through experience and school hunting",
+        "If the first jet misses, the fish persists and fires multiple shots, adjusting aim each time"
+      ],
+      "suggested_structure": [
+        "ordered list of beats: Hook, Payoff, Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more animal physics secrets",
+      "reference": {
+        "title": "Archerfish",
+        "url": "https://en.wikipedia.org/wiki/Archerfish"
+      }
+    }
   }
 ]

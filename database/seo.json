@@ -2620,5 +2620,45 @@
       ]
     },
     "script_timestamp": "2026-12-22T09:49:21.995784+00:00"
+  },
+  {
+    "timestamp": "2026-12-22T13:14:19.484247+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish shooting water jets to knock down aerial prey while correcting for light refraction at the air-water interface",
+      "suggested_title": "This Fish Does Physics Homework Before Every Meal #Shorts",
+      "unique_angle": "Archerfish don't just spit water\u2014they instinctively calculate Snell's Law, adjusting their aim to account for light bending at the water's surface so their jet hits the target, not the apparent position. It's a living physics engine with a built-in rangefinder.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending data shows high velocity for biomechanics-focused animal facts (elephant feet 2124 views/hr, cat drinking physics in analytics). Archerfish combines tool use, fluid dynamics, and optical physics in one visible action with abundant stock footage. The 'physics homework' framing mirrors the successful 'why cats don't make a mess' angle\u2014counter-intuitive science made accessible. No prior video covers this species, and it bridges 'amazing animal facts' and 'fun science facts' niches."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "Archerfish Physics: How a Tiny Fish Calculates Snell's Law Before Meals",
+          "why": "Combines the species name, physics concept, and meal timing for strong keyword relevance"
+        },
+        {
+          "title": "Shooting Water Jets & Refraction: Archerfish's Secret Physics Homework",
+          "why": "Highlights key visual and scientific elements that attract curious viewers"
+        },
+        {
+          "title": "From Homework to Hunger: Archerfish's Real-Time Snell's Law Calculations",
+          "why": "Links the familiar homework theme with the unique animal behavior for higher click\u2011through"
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "What if a fish could solve a physics problem before lunch? \ud83c\udf7d\ufe0f\n\nIn this video we explore the amazing archerfish, a tiny predator that shoots a precise water jet to knock down aerial prey. Remarkably, it instinctively accounts for light refraction at the air\u2011water interface, effectively calculating Snell's Law with every shot. This living physics engine adjusts its aim to hit the actual target, not the refracted image.\n\nWe break down how the fish shapes a narrow tongue channel, creating a speed differential that forms a compact water blob just before impact. Young archerfish start at about 2.5\u202fcm, often miss, and then fire multiple shots, refining their aim each time. The combination of fluid dynamics and optical physics makes their hunting technique a fascinating case study for students and science enthusiasts.\n\nIf you love animal behavior, physics, or just cool nature facts, hit the Like button, subscribe for more science videos, and let us know in the comments what other animal mysteries you'd like us to explore!\n\n#Archerfish #Physics #Snellslaw #AnimalBehavior #Science",
+      "tags": "archerfish, physics, animal behavior, water jet, Snell's law, refraction, biology, science, nature, wildlife, physics homework, animal physics, fish shooting water, aquatic physics, educational video, science experiment, animal intelligence, physics in nature, how archerfish shoot, fish physics",
+      "hashtags": [
+        "#Archerfish",
+        "#Physics",
+        "#Snellslaw",
+        "#AnimalBehavior",
+        "#Science"
+      ]
+    },
+    "script_timestamp": "2026-12-22T13:11:41.850533+00:00"
   }
 ]
