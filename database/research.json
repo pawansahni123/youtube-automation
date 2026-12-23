@@ -3217,5 +3217,58 @@
         "url": "https://en.wikipedia.org/wiki/Honey_badger"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-23T20:04:31.230119+00:00",
+    "topic": {
+      "chosen_topic": "Mantis shrimp delivering a bullet\u2011speed punch",
+      "suggested_title": "Mantis Shrimp's Bullet\u2011Speed Punch: The Ocean's Fastest Fist",
+      "unique_angle": "Show how the mantis shrimp's club works like a spring\u2011loaded hammer, creating cavitation bubbles that stun prey, and highlight its extraordinary polarized\u2011light vision that makes it a high\u2011tech underwater predator.",
+      "format": "short",
+      "source_subject": "Mantis shrimp",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The mantis shrimp's ultra\u2011fast, high\u2011impact strike is visually dramatic and scientifically fascinating, fitting the 'amazing animal facts' niche. Recent trending videos show audience appetite for extreme animal abilities (e.g., pistol shrimp, ostrich kick). This topic offers fresh content not yet covered, clear footage of the strike, and an educational angle on physics and biology, promising high viewer engagement and velocity."
+    },
+    "research": {
+      "core_fact": "The mantis shrimp's club creates cavitation bubbles that collapse, delivering a second impact to the prey.",
+      "source_excerpt": "The collapse of these cavitation bubbles produces measurable forces on their prey in addition to the instantaneous forces of 1,500 newtons that are caused by the impact of the appendage against the striking surface, which means that the prey is hit twice by a single strike; first by the claw and then by the collapsing cavitation bubbles that immediately follow.",
+      "long_plan": {
+        "angle": "How does the mantis shrimp's club generate cavitation bubbles that deliver a second impact?",
+        "footage_queries": [
+          "mantis shrimp club strike slow motion",
+          "cavitation bubble formation underwater",
+          "mantis shrimp punch high speed"
+        ]
+      },
+      "hook_ideas": [
+        "Watch the ocean's fastest fist in action!",
+        "A punch faster than a bullet!",
+        "See how a tiny crustacean shatters water!"
+      ],
+      "key_facts": [
+        {
+          "fact": "Mantis shrimp accelerate their club to 23\u202fm/s, delivering about 1,500\u202fN of force.",
+          "why_it_matters": "Shows the extreme speed and power behind the punch, highlighting its extraordinary capabilities."
+        }
+      ],
+      "supporting_points": [
+        "The club is divided into impact, periodic, and striated regions that act like different hammer parts to maximize force.",
+        "Rapid acceleration creates a pressure drop, forming vapor\u2011filled cavitation bubbles between the club and surface.",
+        "When the bubbles collapse, they generate a secondary shock wave that adds to the initial impact.",
+        "The club\u2019s mineralized structure stores elastic energy like a spring, releasing it in a microsecond burst.",
+        "Mantis shrimp\u2019s polarized vision detects the bubble\u2019s flash, allowing precise targeting of the strike."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more mind\u2011blowing animal mechanics!",
+      "reference": {
+        "title": "Mantis shrimp",
+        "url": "https://en.wikipedia.org/wiki/Mantis_shrimp"
+      }
+    }
   }
 ]

@@ -2750,5 +2750,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-23T20:06:49.124703+00:00",
+    "topic": {
+      "chosen_topic": "Mantis shrimp delivering a bullet\u2011speed punch",
+      "suggested_title": "Mantis Shrimp's Bullet\u2011Speed Punch: The Ocean's Fastest Fist",
+      "unique_angle": "Show how the mantis shrimp's club works like a spring\u2011loaded hammer, creating cavitation bubbles that stun prey, and highlight its extraordinary polarized\u2011light vision that makes it a high\u2011tech underwater predator.",
+      "format": "short",
+      "source_subject": "Mantis shrimp",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The mantis shrimp's ultra\u2011fast, high\u2011impact strike is visually dramatic and scientifically fascinating, fitting the 'amazing animal facts' niche. Recent trending videos show audience appetite for extreme animal abilities (e.g., pistol shrimp, ostrich kick). This topic offers fresh content not yet covered, clear footage of the strike, and an educational angle on physics and biology, promising high viewer engagement and velocity."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "mantis shrimp striking with club"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "mantis shrimp striking with club",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "mantis shrimp punch water mantis shrimp club"
+      },
+      {
+        "section": 4,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "mantis shrimp punch water cavitation bubbles collapsing"
+      }
+    ],
+    "long_media": []
   }
 ]
