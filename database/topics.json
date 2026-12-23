@@ -5040,5 +5040,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Trending data shows 'amazing animal facts' dominates velocity (12k+ views/hr) with novelty-driven titles like 'Amazing Animals You've Never Seen Before.' Our recent uploads cover 35+ specific animal mechanisms but none involve celestial navigation or insects using the night sky. The dung beetle's Milky Way compass crosses into 'space facts for kids' and 'fun science facts,' offering a high-concept, visually distinct narrative (beetle + stars) with ample stock footage from BBC/NatGeo. It avoids repetition of recent biomechanics (strikes, inflation, mimicry) and taps the 'never seen before' curiosity gap."
     }
+  },
+  {
+    "timestamp": "2026-12-23T09:04:13.971516+00:00",
+    "candidates_considered": [
+      {
+        "title": "\ud83e\udd23Box Jelly fish Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "lXpc3RQOUgs",
+        "views": 94739,
+        "hours_since_published": 6.0,
+        "velocity_score": 15777.97,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23 Great Argus Funny Facts In Tamil \ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "bfiMFDslzQI",
+        "views": 195784,
+        "hours_since_published": 28.7,
+        "velocity_score": 6819.81,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "How Does an Elephant Drink Water? #shorts #elephant",
+        "channel": "Come To Fact",
+        "video_id": "PAKWDzno6CQ",
+        "views": 241301,
+        "hours_since_published": 42.4,
+        "velocity_score": 5685.84,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83d\udc3e Amazing Animals You\u2019ve Never Seen Before! \ud83e\udd81\ud83d\udc2f | Animal World \ud83c\udf0d#AnimalTransformation\u00a0\u00a0#Shorts",
+        "channel": "Animals King",
+        "video_id": "B9XAPqMvL9Q",
+        "views": 102521,
+        "hours_since_published": 19.5,
+        "velocity_score": 5253.28,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The Animal World Is Full of Surprises! \ud83d\ude31",
+        "channel": "FactAisle \u0939\u093f\u0902\u0926\u0940",
+        "video_id": "wqzJj6KQcts",
+        "views": 136843,
+        "hours_since_published": 26.5,
+        "velocity_score": 5166.36,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Owls Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "G3RdlfLZ10c",
+        "views": 231146,
+        "hours_since_published": 46.0,
+        "velocity_score": 5029.58,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0c24\u0c28 \u0c2c\u0c3f\u0c21\u0c4d\u0c21 \u0c15\u0c4b\u0c38\u0c02 \u0c2a\u0c4d\u0c30\u0c3e\u0c23\u0c3e\u0c32\u0c15\u0c41 \u0c24\u0c46\u0c17\u0c3f\u0c02\u0c1a\u0c3f\u0c28 \u0c24\u0c32\u0c4d\u0c32\u0c3f \u0c32\u0c46\u0c2e\u0c42\u0c30\u0c4d! \ud83d\ude31 | Mother Lemur Survival Story Telugu #telugu #facts",
+        "channel": "CIVA THOUGHTS",
+        "video_id": "lr4oPFyOmC4",
+        "views": 224283,
+        "hours_since_published": 45.5,
+        "velocity_score": 4928.09,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The Woman Who Turned 15 Years of Isolation Into Art | Sonabai Rajwar |  #chhattisgarh",
+        "channel": "Explore 'n Journal",
+        "video_id": "WXASb68qI0k",
+        "views": 215368,
+        "hours_since_published": 44.5,
+        "velocity_score": 4837.93,
+        "matched_keyword": "inspiring true stories"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Platypus hunting underwater using electroreception in its bill while its eyes, ears, and nose remain closed",
+      "suggested_title": "Platypus Hunts with Electricity \u2013 The Sixth Sense in Its Bill #Shorts",
+      "unique_angle": "Most predators hunt by sight, scent, or sound. The platypus dives with its eyes, ears, and nostrils sealed, sweeping its bill through murky water to detect the faint electric fields of shrimp and larvae\u2014essentially hunting with a built-in electrosensor instead of traditional senses.",
+      "format": "short",
+      "source_subject": "Platypus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending velocity is dominated by amazing animal facts Shorts, and the channel\u2019s recent uploads favor observable wildlife mechanisms with strong visual hook potential. Platypus electroreception is not among recently published topics or public title signals, yet underwater foraging footage is widely available as stock video. It offers a distinct \u201csixth sense\u201d angle that differentiates it from standard animal factoids and fits the faceless Shorts format."
+    }
   }
 ]

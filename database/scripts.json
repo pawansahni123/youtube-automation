@@ -2367,5 +2367,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-23T09:25:14.534124+00:00",
+    "topic": {
+      "chosen_topic": "Platypus hunting underwater using electroreception in its bill while its eyes, ears, and nose remain closed",
+      "suggested_title": "Platypus Hunts with Electricity \u2013 The Sixth Sense in Its Bill #Shorts",
+      "unique_angle": "Most predators hunt by sight, scent, or sound. The platypus dives with its eyes, ears, and nostrils sealed, sweeping its bill through murky water to detect the faint electric fields of shrimp and larvae\u2014essentially hunting with a built-in electrosensor instead of traditional senses.",
+      "format": "short",
+      "source_subject": "Platypus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending velocity is dominated by amazing animal facts Shorts, and the channel\u2019s recent uploads favor observable wildlife mechanisms with strong visual hook potential. Platypus electroreception is not among recently published topics or public title signals, yet underwater foraging footage is widely available as stock video. It offers a distinct \u201csixth sense\u201d angle that differentiates it from standard animal factoids and fits the faceless Shorts format."
+    },
+    "short_script": {
+      "title": "Platypus Hunts with Electricity \u2013 The Sixth Sense in Its Bill #Shorts",
+      "estimated_word_count": 100,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Platypus hunts with electricity.",
+          "visual_suggestion": "platypus sweeping bill side-to-side underwater"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Bill sweeps side-to-side; eyes, ears, nose sealed.",
+          "visual_suggestion": "close-up of platypus bill sweeping side-to-side underwater with eyes, ears, nose sealed"
+        },
+        {
+          "label": "Explanation 1",
+          "narration": "The platypus relies on electrolocation when feeding, as the eyes, ears, and nose are closed while underwater. Its bill has roughly 40,000 electroreceptors detecting electric fields of shrimp and larvae. Electroreceptors are arranged in rows from snout to tail, letting it compare signal strength across its head.",
+          "visual_suggestion": "footage of platypus in dark water with bill and electroreceptors"
+        },
+        {
+          "label": "Explanation 2",
+          "narration": "Even an artificial shrimp with a tiny electric current triggers a hunting response. Unlike vision, it can sense prey in completely dark or turbid water where light cannot penetrate. Side-to-side head movements enhance detection of electric field direction, acting like built-in sonar.",
+          "visual_suggestion": "animation of artificial shrimp current and head movements through water"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

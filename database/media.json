@@ -2615,5 +2615,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-23T09:28:18.721559+00:00",
+    "topic": {
+      "chosen_topic": "Platypus hunting underwater using electroreception in its bill while its eyes, ears, and nose remain closed",
+      "suggested_title": "Platypus Hunts with Electricity \u2013 The Sixth Sense in Its Bill #Shorts",
+      "unique_angle": "Most predators hunt by sight, scent, or sound. The platypus dives with its eyes, ears, and nostrils sealed, sweeping its bill through murky water to detect the faint electric fields of shrimp and larvae\u2014essentially hunting with a built-in electrosensor instead of traditional senses.",
+      "format": "short",
+      "source_subject": "Platypus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending velocity is dominated by amazing animal facts Shorts, and the channel\u2019s recent uploads favor observable wildlife mechanisms with strong visual hook potential. Platypus electroreception is not among recently published topics or public title signals, yet underwater foraging footage is widely available as stock video. It offers a distinct \u201csixth sense\u201d angle that differentiates it from standard animal factoids and fits the faceless Shorts format."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "platypus sweeping bill side to side"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "platypus sweeping bill side to side",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "platypus bill river footage of in"
+      },
+      {
+        "section": 4,
+        "label": "Explanation 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "platypus bill river animation of artificial"
+      }
+    ],
+    "long_media": []
   }
 ]
