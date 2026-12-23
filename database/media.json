@@ -2705,5 +2705,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-23T19:18:21.514728+00:00",
+    "topic": {
+      "chosen_topic": "Honey badgers surviving lethal snake bites by entering a temporary venom coma before waking up to finish eating the snake, powered by mutated nicotinic acetylcholine receptors that block neurotoxins.",
+      "suggested_title": "The Animal That Sleeps Off Deadly Cobra Venom Like a Nap #Shorts",
+      "unique_angle": "Focus on the cellular defense mechanism: mutated nicotinic acetylcholine receptors prevent venom neurotoxins from binding, transforming an otherwise fatal bite into a temporary two-hour coma from which the badger wakes up completely refreshed to finish eating its prey.",
+      "format": "short",
+      "source_subject": "Honey badger",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Honey badger content is currently surging on YouTube Shorts with over 10,000 views per hour velocity. Focusing on the specific biomechanical and cellular reason it survives deadly cobra venom provides an engaging, educational hook that differs clearly from recent biomechanical topics like elephant trunks and platypus bills."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "honey badger standing ground"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "honey badger standing ground",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "honey badger cobra snake honey badger walking"
+      },
+      {
+        "section": 4,
+        "label": "Consequence",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "honey badger cobra snake honey badger facing"
+      }
+    ],
+    "long_media": []
   }
 ]

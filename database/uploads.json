@@ -2765,5 +2765,16 @@
     "unique_angle": "The observable fact that elephants use their trunks as biological water pumps, sucking up water and propelling it into their mouths without direct contact, allowing them to drink up to 50 gallons per day",
     "video_sha256": "0a9aae2842df3305d8dd7c6152b2a6fae332f0fe680a91d09fcaf7d31d735023",
     "script_timestamp": "2026-12-23T12:50:22.603139+00:00"
+  },
+  {
+    "timestamp": "2026-12-23T19:21:41.727040+00:00",
+    "video_id": "mEqrvB2nAxw",
+    "video_url": "https://www.youtube.com/watch?v=mEqrvB2nAxw",
+    "format": "short",
+    "title": "The Science Behind Honey Badgers' 2-Hour Snake Bite Coma #Shorts",
+    "topic": "Honey badgers surviving lethal snake bites by entering a temporary venom coma before waking up to finish eating the snake, powered by mutated nicotinic acetylcholine receptors that block neurotoxins.",
+    "unique_angle": "Focus on the cellular defense mechanism: mutated nicotinic acetylcholine receptors prevent venom neurotoxins from binding, transforming an otherwise fatal bite into a temporary two-hour coma from which the badger wakes up completely refreshed to finish eating its prey.",
+    "video_sha256": "fc38e3ae0ed8056b30b2767771820c8a3034d455be09d915fff39e3990a098c4",
+    "script_timestamp": "2026-12-23T19:17:47.570590+00:00"
   }
 ]

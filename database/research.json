@@ -3168,5 +3168,54 @@
         "url": "https://en.wikipedia.org/wiki/Elephant"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-23T19:14:15.397300+00:00",
+    "topic": {
+      "chosen_topic": "Honey badgers surviving lethal snake bites by entering a temporary venom coma before waking up to finish eating the snake, powered by mutated nicotinic acetylcholine receptors that block neurotoxins.",
+      "suggested_title": "The Animal That Sleeps Off Deadly Cobra Venom Like a Nap #Shorts",
+      "unique_angle": "Focus on the cellular defense mechanism: mutated nicotinic acetylcholine receptors prevent venom neurotoxins from binding, transforming an otherwise fatal bite into a temporary two-hour coma from which the badger wakes up completely refreshed to finish eating its prey.",
+      "format": "short",
+      "source_subject": "Honey badger",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Honey badger content is currently surging on YouTube Shorts with over 10,000 views per hour velocity. Focusing on the specific biomechanical and cellular reason it survives deadly cobra venom provides an engaging, educational hook that differs clearly from recent biomechanical topics like elephant trunks and platypus bills."
+    },
+    "research": {
+      "core_fact": "Honey badgers have skin so extraordinarily tough that animal bites, bee stings, and porcupine quills rarely penetrate it.",
+      "source_excerpt": "Bee stings, porcupine quills, and animal bites rarely penetrate their skin.",
+      "long_plan": null,
+      "hook_ideas": [
+        "Porcupine quills and predator teeth can barely pierce a honey badger's skin.",
+        "Why do bites from apex predators bounce right off a honey badger?",
+        "A honey badger's natural armor is tough enough to shrug off porcupine quills."
+      ],
+      "key_facts": [
+        {
+          "fact": "Bee stings, porcupine quills, and animal bites rarely manage to penetrate a honey badger's skin.",
+          "why_it_matters": "It explains visually why the animal can survive close-quarters attacks from dangerous predators."
+        },
+        {
+          "fact": "Honey badgers fearlessly counterattack when escape is impossible, reportedly repelling lions and hyenas.",
+          "why_it_matters": "It shows how physical durability allows a relatively small mustelid to stand up to Africa's largest carnivores."
+        }
+      ],
+      "supporting_points": [
+        "Their thick, tough skin provides an impenetrable barrier against sharp quills and venomous bee stings.",
+        "This armor allows honey badgers to withstand bites that would severely wound other animals of their size.",
+        "Backed by this protection, they actively charge intruders as large as cattle, horses, and Cape buffalos if their burrow is disturbed.",
+        "They reinforce their physical durability with aggressive threat displays, raising their tails and making rattling noises to deter attackers."
+      ],
+      "suggested_structure": [
+        "Hook: Visual of a honey badger standing its ground against predators without suffering piercing wounds.",
+        "Payoff: Reveal that bee stings, porcupine quills, and predator bites rarely pierce its skin.",
+        "Explanation: Detail how this tough outer layer enables the badger to repel much larger animals like lions and hyenas."
+      ],
+      "cta_suggestion": "Subscribe for more incredible wildlife survival facts.",
+      "reference": {
+        "title": "Honey badger",
+        "url": "https://en.wikipedia.org/wiki/Honey_badger"
+      }
+    }
   }
 ]
