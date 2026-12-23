@@ -2660,5 +2660,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-23T12:50:35.354455+00:00",
+    "topic": {
+      "chosen_topic": "Elephant drinking water using trunk suction and propulsion",
+      "suggested_title": "How Elephants Drink Without Making a Mess \u2013 The Amazing Trunk Technique",
+      "unique_angle": "The observable fact that elephants use their trunks as biological water pumps, sucking up water and propelling it into their mouths without direct contact, allowing them to drink up to 50 gallons per day",
+      "format": "short",
+      "source_subject": "Elephant",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Selected based on high views-per-hour velocity (5256.33) from the trending video 'How Does an Elephant Drink Water?' and strong audience interest signal from the analytics title 'Why Cats Never Make a Mess When Drinking Water #Shorts'. The trunk-suction mechanism is a specific, observable wildlife action with ample stock video potential, directly fitting the 'amazing animal facts' niche for a US audience faceless channel."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "elephant sucking water into trunk mouth"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "elephant sucking water into trunk mouth",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "elephant trunk water sucking into then"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "elephant trunk water elephants sucking up"
+      }
+    ],
+    "long_media": []
   }
 ]

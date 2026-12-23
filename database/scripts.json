@@ -2408,5 +2408,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-23T12:50:22.603139+00:00",
+    "topic": {
+      "chosen_topic": "Elephant drinking water using trunk suction and propulsion",
+      "suggested_title": "How Elephants Drink Without Making a Mess \u2013 The Amazing Trunk Technique",
+      "unique_angle": "The observable fact that elephants use their trunks as biological water pumps, sucking up water and propelling it into their mouths without direct contact, allowing them to drink up to 50 gallons per day",
+      "format": "short",
+      "source_subject": "Elephant",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Selected based on high views-per-hour velocity (5256.33) from the trending video 'How Does an Elephant Drink Water?' and strong audience interest signal from the analytics title 'Why Cats Never Make a Mess When Drinking Water #Shorts'. The trunk-suction mechanism is a specific, observable wildlife action with ample stock video potential, directly fitting the 'amazing animal facts' niche for a US audience faceless channel."
+    },
+    "short_script": {
+      "title": "How Elephants Drink Without Making a Mess \u2013 The Amazing Trunk Technique",
+      "estimated_word_count": 70,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "An elephant drinks without touching water.",
+          "visual_suggestion": "elephant sucking water into trunk, mouth not touching water"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Trunk sucks water, then squirts it into mouth.",
+          "visual_suggestion": "trunk sucking water, then squirting it into mouth"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "The elephant sucks water into its trunk and squirts it into its mouth or over its body. It does not need its mouth to touch the water.",
+          "visual_suggestion": "elephant sucking water into trunk, then squirting into mouth or over body; elephant mouth not touching water"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "They suck up water, which is squirted into the mouth or over the body. After suction, the trunk can squirt the water into the mouth or over the body.",
+          "visual_suggestion": "elephants sucking up water, squirting into mouth or over body; trunk squirting water into mouth or over body"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

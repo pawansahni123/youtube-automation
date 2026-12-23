@@ -2843,5 +2843,65 @@
       ]
     },
     "script_timestamp": "2026-12-23T09:25:14.534124+00:00"
+  },
+  {
+    "timestamp": "2026-12-23T12:57:40.976728+00:00",
+    "topic": {
+      "chosen_topic": "Elephant drinking water using trunk suction and propulsion",
+      "suggested_title": "How Elephants Drink Without Making a Mess \u2013 The Amazing Trunk Technique",
+      "unique_angle": "The observable fact that elephants use their trunks as biological water pumps, sucking up water and propelling it into their mouths without direct contact, allowing them to drink up to 50 gallons per day",
+      "format": "short",
+      "source_subject": "Elephant",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Selected based on high views-per-hour velocity (5256.33) from the trending video 'How Does an Elephant Drink Water?' and strong audience interest signal from the analytics title 'Why Cats Never Make a Mess When Drinking Water #Shorts'. The trunk-suction mechanism is a specific, observable wildlife action with ample stock video potential, directly fitting the 'amazing animal facts' niche for a US audience faceless channel."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "How Elephants Drink Water Without Touching It | The Trunk Water Pump",
+          "why": "Uses the unique angle and strong search terms; clear and accurate."
+        },
+        {
+          "title": "Elephant Trunk Science: Suction and Propulsion That Send Water to Its Mouth",
+          "why": "Highlights the mechanism and key facts without exaggeration."
+        },
+        {
+          "title": "The Amazing Trunk Technique: How Elephants Use Suction to Drink",
+          "why": "Matches the working title while emphasizing the suction mechanism."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "How does an elephant drink water without ever touching it? The answer is its trunk, a muscular hydrostat that sucks water in and then squirts it into its mouth or over its body.\n\nIn this video, we explain the biological water pump mechanism: trunk suction and propulsion. Trunk nostrils expand by 30% for 64% more nasal volume, and the trunk can breathe in almost 30 times faster than a human sneeze, at over 150 m/s. An adult Asian elephant's trunk can retain 8.5 L (2.2 US gal), and controlled muscle contractions let the trunk bend, twist, and stretch to aim water into the mouth or body, helping the elephant drink up to 50 gallons per day without direct contact. Subscribe for more animal biology and animal behavior videos.\n\n#Elephants #AnimalBehavior #Biology #Nature #Trunk #ElephantTrunk",
+      "tags": [
+        "elephant drinking water",
+        "how elephants drink",
+        "elephant trunk",
+        "elephant trunk suction",
+        "elephants use trunks",
+        "elephant drinking without touching water",
+        "biological water pump",
+        "elephant trunk facts",
+        "elephants water intake",
+        "elephant trunk propulsion",
+        "elephant trunk nostrils",
+        "elephant trunk muscles",
+        "Asian elephant trunk",
+        "elephant hydrostat",
+        "animal drinking mechanism",
+        "elephant behavior",
+        "wild animal facts",
+        "elephant trivia",
+        "suction power elephant"
+      ],
+      "hashtags": [
+        "#Elephants",
+        "#AnimalBehavior",
+        "#Biology",
+        "#Nature",
+        "#Trunk"
+      ]
+    },
+    "script_timestamp": "2026-12-23T12:50:22.603139+00:00"
   }
 ]

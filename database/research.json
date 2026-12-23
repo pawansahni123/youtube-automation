@@ -3101,5 +3101,72 @@
         "url": "https://en.wikipedia.org/wiki/Platypus"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-23T12:42:03.447442+00:00",
+    "topic": {
+      "chosen_topic": "Elephant drinking water using trunk suction and propulsion",
+      "suggested_title": "How Elephants Drink Without Making a Mess \u2013 The Amazing Trunk Technique",
+      "unique_angle": "The observable fact that elephants use their trunks as biological water pumps, sucking up water and propelling it into their mouths without direct contact, allowing them to drink up to 50 gallons per day",
+      "format": "short",
+      "source_subject": "Elephant",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Selected based on high views-per-hour velocity (5256.33) from the trending video 'How Does an Elephant Drink Water?' and strong audience interest signal from the analytics title 'Why Cats Never Make a Mess When Drinking Water #Shorts'. The trunk-suction mechanism is a specific, observable wildlife action with ample stock video potential, directly fitting the 'amazing animal facts' niche for a US audience faceless channel."
+    },
+    "research": {
+      "core_fact": "An elephant sucks water into its trunk and squirts it into its mouth or over its body.",
+      "source_excerpt": "They suck up water, which is squirted into the mouth or over the body.",
+      "long_plan": {
+        "angle": "How does an elephant's trunk move water without the elephant swallowing through it?",
+        "footage_queries": [
+          "elephant sucking water into trunk",
+          "elephant lifting trunk with water",
+          "elephant spraying water into mouth"
+        ]
+      },
+      "hook_ideas": [
+        "An elephant drinks without its mouth touching the water.",
+        "Watch this trunk work like a biological water pump.",
+        "The elephant's trunk is a water cannon."
+      ],
+      "key_facts": [
+        {
+          "fact": "Elephant trunks can expand their nostrils by 30%, creating 64% more nasal volume.",
+          "why_it_matters": "This explains the suction power behind the trunk's water-lifting ability."
+        },
+        {
+          "fact": "They can breathe in almost 30 times faster than a human sneeze, at over 150 m/s.",
+          "why_it_matters": "The extreme speed shows how the trunk can pull water upward so quickly."
+        },
+        {
+          "fact": "An adult Asian elephant's trunk can retain 8.5 L (2.2 US gal) of water.",
+          "why_it_matters": "It gives viewers a concrete sense of how much water one trunkful can carry."
+        },
+        {
+          "fact": "The trunk is a muscular hydrostat that bends, twists, and stretches through controlled muscle contractions.",
+          "why_it_matters": "This is the mechanism that lets the elephant aim the trunk and squirt water into its mouth."
+        }
+      ],
+      "supporting_points": [
+        "The trunk is prehensile, bringing food and water to the mouth.",
+        "Siphoning lets the elephant pull water into the trunk rather than scooping with the mouth.",
+        "After suction, the trunk can squirt the water into the mouth or over the body.",
+        "The trunk's flexibility helps the elephant curl the tip toward its mouth for delivery.",
+        "The same water-moving action can be used for bathing and cooling."
+      ],
+      "suggested_structure": [
+        "Hook: Show an elephant at the water's edge with its mouth dry.",
+        "Payoff: Show the trunk sucking up water, then squirting it into the mouth.",
+        "Explanation: Explain that the trunk is a powerful siphon, not a straw the elephant swallows through.",
+        "Detail: Note the trunk's expandable nostrils and fast inhalation.",
+        "Close: Connect the visible squirt to the trunk's role as a biological water pump."
+      ],
+      "cta_suggestion": "If you want more animal mechanics explained in plain sight, subscribe for the next one.",
+      "reference": {
+        "title": "Elephant",
+        "url": "https://en.wikipedia.org/wiki/Elephant"
+      }
+    }
   }
 ]

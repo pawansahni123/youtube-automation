@@ -5127,5 +5127,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Trending velocity is dominated by amazing animal facts Shorts, and the channel\u2019s recent uploads favor observable wildlife mechanisms with strong visual hook potential. Platypus electroreception is not among recently published topics or public title signals, yet underwater foraging footage is widely available as stock video. It offers a distinct \u201csixth sense\u201d angle that differentiates it from standard animal factoids and fits the faceless Shorts format."
     }
+  },
+  {
+    "timestamp": "2026-12-23T12:41:30.701217+00:00",
+    "candidates_considered": [
+      {
+        "title": "\ud83e\udd23Box Jelly fish Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "lXpc3RQOUgs",
+        "views": 181301,
+        "hours_since_published": 9.5,
+        "velocity_score": 19039.93,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0939\u0928\u0940 \u092c\u0948\u091c\u0930 \u0915\u094b \u0915\u0948\u0926 \u0915\u0930\u0928\u093e \u0928\u093e\u092e\u0941\u092e\u0915\u093f\u0928 \u0925\u093e! \ud83d\ude31 #shorts",
+        "channel": "Shivom Facts",
+        "video_id": "g_pv1VUWdOM",
+        "views": 210810,
+        "hours_since_published": 22.3,
+        "velocity_score": 9462.12,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23 Great Argus Funny Facts In Tamil \ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "bfiMFDslzQI",
+        "views": 205432,
+        "hours_since_published": 32.2,
+        "velocity_score": 6374.78,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "How Does an Elephant Drink Water? #shorts #elephant",
+        "channel": "Come To Fact",
+        "video_id": "PAKWDzno6CQ",
+        "views": 241563,
+        "hours_since_published": 46.0,
+        "velocity_score": 5256.33,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The Animal World Is Full of Surprises! \ud83d\ude31",
+        "channel": "FactAisle \u0939\u093f\u0902\u0926\u0940",
+        "video_id": "wqzJj6KQcts",
+        "views": 137774,
+        "hours_since_published": 30.0,
+        "velocity_score": 4591.71,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83d\udc3e Amazing Animals You\u2019ve Never Seen Before! \ud83e\udd81\ud83d\udc2f | Animal World \ud83c\udf0d#AnimalTransformation\u00a0\u00a0#Shorts",
+        "channel": "Animals King",
+        "video_id": "B9XAPqMvL9Q",
+        "views": 104076,
+        "hours_since_published": 23.0,
+        "velocity_score": 4518.51,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0926\u0941\u0928\u093f\u092f\u093e \u0915\u0947 4 \u0938\u092c\u0938\u0947 \u091c\u094d\u092f\u093e\u0926\u093e \u0926\u0942\u0927 \u0926\u0947\u0928\u0947 \u0935\u093e\u0932\u0947 \u091c\u093e\u0928\u0935\u0930 \ud83d\ude31 \u0907\u0928\u0915\u0940 \u0915\u094d\u0937\u092e\u0924\u093e \u091c\u093e\u0928\u0915\u0930 \u0906\u092a \u092d\u0940 \u0939\u0948\u0930\u093e\u0928 \u0930\u0939 \u091c\u093e\u090f\u0902\u0917\u0947!",
+        "channel": "Factonic Doze ",
+        "video_id": "0NnS_HrH2TY",
+        "views": 88076,
+        "hours_since_published": 46.0,
+        "velocity_score": 1913.21,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "This is what true strength looks like: Debbie Reynolds\u2019 comeback story. #womenempowerment #shorts",
+        "channel": "TruePulse",
+        "video_id": "kp_KQuRru7s",
+        "views": 73442,
+        "hours_since_published": 40.5,
+        "velocity_score": 1812.11,
+        "matched_keyword": "inspiring true stories"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Elephant drinking water using trunk suction and propulsion",
+      "suggested_title": "How Elephants Drink Without Making a Mess \u2013 The Amazing Trunk Technique",
+      "unique_angle": "The observable fact that elephants use their trunks as biological water pumps, sucking up water and propelling it into their mouths without direct contact, allowing them to drink up to 50 gallons per day",
+      "format": "short",
+      "source_subject": "Elephant",
+      "related_short_title": "Why Cats Never Make a Mess When Drinking Water #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Selected based on high views-per-hour velocity (5256.33) from the trending video 'How Does an Elephant Drink Water?' and strong audience interest signal from the analytics title 'Why Cats Never Make a Mess When Drinking Water #Shorts'. The trunk-suction mechanism is a specific, observable wildlife action with ample stock video potential, directly fitting the 'amazing animal facts' niche for a US audience faceless channel."
+    }
   }
 ]
