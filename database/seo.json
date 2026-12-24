@@ -3145,5 +3145,66 @@
       ]
     },
     "script_timestamp": "2026-12-24T12:51:38.462572+00:00"
+  },
+  {
+    "timestamp": "2026-12-24T19:26:06.046274+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish shooting water jets to knock down aerial prey",
+      "suggested_title": "How Archerfish Master Refraction to Shoot Prey Mid-Air #Shorts",
+      "unique_angle": "Highlights the fish's real-time calculation of Snell's Law, adjusting water jet velocity and angle based on air-water light density to capture flying insects.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending data reveals strong US audience appetite for mechanism-driven animal Shorts (e.g., Pistol Shrimp's Sonic Boom at high velocity, Secretarybird Stomps, Hippo walking mechanics). Archerfish behavior is underexplored on the channel, yet shares the same 'wow-factor' physics hook that drives completion rates. Stock video of archerfish spitting jets at insects above the surface is widely available and visually clear, especially in slow-motion, making it ideal for a faceless Short. It also bridges 'amazing animal facts' with 'fun science facts' physics curiosity without repeating any recent publish signal."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "How Archerfish Beat Refraction to Hit Aerial Prey",
+          "why": "Combines curiosity with the key scientific concept, boosting click\u2011through potential."
+        },
+        {
+          "title": "The Science Behind Archerfish's Water Jet Aim",
+          "why": "Highlights the unique angle and appeals to viewers interested in animal physics."
+        },
+        {
+          "title": "Archerfish's Real-Time Snell's Law Calculation Explained",
+          "why": "Uses precise terminology that attracts science\u2011savvy audiences and improves search relevance."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "Ever wondered how a tiny fish can knock insects out of the air with a single water jet?\n\nIn this video we explore the archerfish\u2019s remarkable ability to shoot a precise water jet, compensating for optical refraction at the water\u2011air interface using real\u2011time Snell\u2019s Law calculations. The fish can accurately strike prey up to 3\u202fmeters (10\u202ffeet) above the surface, hitting the target on its very first shot thanks to its keen eyesight and hydrodynamic stream shaping.\n\nIf you love mind\u2011blowing animal adaptations and scientific wonders, subscribe for more deep\u2011dive nature videos and hit the bell so you never miss a new discovery!\n\n#Archerfish #SnellLaw #NatureScience #Wildlife #AnimalAdaptation #ScienceExplained",
+      "tags": [
+        "archerfish",
+        "archerfish behavior",
+        "fish shooting water",
+        "Snell's law",
+        "refraction",
+        "underwater animal",
+        "animal physics",
+        "how archerfish hunt",
+        "water jet",
+        "first shot",
+        "3 meters",
+        "insect predator",
+        "animal precision",
+        "nature documentary",
+        "science of animals",
+        "animal adaptation",
+        "fish vision",
+        "optical physics",
+        "wildlife science",
+        "nature facts"
+      ],
+      "hashtags": [
+        "#Archerfish",
+        "#SnellLaw",
+        "#NatureScience",
+        "#Wildlife",
+        "#AnimalAdaptation"
+      ]
+    },
+    "script_timestamp": "2026-12-24T19:22:50.888456+00:00"
   }
 ]

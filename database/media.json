@@ -2892,5 +2892,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-24T19:24:26.837134+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish shooting water jets to knock down aerial prey",
+      "suggested_title": "How Archerfish Master Refraction to Shoot Prey Mid-Air #Shorts",
+      "unique_angle": "Highlights the fish's real-time calculation of Snell's Law, adjusting water jet velocity and angle based on air-water light density to capture flying insects.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending data reveals strong US audience appetite for mechanism-driven animal Shorts (e.g., Pistol Shrimp's Sonic Boom at high velocity, Secretarybird Stomps, Hippo walking mechanics). Archerfish behavior is underexplored on the channel, yet shares the same 'wow-factor' physics hook that drives completion rates. Stock video of archerfish spitting jets at insects above the surface is widely available and visually clear, especially in slow-motion, making it ideal for a faceless Short. It also bridges 'amazing animal facts' with 'fun science facts' physics curiosity without repeating any recent publish signal."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "frame one archerfish shooting water jet"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "frame one archerfish shooting water jet",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "archerfish water jet fly aiming at prey"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "archerfish water jet fly Target position distortion"
+      }
+    ],
+    "long_media": []
   }
 ]

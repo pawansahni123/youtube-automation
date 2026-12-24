@@ -3388,5 +3388,58 @@
         "url": "https://en.wikipedia.org/wiki/Crocodile"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-24T19:10:31.009053+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish shooting water jets to knock down aerial prey",
+      "suggested_title": "How Archerfish Master Refraction to Shoot Prey Mid-Air #Shorts",
+      "unique_angle": "Highlights the fish's real-time calculation of Snell's Law, adjusting water jet velocity and angle based on air-water light density to capture flying insects.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending data reveals strong US audience appetite for mechanism-driven animal Shorts (e.g., Pistol Shrimp's Sonic Boom at high velocity, Secretarybird Stomps, Hippo walking mechanics). Archerfish behavior is underexplored on the channel, yet shares the same 'wow-factor' physics hook that drives completion rates. Stock video of archerfish spitting jets at insects above the surface is widely available and visually clear, especially in slow-motion, making it ideal for a faceless Short. It also bridges 'amazing animal facts' with 'fun science facts' physics curiosity without repeating any recent publish signal."
+    },
+    "research": {
+      "core_fact": "Archerfish accurately shoot down prey perched above the surface by compensating for the refraction of light through the water boundary.",
+      "source_excerpt": "This is partially due to their good eyesight, but also to their ability to compensate for the refraction of light as it passes through the air-water interface when aiming at their prey.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This fish can shoot down insects from trees without leaving the water.",
+        "Water bends light, but this underwater sniper never misses its aerial target.",
+        "Archerfish shoot water like bullets, hitting bugs up to ten feet away."
+      ],
+      "key_facts": [
+        {
+          "fact": "Archerfish can accurately strike insects up to 3 meters (10 feet) above the water.",
+          "why_it_matters": "It demonstrates an astonishing physical range and precision for an underwater creature firing into air."
+        },
+        {
+          "fact": "They adjust their aim to compensate for optical light refraction at the water's surface.",
+          "why_it_matters": "The target's apparent position is distorted by the water boundary, meaning the fish must aim where the bug actually is, not where it appears."
+        },
+        {
+          "fact": "The fish releases water faster at the rear of the stream so it merges into a heavy blob right before impact.",
+          "why_it_matters": "Shaping the hydrodynamic stream maximizes kinetic impact force precisely at the target's distance."
+        }
+      ],
+      "supporting_points": [
+        "Before shooting, the archerfish rotates its eyes so the prey falls on a specific region of its retina.",
+        "The fish positions its lips just above the water's surface to fire at angles typically around 74 degrees from the horizontal.",
+        "Water is forced through a narrow channel formed between the roof of its mouth and its tongue by contracting its gill covers.",
+        "Adult fish almost always hit their target on the very first shot, despite aiming at angles between 45 and 110 degrees."
+      ],
+      "suggested_structure": [
+        "Hook: Show high-speed footage of an insect perched on a branch above water suddenly blasted by a water jet.",
+        "Payoff: Reveal the hunter beneath the surface\u2014an archerfish that struck the target on its very first try.",
+        "Explanation: Break down how the fish calculates light refraction at the air-water barrier and shapes the water stream into a heavy impact blob."
+      ],
+      "cta_suggestion": "Subscribe to see more incredible animal physics caught on high-speed camera!",
+      "reference": {
+        "title": "Archerfish",
+        "url": "https://en.wikipedia.org/wiki/Archerfish"
+      }
+    }
   }
 ]

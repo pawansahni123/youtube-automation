@@ -2809,5 +2809,16 @@
     "unique_angle": "Highlights the biomechanical precision of the death roll: a crocodile's interlocking tooth grip combined with rapid axial rotation (up to 2,000\u00b0 per second) generates the torque to tear flesh, a behavior that is both visually arresting and rarely compressed into short-form formats, making it ideal for audiences fascinated by animal superpowers.",
     "video_sha256": "50dc9fedfe58c6326989b45c0b71c5760d32ba729ad735fbcf34eb41c08225ab",
     "script_timestamp": "2026-12-24T12:51:38.462572+00:00"
+  },
+  {
+    "timestamp": "2026-12-24T19:26:10.067617+00:00",
+    "video_id": "rK1wBJIJR0c",
+    "video_url": "https://www.youtube.com/watch?v=rK1wBJIJR0c",
+    "format": "short",
+    "title": "How Archerfish Beat Refraction to Hit Aerial Prey #Shorts",
+    "topic": "Archerfish shooting water jets to knock down aerial prey",
+    "unique_angle": "Highlights the fish's real-time calculation of Snell's Law, adjusting water jet velocity and angle based on air-water light density to capture flying insects.",
+    "video_sha256": "ca774aeb6519a9f1ffb8f255b2f57e46acee4eafdbad87770601cb84e4789aaf",
+    "script_timestamp": "2026-12-24T19:22:50.888456+00:00"
   }
 ]

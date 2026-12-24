@@ -2618,5 +2618,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-24T19:22:50.888456+00:00",
+    "topic": {
+      "chosen_topic": "Archerfish shooting water jets to knock down aerial prey",
+      "suggested_title": "How Archerfish Master Refraction to Shoot Prey Mid-Air #Shorts",
+      "unique_angle": "Highlights the fish's real-time calculation of Snell's Law, adjusting water jet velocity and angle based on air-water light density to capture flying insects.",
+      "format": "short",
+      "source_subject": "Archerfish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending data reveals strong US audience appetite for mechanism-driven animal Shorts (e.g., Pistol Shrimp's Sonic Boom at high velocity, Secretarybird Stomps, Hippo walking mechanics). Archerfish behavior is underexplored on the channel, yet shares the same 'wow-factor' physics hook that drives completion rates. Stock video of archerfish spitting jets at insects above the surface is widely available and visually clear, especially in slow-motion, making it ideal for a faceless Short. It also bridges 'amazing animal facts' with 'fun science facts' physics curiosity without repeating any recent publish signal."
+    },
+    "short_script": {
+      "title": "How Archerfish Compensate Refraction to Shoot Aerial Prey",
+      "estimated_word_count": 86,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Archerfish shoots water, hitting aerial prey.",
+          "visual_suggestion": "frame one archerfish shooting water jet at insect"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Viewer sees archerfish hit target first shot.",
+          "visual_suggestion": "Replay of archerfish hitting target on first shot"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Archerfish accurately shoot down prey perched above the surface by compensating for refraction of light through the water boundary; this is partially due to good eyesight and their ability to compensate at the air-water interface when aiming.",
+          "visual_suggestion": "Archerfish aiming at prey above surface while compensating for air-water refraction"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "The target's apparent position is distorted by the water boundary, so the fish must aim where the target actually is, not where it appears; adult fish almost always hit the target on the very first shot.",
+          "visual_suggestion": "Target position distortion and first-shot hit by archerfish"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
