@@ -2572,5 +2572,51 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-24T12:51:38.462572+00:00",
+    "topic": {
+      "chosen_topic": "Crocodile death roll mechanism",
+      "suggested_title": "The Death Roll: How Crocodiles Tear Prey Apart in Seconds #Shorts",
+      "unique_angle": "Highlights the biomechanical precision of the death roll: a crocodile's interlocking tooth grip combined with rapid axial rotation (up to 2,000\u00b0 per second) generates the torque to tear flesh, a behavior that is both visually arresting and rarely compressed into short-form formats, making it ideal for audiences fascinated by animal superpowers.",
+      "format": "short",
+      "source_subject": "Crocodile",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The channel's recent analytics and trending data (6 public title examples and 30+ recent picks) demonstrate a strong US audience appetite for dramatic, observable animal mechanisms such as the ostrich kick, Secretarybird stomp, and pufferfish inflation. The crocodile death roll aligns with this pattern as a specific, visually striking action with abundant stock video availability from nature documentaries and wildlife cam footage, yet it has not been featured in the channel's recent output, ensuring freshness. Its focus on rotational predatory force provides a unique angle distinct from the already-covered predator actions while satisfying the 'wildlife action with stock video' requirement."
+    },
+    "short_script": {
+      "title": "Crocodile Death Roll: How They Tear Prey in Seconds",
+      "estimated_word_count": 70,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "One bite. One grip. No escape.",
+          "visual_suggestion": "Crocodile snapping jaws onto struggling prey in close-up"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Jaws lock, teeth interlock, prey can't break free.",
+          "visual_suggestion": "Slow-motion replay shows locked jaws and interlocked teeth"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Crocodiles clamp their jaws shut, using razor\u2011sharp teeth and massive jaw muscles to seize and hold prey firmly. The grip is so strong that struggling prey cannot escape.",
+          "visual_suggestion": "Close-up of crocodile jaws clamped on prey, teeth fully visible"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "Their bite force is the strongest in the animal kingdom, enough to crush bone.",
+          "visual_suggestion": "Wide shot of crocodile with massive bite force, jaws closed"
+        },
+        {
+          "label": "Fact 3",
+          "narration": "Because teeth stay visible when the mouth is closed, viewers see the full lock.",
+          "visual_suggestion": "Close-up of closed crocodile mouth showing lower jaw outside upper"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

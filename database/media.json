@@ -2840,5 +2840,57 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-24T12:52:30.671492+00:00",
+    "topic": {
+      "chosen_topic": "Crocodile death roll mechanism",
+      "suggested_title": "The Death Roll: How Crocodiles Tear Prey Apart in Seconds #Shorts",
+      "unique_angle": "Highlights the biomechanical precision of the death roll: a crocodile's interlocking tooth grip combined with rapid axial rotation (up to 2,000\u00b0 per second) generates the torque to tear flesh, a behavior that is both visually arresting and rarely compressed into short-form formats, making it ideal for audiences fascinated by animal superpowers.",
+      "format": "short",
+      "source_subject": "Crocodile",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The channel's recent analytics and trending data (6 public title examples and 30+ recent picks) demonstrate a strong US audience appetite for dramatic, observable animal mechanisms such as the ostrich kick, Secretarybird stomp, and pufferfish inflation. The crocodile death roll aligns with this pattern as a specific, visually striking action with abundant stock video availability from nature documentaries and wildlife cam footage, yet it has not been featured in the channel's recent output, ensuring freshness. Its focus on rotational predatory force provides a unique angle distinct from the already-covered predator actions while satisfying the 'wildlife action with stock video' requirement."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Crocodile snapping jaws onto struggling prey"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Crocodile snapping jaws onto struggling prey",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "crocodile water jaws Close up of"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "crocodile water jaws Wide shot of"
+      },
+      {
+        "section": 5,
+        "label": "Fact 3",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_05.mp4",
+        "query": "crocodile water jaws Close up of"
+      }
+    ],
+    "long_media": []
   }
 ]
