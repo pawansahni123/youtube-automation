@@ -5388,5 +5388,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "The mantis shrimp's ultra\u2011fast, high\u2011impact strike is visually dramatic and scientifically fascinating, fitting the 'amazing animal facts' niche. Recent trending videos show audience appetite for extreme animal abilities (e.g., pistol shrimp, ostrich kick). This topic offers fresh content not yet covered, clear footage of the strike, and an educational angle on physics and biology, promising high viewer engagement and velocity."
     }
+  },
+  {
+    "timestamp": "2026-12-24T09:21:07.396873+00:00",
+    "candidates_considered": [
+      {
+        "title": "Muluka Muluka Fluke - Part 1",
+        "channel": "Vadai Reels",
+        "video_id": "-QeFSCLIez8",
+        "views": 968753,
+        "hours_since_published": 15.9,
+        "velocity_score": 60974.8,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "\ud83e\udd23Box Jelly fish Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "lXpc3RQOUgs",
+        "views": 451743,
+        "hours_since_published": 30.2,
+        "velocity_score": 14956.17,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0939\u0928\u0940 \u092c\u0948\u091c\u0930 \u0915\u094b \u0915\u0948\u0926 \u0915\u0930\u0928\u093e \u0928\u093e\u092e\u0941\u092e\u0915\u093f\u0928 \u0925\u093e! \ud83d\ude31 #shorts",
+        "channel": "Shivom Facts",
+        "video_id": "g_pv1VUWdOM",
+        "views": 326557,
+        "hours_since_published": 43.0,
+        "velocity_score": 7601.12,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0c24\u0c28 \u0c1c\u0c4b\u0c21\u0c40 \u0c15\u0c4b\u0c38\u0c02 \u0c2c\u0c2f\u0c32\u0c41\u0c26\u0c47\u0c30\u0c3f\u0c28 \u0c2a\u0c3e\u0c02\u0c17\u0c4b\u0c32\u0c3f\u0c28\u0c4d\u200c\u0c15\u0c41 \u0c0e\u0c26\u0c41\u0c30\u0c48\u0c28 \u0c2a\u0c4d\u0c30\u0c2e\u0c3e\u0c26\u0c3e\u0c32\u0c41! | Wildlife Story Telugu #telugufacts #telugu",
+        "channel": "CIVA THOUGHTS",
+        "video_id": "5X2VxruuHXk",
+        "views": 122534,
+        "hours_since_published": 21.7,
+        "velocity_score": 5644.27,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Vettukili Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "-AutkkokClo",
+        "views": 99772,
+        "hours_since_published": 21.1,
+        "velocity_score": 4728.21,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0c38\u0c3f\u0c02\u0c39\u0c02 \u0c15\u0c42\u0c21\u0c3e \u0c38\u0c41\u0c32\u0c2d\u0c02\u0c17\u0c3e \u0c35\u0c47\u0c1f\u0c3e\u0c21\u0c32\u0c47\u0c28\u0c3f \u0c35\u0c3f\u0c02\u0c24 \u0c1c\u0c02\u0c24\u0c41\u0c35\u0c41! \ud83d\ude31 | \u0c2a\u0c3e\u0c02\u0c17\u0c4b\u0c32\u0c3f\u0c28\u0c4d \u0c30\u0c39\u0c38\u0c4d\u0c2f\u0c02",
+        "channel": "\u0c24\u0c46\u0c32\u0c41\u0c38\u0c3e? Telugu",
+        "video_id": "UjmCkDjCJ_c",
+        "views": 80994,
+        "hours_since_published": 21.7,
+        "velocity_score": 3730.58,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Pierce Brosnan\u2019s Secret Act of Kindness\u2764\ufe0f #PierceBrosnan #Kindness #InspiringStory #Humanity #Shorts",
+        "channel": "The Untold Story",
+        "video_id": "rMC26Nnf9OI",
+        "views": 42585,
+        "hours_since_published": 15.2,
+        "velocity_score": 2798.32,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "Ultimate Funniest Animal Moments #shorts #funny #funnyanimals #funnymoments",
+        "channel": "FunnyBeast Laf",
+        "video_id": "oCAy05qo-Os",
+        "views": 96993,
+        "hours_since_published": 38.9,
+        "velocity_score": 2495.41,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Aardvark using chisel-like claws to dig into termite mounds",
+      "suggested_title": "Aardvark's Chisel Claws: How It Digs Into Termite Mounds #Shorts",
+      "unique_angle": "This one observable action shows an aardvark using spiny, nail-like claws like chisels to break into termite mounds, not its teeth.",
+      "format": "short",
+      "source_subject": "Aardvark",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual digging behavior is not in recent picks, has clear stock footage potential, and fits the amazing animal facts niche."
+    }
   }
 ]

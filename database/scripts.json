@@ -2531,5 +2531,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-24T09:26:54.445439+00:00",
+    "topic": {
+      "chosen_topic": "Aardvark using chisel-like claws to dig into termite mounds",
+      "suggested_title": "Aardvark's Chisel Claws: How It Digs Into Termite Mounds #Shorts",
+      "unique_angle": "This one observable action shows an aardvark using spiny, nail-like claws like chisels to break into termite mounds, not its teeth.",
+      "format": "short",
+      "source_subject": "Aardvark",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual digging behavior is not in recent picks, has clear stock footage potential, and fits the amazing animal facts niche."
+    },
+    "short_script": {
+      "title": "Aardvark Chisel Claws Crack Termite Mounds #Shorts",
+      "estimated_word_count": 65,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "These claws crack termite mounds.",
+          "visual_suggestion": "Aardvark digging into termite mound with front claws"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Watch the shovel-like nails break the crust.",
+          "visual_suggestion": "Close-up replay of the aardvark's front nails opening the mound crust"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Each front toe carries a large, flattened, shovel-like nail. The aardvark uses powerful front legs to dig into ant or termite concentrations, and those nails get through the mound's extremely hard crust quickly.",
+          "visual_suggestion": "Aardvark front feet pressing into the hard termite mound"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "While digging, it seals its nostrils against dust. After the breach, a long, sticky tongue takes up the insects inside.",
+          "visual_suggestion": "Aardvark digging with nostrils closed, then reaching inside the mound"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

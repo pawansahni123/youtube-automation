@@ -2795,5 +2795,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-24T09:31:56.144528+00:00",
+    "topic": {
+      "chosen_topic": "Aardvark using chisel-like claws to dig into termite mounds",
+      "suggested_title": "Aardvark's Chisel Claws: How It Digs Into Termite Mounds #Shorts",
+      "unique_angle": "This one observable action shows an aardvark using spiny, nail-like claws like chisels to break into termite mounds, not its teeth.",
+      "format": "short",
+      "source_subject": "Aardvark",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual digging behavior is not in recent picks, has clear stock footage potential, and fits the amazing animal facts niche."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Aardvark digging into termite mound with"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Aardvark digging into termite mound with",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "aardvark termite mound claw front feet pressing"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "aardvark termite mound claw digging with nostrils"
+      }
+    ],
+    "long_media": []
   }
 ]

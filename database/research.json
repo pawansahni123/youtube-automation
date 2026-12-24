@@ -3270,5 +3270,70 @@
         "url": "https://en.wikipedia.org/wiki/Mantis_shrimp"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-24T09:24:27.359973+00:00",
+    "topic": {
+      "chosen_topic": "Aardvark using chisel-like claws to dig into termite mounds",
+      "suggested_title": "Aardvark's Chisel Claws: How It Digs Into Termite Mounds #Shorts",
+      "unique_angle": "This one observable action shows an aardvark using spiny, nail-like claws like chisels to break into termite mounds, not its teeth.",
+      "format": "short",
+      "source_subject": "Aardvark",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual digging behavior is not in recent picks, has clear stock footage potential, and fits the amazing animal facts niche."
+    },
+    "research": {
+      "core_fact": "An aardvark uses the large, flattened, shovel-like nails on its front feet to break through the hard crust of a termite mound.",
+      "source_excerpt": "Its claws enable it to dig through the extremely hard crust of a termite or ant mound quickly.",
+      "long_plan": null,
+      "hook_ideas": [
+        "These claws crack termite mounds like chisels.",
+        "Watch these shovel-like nails tear open a termite mound.",
+        "An aardvark doesn't bite through mounds\u2014it digs."
+      ],
+      "key_facts": [
+        {
+          "fact": "Each front toe bears a large, robust nail that is somewhat flattened and shovel-like.",
+          "why_it_matters": "It gives viewers a concrete visual feature to look for in the footage."
+        },
+        {
+          "fact": "The aardvark digs into ant or termite concentrations with its powerful front legs.",
+          "why_it_matters": "It explains the action shown on screen without adding unsupported detail."
+        },
+        {
+          "fact": "Its claws let it dig through the extremely hard crust of a termite or ant mound quickly.",
+          "why_it_matters": "It directly connects the visible digging to the mound's tough surface."
+        },
+        {
+          "fact": "The aardvark seals its nostrils to avoid inhaling dust while digging.",
+          "why_it_matters": "It is a small, surprising detail that rewards close viewing."
+        },
+        {
+          "fact": "After breaking in, the aardvark uses a long, sticky tongue to take up insects.",
+          "why_it_matters": "It completes the cause-and-effect chain: claws open, tongue collects."
+        }
+      ],
+      "supporting_points": [
+        "The front feet have four toes, and each toe carries one of these large, robust nails.",
+        "The nails appear intermediate between a claw and a hoof, which matches the chisel-like digging action.",
+        "The aardvark keeps its long ears upright while digging, listening for predators.",
+        "It digs V-shaped trenches with its forefeet and sniffs them to explore its surroundings.",
+        "Dust avoidance is part of the digging behavior: the aardvark seals its nostrils.",
+        "The payoff is visible after the breach: the long tongue licks up termites or ants."
+      ],
+      "suggested_structure": [
+        "Hook: Show the claws striking the hard mound and ask how it breaks through.",
+        "Payoff: Show the mound crust opening and the aardvark reaching inside.",
+        "Explanation: Point out the flattened, shovel-like nails and powerful front legs doing the work.",
+        "Detail: Note that the nostrils seal against dust and the ears stay up for predators.",
+        "Close: Connect the breach to the long sticky tongue collecting insects."
+      ],
+      "cta_suggestion": "If you want more animal anatomy caught on camera, subscribe and watch the next Short.",
+      "reference": {
+        "title": "Aardvark",
+        "url": "https://en.wikipedia.org/wiki/Aardvark"
+      }
+    }
   }
 ]
