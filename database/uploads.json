@@ -2820,5 +2820,16 @@
     "unique_angle": "Highlights the fish's real-time calculation of Snell's Law, adjusting water jet velocity and angle based on air-water light density to capture flying insects.",
     "video_sha256": "ca774aeb6519a9f1ffb8f255b2f57e46acee4eafdbad87770601cb84e4789aaf",
     "script_timestamp": "2026-12-24T19:22:50.888456+00:00"
+  },
+  {
+    "timestamp": "2026-12-24T20:19:31.304463+00:00",
+    "video_id": "uVT0A0GjXNs",
+    "video_url": "https://www.youtube.com/watch?v=uVT0A0GjXNs",
+    "format": "short",
+    "title": "Why Lions Can't Crack a Pangolin #Shorts",
+    "topic": "Pangolins rolling into an impenetrable ball with razor-sharp keratin scales that resist adult lion bites",
+    "unique_angle": "Lions possess a bite force exceeding 650 PSI, yet a curled pangolin uses interlocking keratin plates and razor-sharp scale edges that actively lacerate a predator's mouth, forcing apex predators to abandon the kill out of pure exhaustion.",
+    "video_sha256": "9ab86168fbc216ef5f348ad7648fea73e39fb2031364246dc416e1985ea1d3fd",
+    "script_timestamp": "2026-12-24T20:09:51.959271+00:00"
   }
 ]

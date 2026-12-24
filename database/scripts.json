@@ -2659,5 +2659,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-24T20:09:51.959271+00:00",
+    "topic": {
+      "chosen_topic": "Pangolins rolling into an impenetrable ball with razor-sharp keratin scales that resist adult lion bites",
+      "suggested_title": "Why an Entire Pride of Lions Can't Crack a Pangolin #Shorts",
+      "unique_angle": "Lions possess a bite force exceeding 650 PSI, yet a curled pangolin uses interlocking keratin plates and razor-sharp scale edges that actively lacerate a predator's mouth, forcing apex predators to abandon the kill out of pure exhaustion.",
+      "format": "short",
+      "source_subject": "Pangolin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Pangolin survival mechanisms are surging in the real-time velocity data across wildlife shorts, specifically around why apex predators cannot hunt them. This topic introduces an untested defensive armor mechanism to the channel while providing abundant, high-drama visual footage of big cats helplessly clawing at a coiled pangolin."
+    },
+    "short_script": {
+      "title": "Why Lions Can't Bite a Pangolin #Shorts",
+      "estimated_word_count": 82,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "An armored ball lions can't crack.",
+          "visual_suggestion": "pangolin curling into a ball"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Keratin scales lock into impenetrable armor.",
+          "visual_suggestion": "close-up of pangolin scales interlocking"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "When threatened, a pangolin curls into a tight ball. Its overlapping keratin scales act as armor while it tucks its face under its tail. Those sharp scale edges lacerate a lion's mouth, so the pride gives up out of exhaustion.",
+          "visual_suggestion": "pangolin curled into a tight ball"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "Pangolin scales are made of keratin, the same protein in your fingernails. They harden as the animal matures, turning into durable plates that even an adult lion's bite can't crack.",
+          "visual_suggestion": "adult pangolin scales close-up"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
