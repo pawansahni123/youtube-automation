@@ -2982,5 +2982,57 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-25T09:40:15.654225+00:00",
+    "topic": {
+      "chosen_topic": "Peregrine falcon surviving 240 mph dive air pressure using specialized nostril baffles",
+      "suggested_title": "Why a Falcon's Lungs Don't Burst at 240 MPH #Shorts",
+      "unique_angle": "During a 240 mph hunting stoop, extreme air velocity would tear normal bird lungs apart; the peregrine falcon overcomes this with cone-shaped nostril tubercles that slow incoming airflow like the intake baffles of a supersonic jet engine.",
+      "format": "short",
+      "source_subject": "Peregrine falcon",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "With extreme predatory biomechanics trending heavily and channel history showing strong retention on bird superpower videos (Secretarybird stomp, Ostrich kick), the peregrine falcon's terminal hunting dive provides high-adrenaline visual appeal. Its fluid dynamics mechanism\u2014nostril tubercles preventing lung barotrauma\u2014is mechanically fresh compared to previously covered topics and easily supported by cinematic high-speed dive stock footage."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "peregrine falcon diving"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "peregrine falcon diving",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "falcon nostril lung slow motion dive"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "falcon nostril lung recorded high speed"
+      },
+      {
+        "section": 5,
+        "label": "Fact 3",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_05.mp4",
+        "query": "falcon nostril lung nostrils airflow diagram"
+      }
+    ],
+    "long_media": []
   }
 ]

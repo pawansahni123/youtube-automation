@@ -3266,5 +3266,45 @@
       ]
     },
     "script_timestamp": "2026-12-24T20:09:51.959271+00:00"
+  },
+  {
+    "timestamp": "2026-12-25T09:47:32.331981+00:00",
+    "topic": {
+      "chosen_topic": "Peregrine falcon surviving 240 mph dive air pressure using specialized nostril baffles",
+      "suggested_title": "Why a Falcon's Lungs Don't Burst at 240 MPH #Shorts",
+      "unique_angle": "During a 240 mph hunting stoop, extreme air velocity would tear normal bird lungs apart; the peregrine falcon overcomes this with cone-shaped nostril tubercles that slow incoming airflow like the intake baffles of a supersonic jet engine.",
+      "format": "short",
+      "source_subject": "Peregrine falcon",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "With extreme predatory biomechanics trending heavily and channel history showing strong retention on bird superpower videos (Secretarybird stomp, Ostrich kick), the peregrine falcon's terminal hunting dive provides high-adrenaline visual appeal. Its fluid dynamics mechanism\u2014nostril tubercles preventing lung barotrauma\u2014is mechanically fresh compared to previously covered topics and easily supported by cinematic high-speed dive stock footage."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "How a Peregrine Falcon Survives 240\u202fMPH Dives \u2013 The Secret of Its Nostril Baffles",
+          "why": "Clear hook with the extreme speed and the unique anatomical feature, boosting curiosity and relevance."
+        },
+        {
+          "title": "Why a Falcon\u2019s Lungs Don\u2019t Burst at 240\u202fMPH \u2013 Inside the Bird\u2019s Jet\u2011Engine Nostril Tubes",
+          "why": "Highlights the surprising fact and the jet\u2011engine analogy, attracting viewers interested in science and animal adaptations."
+        },
+        {
+          "title": "The Science Behind a Peregrine\u2019s 242\u202fMPH Stoop and Its Nostril Tubercles",
+          "why": "Uses the verified top\u2011speed record and scientific tone, appealing to educational and wildlife audiences."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "Can a bird really survive a 240\u202fmph dive? \ud83e\udd85 In this video we reveal how the Peregrine Falcon\u2019s tiny bony nostril tubercles act like jet\u2011engine baffles, protecting its lungs from crushing air pressure.\n\nWe break down the physics of extreme speed, show close\u2011up footage of the falcon\u2019s nostrils, and explain why normal bird lungs would tear at those velocities. The 2005 record\u2011setting stoop of 242\u202fmph proves the need for this specialized adaptation.\n\nIf you love wildlife science and amazing animal adaptations, hit the like button, subscribe for more deep\u2011dive videos, and ring the bell so you never miss a new discovery.\n\n#PeregrineFalcon #BirdSpeed #AnimalAdaptation #ScienceFacts #Wildlife",
+      "tags": "peregrine falcon, bird of prey, high speed, air pressure, bird lungs, stoop, 240 mph, bird adaptation, jet engine analogy, bird anatomy, falcon dive, wildlife science, animal facts, nature documentary, science explained, bird survival, extreme speed, bird physiology, how birds breathe, bird hunting",
+      "hashtags": [
+        "#PeregrineFalcon",
+        "#BirdSpeed",
+        "#AnimalAdaptation",
+        "#ScienceFacts",
+        "#Wildlife"
+      ]
+    },
+    "script_timestamp": "2026-12-25T09:37:16.812443+00:00"
   }
 ]

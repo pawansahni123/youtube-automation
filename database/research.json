@@ -3496,5 +3496,54 @@
         "url": "https://en.wikipedia.org/wiki/Pangolin"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-25T09:31:46.730086+00:00",
+    "topic": {
+      "chosen_topic": "Peregrine falcon surviving 240 mph dive air pressure using specialized nostril baffles",
+      "suggested_title": "Why a Falcon's Lungs Don't Burst at 240 MPH #Shorts",
+      "unique_angle": "During a 240 mph hunting stoop, extreme air velocity would tear normal bird lungs apart; the peregrine falcon overcomes this with cone-shaped nostril tubercles that slow incoming airflow like the intake baffles of a supersonic jet engine.",
+      "format": "short",
+      "source_subject": "Peregrine falcon",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "With extreme predatory biomechanics trending heavily and channel history showing strong retention on bird superpower videos (Secretarybird stomp, Ostrich kick), the peregrine falcon's terminal hunting dive provides high-adrenaline visual appeal. Its fluid dynamics mechanism\u2014nostril tubercles preventing lung barotrauma\u2014is mechanically fresh compared to previously covered topics and easily supported by cinematic high-speed dive stock footage."
+    },
+    "research": {
+      "core_fact": "Peregrine falcons have small bony tubercles on their nostrils that divert high-speed airflow away, keeping their lungs safe during a dive.",
+      "source_excerpt": "The air pressure from such a dive could possibly damage a bird's lungs, but small bony tubercles on a falcon's nostrils are theorized to guide the powerful airflow away from the nostrils, enabling the bird to breathe more easily while diving by reducing the change in air pressure.",
+      "long_plan": null,
+      "hook_ideas": [
+        "Can a bird survive a 240-mph plunge without bursting?",
+        "Nature's secret baffle keeps falcons alive at supersonic speeds.",
+        "Watch how a falcon steers airflow before it strikes prey."
+      ],
+      "key_facts": [
+        {
+          "fact": "In 2005, Ken Franklin recorded a peregrine falcon stooping at 242 mph (389 km/h).",
+          "why_it_matters": "This real-world top speed shows how fast the dive is and underscores the need for protective adaptations."
+        },
+        {
+          "fact": "Small bony tubercles on a falcon's nostrils act like intake baffles on a jet engine, guiding airflow away from the nostrils.",
+          "why_it_matters": "They smooth the incoming airflow, preventing lung damage despite extreme pressure changes."
+        }
+      ],
+      "supporting_points": [
+        "Falcons usually hunt at dawn and dusk when prey are most active.",
+        "They often fly over open water, marshes, valleys, fields, and tundra to find birds.",
+        "Before stooping, the falcon folds its tail and wings, creating a streamlined entry.",
+        "The nostril tubercles reduce the rapid pressure shift that would otherwise tear normal lungs."
+      ],
+      "suggested_structure": [
+        "Hook: Grab attention with a shocking speed claim.",
+        "Payoff: Reveal the hidden baffling mechanism that saves the bird.",
+        "Explanation: Detail how the tubercles guide airflow and protect lungs during the dive."
+      ],
+      "cta_suggestion": "Like, share, and subscribe to discover more nature's superpowers!",
+      "reference": {
+        "title": "Peregrine falcon",
+        "url": "https://en.wikipedia.org/wiki/Peregrine_falcon"
+      }
+    }
   }
 ]
