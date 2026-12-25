@@ -5997,5 +5997,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Recent short\u2011form videos showing extraordinary animal mechanisms (e.g., honey badger snake\u2011bite coma, mantis shrimp punch) demonstrate strong audience appetite for concise, visually striking animal adaptations. The thorny devil\u2019s unique water\u2011drinking method is rarely covered, offers a clear observable action suitable for stock footage, and fits the high\u2011performing 'amazing animal facts' niche, making it a fresh yet compelling topic."
     }
+  },
+  {
+    "timestamp": "2026-12-25T20:06:06.738632+00:00",
+    "candidates_considered": [
+      {
+        "title": "It\u2019s fun\u2026 isn\u2019t it?!?! #animation #funny #facts #science #psychology",
+        "channel": "Mr. Smirk \ud83d\ude0f ",
+        "video_id": "hzAsJEwvlos",
+        "views": 515049,
+        "hours_since_published": 7.5,
+        "velocity_score": 68857.34,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "What\u2019s the joke?! \ud83e\udd14\ud83e\udd14\ud83e\udd14 #animation #science #funny #facts",
+        "channel": "Mr. Smirk \ud83d\ude0f ",
+        "video_id": "gLZEXqYCA9c",
+        "views": 1212621,
+        "hours_since_published": 33.7,
+        "velocity_score": 35944.36,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "Get the SpongeBob reference ?! \ud83e\uddfd #animation #science #funny #facts #burger",
+        "channel": "Mr. Smirk \ud83d\ude0f ",
+        "video_id": "yZ8s9bVcWtI",
+        "views": 1004382,
+        "hours_since_published": 47.5,
+        "velocity_score": 21153.57,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "#funny #humanbody #science #hindishorts #sciencefacts #youtubeshorts #hindiscience #facts #educatio",
+        "channel": "@Vikky1Anokhi Kahaniyan ",
+        "video_id": "NZRRgvC_Rz4",
+        "views": 347261,
+        "hours_since_published": 19.5,
+        "velocity_score": 17824.81,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "15 \u0c0f\u0c33\u0c4d\u0c32 \u0c24\u0c30\u0c4d\u0c35\u0c3e\u0c24 \u0c0e\u0c32\u0c3e \u0c15\u0c32\u0c3f\u0c36\u0c3e\u0c2f\u0c3f? | Hoolock Gibbon | \u0c12\u0c15 \u0c05\u0c26\u0c4d\u0c2d\u0c41\u0c24\u0c2e\u0c48\u0c28 Wildlife Story #telugu  #telugufacts",
+        "channel": "CIVA THOUGHTS",
+        "video_id": "qwxNeY2t-LY",
+        "views": 414834,
+        "hours_since_published": 32.5,
+        "velocity_score": 12770.1,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "#Horse Funny Facts Part2 in Tamil|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "atX1iaiUqvg",
+        "views": 118473,
+        "hours_since_published": 9.4,
+        "velocity_score": 12613.87,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "THE ALLIGATOR THAT BECAME A PET #shorts",
+        "channel": "Inside_view.01",
+        "video_id": "Gemz7aekFpw",
+        "views": 430401,
+        "hours_since_published": 41.3,
+        "velocity_score": 10418.3,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The World's Most Incredible Mountain Climber || Spiderman of mountains || #shorts #alpineibex",
+        "channel": "Detail facts tv",
+        "video_id": "J-aUIB_3Mkg",
+        "views": 188787,
+        "hours_since_published": 27.3,
+        "velocity_score": 6921.53,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Ostrich's lethal kick",
+      "suggested_title": "Ostrich's Dual-Leg Kick: The Speed Behind a Fatal Strike #Shorts",
+      "unique_angle": "A single two-footed ostrich kick combines extreme speed and power, creating a fatal strike against a predator.",
+      "format": "short",
+      "source_subject": "Ostrich",
+      "related_short_title": "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual animal action is absent from the recent picks and is supported by the public trend signal for an ostrich's lethal kick."
+    }
   }
 ]

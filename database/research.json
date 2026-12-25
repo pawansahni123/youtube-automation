@@ -3662,5 +3662,64 @@
         "url": "https://en.wikipedia.org/wiki/Thorny_devil"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-25T20:11:43.064447+00:00",
+    "topic": {
+      "chosen_topic": "Ostrich's lethal kick",
+      "suggested_title": "Ostrich's Dual-Leg Kick: The Speed Behind a Fatal Strike #Shorts",
+      "unique_angle": "A single two-footed ostrich kick combines extreme speed and power, creating a fatal strike against a predator.",
+      "format": "short",
+      "source_subject": "Ostrich",
+      "related_short_title": "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual animal action is absent from the recent picks and is supported by the public trend signal for an ostrich's lethal kick."
+    },
+    "research": {
+      "core_fact": "Ostriches can run at 70 km/h (43 mph).",
+      "source_excerpt": "With the ability to run at 70 km/h (43 mph), they are the fastest birds on land.",
+      "long_plan": {
+        "angle": "How fast can an ostrich run, and why is running its main mode on land?",
+        "footage_queries": [
+          "ostrich running",
+          "ostrich sprinting",
+          "ostrich running across savanna"
+        ]
+      },
+      "hook_ideas": [
+        "This ostrich can run at 70 km/h\u2014watch how fast it moves.",
+        "The fastest bird on land? It\u2019s an ostrich\u2014and you can see it sprint.",
+        "No flight, all speed: this ostrich runs at 70 km/h."
+      ],
+      "key_facts": [
+        {
+          "fact": "Ostriches can run at 70 km/h (43 mph), making them the fastest birds on land.",
+          "why_it_matters": "It gives viewers a concrete speed benchmark and shows running as the key behavior."
+        },
+        {
+          "fact": "Ostriches are flightless, so their land movement is by running rather than flight.",
+          "why_it_matters": "It explains why the observable speed is seen as running, not flying."
+        },
+        {
+          "fact": "Ostriches naturally occur in Africa in open arid and semi-arid habitats such as savannas and the Sahel.",
+          "why_it_matters": "It places the speed in a real environment where running can be observed."
+        }
+      ],
+      "supporting_points": [
+        "The reference says ostriches are the fastest birds on land when they run at 70 km/h (43 mph).",
+        "Because they are flightless, running is the behavior that shows their speed on land.",
+        "They live in open habitats like savannas and the Sahel, where running across the ground is visible."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Follow for more fast animal facts.",
+      "reference": {
+        "title": "Ostrich",
+        "url": "https://en.wikipedia.org/wiki/Ostrich"
+      }
+    }
   }
 ]

@@ -3117,5 +3117,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-25T20:16:08.523293+00:00",
+    "topic": {
+      "chosen_topic": "Ostrich's lethal kick",
+      "suggested_title": "Ostrich's Dual-Leg Kick: The Speed Behind a Fatal Strike #Shorts",
+      "unique_angle": "A single two-footed ostrich kick combines extreme speed and power, creating a fatal strike against a predator.",
+      "format": "short",
+      "source_subject": "Ostrich",
+      "related_short_title": "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual animal action is absent from the recent picks and is supported by the public trend signal for an ostrich's lethal kick."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "ostrich running fast across savanna"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "ostrich running fast across savanna",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "ostrich kick leg sprinting on open"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "ostrich kick leg close up of"
+      }
+    ],
+    "long_media": []
   }
 ]

@@ -2823,5 +2823,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-25T20:15:34.315940+00:00",
+    "topic": {
+      "chosen_topic": "Ostrich's lethal kick",
+      "suggested_title": "Ostrich's Dual-Leg Kick: The Speed Behind a Fatal Strike #Shorts",
+      "unique_angle": "A single two-footed ostrich kick combines extreme speed and power, creating a fatal strike against a predator.",
+      "format": "short",
+      "source_subject": "Ostrich",
+      "related_short_title": "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual animal action is absent from the recent picks and is supported by the public trend signal for an ostrich's lethal kick."
+    },
+    "short_script": {
+      "title": "Ostrich's Deadly Two\u2011Leg Kick: Speed at 70 km/h",
+      "estimated_word_count": 65,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Ostrich sprint at 70 km/h!",
+          "visual_suggestion": "ostrich running fast across savanna"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Close\u2011up shows powerful two\u2011footed kick delivering lethal force.",
+          "visual_suggestion": "slow\u2011motion close\u2011up of ostrich kicking with powerful legs"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Ostriches can sprint up to 70 km/h 43 mph, making them the fastest bird on land; because they cannot fly, this speed is their primary way to escape predators across the open African savannas and Sahel.",
+          "visual_suggestion": "ostrich sprinting on open plain"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "Being flightless, they rely on powerful two\u2011footed kicks for defense, which can be lethal to predators.",
+          "visual_suggestion": "close-up of ostrich delivering powerful kick"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

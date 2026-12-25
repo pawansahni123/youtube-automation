@@ -3425,5 +3425,65 @@
       ]
     },
     "script_timestamp": "2026-12-25T19:10:13.477943+00:00"
+  },
+  {
+    "timestamp": "2026-12-25T20:17:53.187333+00:00",
+    "topic": {
+      "chosen_topic": "Ostrich's lethal kick",
+      "suggested_title": "Ostrich's Dual-Leg Kick: The Speed Behind a Fatal Strike #Shorts",
+      "unique_angle": "A single two-footed ostrich kick combines extreme speed and power, creating a fatal strike against a predator.",
+      "format": "short",
+      "source_subject": "Ostrich",
+      "related_short_title": "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual animal action is absent from the recent picks and is supported by the public trend signal for an ostrich's lethal kick."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "Ostrich's Deadly Two-Leg Kick: 70 km/h Sprint, Fatal Strike",
+          "why": "Keeps the working title's core keywords while clarifying that 70 km/h is the sprint speed, not the kick speed; numbers and power words ('deadly', 'fatal strike') boost CTR while staying accurate."
+        },
+        {
+          "title": "One Two-Footed Kick, One Fatal Strike: How the Ostrich Fights at 70 km/h",
+          "why": "Front-loads the unique angle - a single two-footed kick combining speed and power into a fatal strike against a predator - with a curiosity-driven how frame that matches the video's defense narrative."
+        },
+        {
+          "title": "Fastest Bird on Land With a Kick That Can Kill - Ostrich at 70 km/h (43 mph)",
+          "why": "Pairs the record fact US viewers search for ('fastest bird on land', mph conversion) with the predator-defense hook; 'can kill' hedges exactly as the narration does, avoiding overclaiming."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "Sprinting at up to 70 km/h (43 mph), the ostrich is the fastest bird on land - but speed isn't its only weapon. This close-up breaks down the ostrich's powerful two-footed kick: one strike that combines extreme speed and raw power into lethal force against a predator. Flightless but far from helpless, here's how the ostrich turns running speed into a deadly defense.\n\nOstriches can't fly, so across the open savannas and the Sahel of Africa, running is their primary way to escape predators like lions and hyenas. But when escape isn't enough, their two-legged defense kicks in - literally. In this video you'll see the sprint, the stance, and the strike: how a single two-footed ostrich kick delivers a fatal blow, and why this flightless bird relies on speed and kick power to survive the African plains.\n\nIf you love wildlife speed records, animal defense tactics, and close-up animal action, hit subscribe - and tap the bell so you never miss nature's fastest, deadliest moments.\n\n#Ostrich #OstrichKick #Wildlife #FastestBirdOnLand #AnimalFacts #AfricanWildlife #Nature",
+      "tags": [
+        "ostrich",
+        "ostrich kick",
+        "ostrich deadly kick",
+        "ostrich two-footed kick",
+        "ostrich two-legged kick",
+        "ostrich running speed",
+        "ostrich sprint",
+        "ostrich 70 km/h",
+        "ostrich 43 mph",
+        "fastest bird on land",
+        "fastest land bird",
+        "flightless bird",
+        "ostrich defense",
+        "ostrich vs predator",
+        "ostrich attack",
+        "ostrich facts",
+        "african wildlife",
+        "savanna animals",
+        "animal defense mechanisms",
+        "wildlife documentary"
+      ],
+      "hashtags": [
+        "#Ostrich",
+        "#OstrichKick",
+        "#Wildlife",
+        "#AnimalFacts"
+      ]
+    },
+    "script_timestamp": "2026-12-25T20:15:34.315940+00:00"
   }
 ]
