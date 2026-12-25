@@ -3545,5 +3545,69 @@
         "url": "https://en.wikipedia.org/wiki/Peregrine_falcon"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-25T12:32:53.648325+00:00",
+    "topic": {
+      "chosen_topic": "Mantis shrimp delivering a bullet\u2011speed punch",
+      "suggested_title": "Mantis Shrimp's 3\u2011Millisecond Bullet\u2011Speed Punch \u2013 The Ocean's Fastest Fist",
+      "unique_angle": "Explore how the mantis shrimp's strike accelerates faster than a bullet, creates a cavitation bubble that shatters glass, and generates a shockwave that stuns prey in under 5 milliseconds.",
+      "format": "short",
+      "source_subject": "Mantis shrimp",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The mantis shrimp's rapid punch is an under\u2011reported, visually striking animal mechanism that fits the 'amazing animal facts' niche, has abundant stock footage, and avoids the recent trends of ostrich kicks, secretarybird stomps, pufferfish inflation, pistol shrimp sonic boom, and hippo locomotion, ensuring fresh audience interest."
+    },
+    "research": {
+      "core_fact": "A mantis shrimp strike releases a visible vapor-filled cavitation bubble in the water.",
+      "source_excerpt": "Because they strike so rapidly, they generate vapor-filled bubbles in the water between the appendage and the striking surface\u2014known as cavitation bubbles.",
+      "long_plan": {
+        "angle": "How does one mantis shrimp punch hit the prey twice?",
+        "footage_queries": [
+          "mantis shrimp club strike underwater",
+          "mantis shrimp cavitation bubble collapse",
+          "mantis shrimp shockwave stuns prey"
+        ]
+      },
+      "hook_ideas": [
+        "This shrimp punches so hard it breaks water.",
+        "Watch a shrimp punch create an underwater explosion.",
+        "One punch, two hits: the ocean's fastest strike."
+      ],
+      "key_facts": [
+        {
+          "fact": "The club strikes at 23 m/s from a standing start.",
+          "why_it_matters": "That is blindingly fast for an animal small enough to hold in your hand."
+        },
+        {
+          "fact": "The prey is hit twice: first by the claw, then by collapsing cavitation bubbles.",
+          "why_it_matters": "A single punch delivers a delayed second blow."
+        },
+        {
+          "fact": "Collapsing cavitation bubbles produce light called sonoluminescence.",
+          "why_it_matters": "The strike literally flashes underwater."
+        },
+        {
+          "fact": "The shockwave can stun or kill prey even if the strike misses.",
+          "why_it_matters": "The punch is dangerous without direct contact."
+        }
+      ],
+      "supporting_points": [
+        "The strike uses a spring-and-latch mechanism that releases energy faster than nerve signals can travel.",
+        "The shrimp cannot steer the club mid-strike and must aim before firing.",
+        "Heavily mineralized clubs generate impact forces of 1,500 newtons.",
+        "Both smashing clubs and spearing claws unfold rapidly to attack prey."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more underwater animal superpowers.",
+      "reference": {
+        "title": "Mantis shrimp",
+        "url": "https://en.wikipedia.org/wiki/Mantis_shrimp"
+      }
+    }
   }
 ]

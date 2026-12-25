@@ -3034,5 +3034,43 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-25T12:37:30.308480+00:00",
+    "topic": {
+      "chosen_topic": "Mantis shrimp delivering a bullet\u2011speed punch",
+      "suggested_title": "Mantis Shrimp's 3\u2011Millisecond Bullet\u2011Speed Punch \u2013 The Ocean's Fastest Fist",
+      "unique_angle": "Explore how the mantis shrimp's strike accelerates faster than a bullet, creates a cavitation bubble that shatters glass, and generates a shockwave that stuns prey in under 5 milliseconds.",
+      "format": "short",
+      "source_subject": "Mantis shrimp",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The mantis shrimp's rapid punch is an under\u2011reported, visually striking animal mechanism that fits the 'amazing animal facts' niche, has abundant stock footage, and avoids the recent trends of ostrich kicks, secretarybird stomps, pufferfish inflation, pistol shrimp sonic boom, and hippo locomotion, ensuring fresh audience interest."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "mantis shrimp striking water surface"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "mantis shrimp striking water surface",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "mantis shrimp crustacean coral reef mantis shrimp cavitation"
+      }
+    ],
+    "long_media": []
   }
 ]

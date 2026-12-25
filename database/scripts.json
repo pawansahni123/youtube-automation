@@ -2746,5 +2746,41 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-25T12:37:18.782280+00:00",
+    "topic": {
+      "chosen_topic": "Mantis shrimp delivering a bullet\u2011speed punch",
+      "suggested_title": "Mantis Shrimp's 3\u2011Millisecond Bullet\u2011Speed Punch \u2013 The Ocean's Fastest Fist",
+      "unique_angle": "Explore how the mantis shrimp's strike accelerates faster than a bullet, creates a cavitation bubble that shatters glass, and generates a shockwave that stuns prey in under 5 milliseconds.",
+      "format": "short",
+      "source_subject": "Mantis shrimp",
+      "related_short_title": "Pistol Shrimp's Sonic Boom: The Tiny Bubble That Stuns Prey #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The mantis shrimp's rapid punch is an under\u2011reported, visually striking animal mechanism that fits the 'amazing animal facts' niche, has abundant stock footage, and avoids the recent trends of ostrich kicks, secretarybird stomps, pufferfish inflation, pistol shrimp sonic boom, and hippo locomotion, ensuring fresh audience interest."
+    },
+    "short_script": {
+      "title": "Mantis Shrimp's Bullet\u2011Speed Punch",
+      "estimated_word_count": 70,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Shrimp punch makes the bubble",
+          "visual_suggestion": "mantis shrimp striking water surface"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Strike hits water bubble",
+          "visual_suggestion": "mantis shrimp club hitting water"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "The mantis shrimp's club accelerates faster than a nerve signal reaching 23 meters per second from a standstill. Because the strike is so rapid it generates a vapor-filled cavitation bubble between appendage and surface. When that bubble collapses it creates a secondary shockwave and a brief flash of light known as sonoluminescence stunning or killing prey even if the initial miss.",
+          "visual_suggestion": "mantis shrimp cavitation bubble collapsing"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
