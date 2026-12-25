@@ -3609,5 +3609,58 @@
         "url": "https://en.wikipedia.org/wiki/Mantis_shrimp"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-25T19:00:06.979774+00:00",
+    "topic": {
+      "chosen_topic": "Thorny devil lizard draws water from desert sand through capillary grooves in its skin and feet",
+      "suggested_title": "Thorny Devil's Amazing Water\u2011Through\u2011Feet Trick \u2013 Desert Survival Secret",
+      "unique_angle": "Reveal the microscopic capillary channels that function like tiny straws, explain the physics of capillary action that lets the lizard hydrate without moving, and highlight this as a brilliant example of evolutionary engineering in arid environments.",
+      "format": "short",
+      "source_subject": "Thorny devil",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Recent short\u2011form videos showing extraordinary animal mechanisms (e.g., honey badger snake\u2011bite coma, mantis shrimp punch) demonstrate strong audience appetite for concise, visually striking animal adaptations. The thorny devil\u2019s unique water\u2011drinking method is rarely covered, offers a clear observable action suitable for stock footage, and fits the high\u2011performing 'amazing animal facts' niche, making it a fresh yet compelling topic."
+    },
+    "research": {
+      "core_fact": "Water is drawn up through tiny capillary channels in the lizard's skin and reaches its mouth.",
+      "source_excerpt": "Capillary action also allows the thorny devil to absorb water from damp sand.",
+      "long_plan": {
+        "angle": "How does the thorny devil draw water from sand through its skin?",
+        "footage_queries": [
+          "close-up of lizard skin capillary channels",
+          "thorny devil drinking water from damp sand",
+          "macro view of water moving through reptile skin"
+        ]
+      },
+      "hook_ideas": [
+        "A lizard drinks straight from desert sand.",
+        "Tiny skin channels pull water to its mouth.",
+        "No movement needed-water flows through spikes"
+      ],
+      "key_facts": [
+        {
+          "fact": "The thorny devil absorbs water from damp sand through microscopic capillary channels in its skin.",
+          "why_it_matters": "It demonstrates a unique survival mechanism that eliminates the need to search for water."
+        }
+      ],
+      "supporting_points": [
+        "The skin's hexagonal microstructures turn any moisture into a super-hydrophilic surface, letting water spread instantly.",
+        "Water is drawn up through semi-tubular channels that run beneath the overlapping scales.",
+        "These channels converge at the mouth, where the lizard can gulp the water with a quick jaw movement.",
+        "Even a light mist or dew on its back triggers the same capillary flow, providing hydration at dawn.",
+        "The system works passively - no muscles or eyes needed - just the physics of capillary action."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more mind-blowing animal engineering secrets!",
+      "reference": {
+        "title": "Thorny devil",
+        "url": "https://en.wikipedia.org/wiki/Thorny_devil"
+      }
+    }
   }
 ]

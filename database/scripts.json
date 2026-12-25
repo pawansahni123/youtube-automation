@@ -2782,5 +2782,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-25T19:10:13.477943+00:00",
+    "topic": {
+      "chosen_topic": "Thorny devil lizard draws water from desert sand through capillary grooves in its skin and feet",
+      "suggested_title": "Thorny Devil's Amazing Water\u2011Through\u2011Feet Trick \u2013 Desert Survival Secret",
+      "unique_angle": "Reveal the microscopic capillary channels that function like tiny straws, explain the physics of capillary action that lets the lizard hydrate without moving, and highlight this as a brilliant example of evolutionary engineering in arid environments.",
+      "format": "short",
+      "source_subject": "Thorny devil",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Recent short\u2011form videos showing extraordinary animal mechanisms (e.g., honey badger snake\u2011bite coma, mantis shrimp punch) demonstrate strong audience appetite for concise, visually striking animal adaptations. The thorny devil\u2019s unique water\u2011drinking method is rarely covered, offers a clear observable action suitable for stock footage, and fits the high\u2011performing 'amazing animal facts' niche, making it a fresh yet compelling topic."
+    },
+    "short_script": {
+      "title": "Thorny Devil's Amazing Water-Through-Foot Trick \u2013 Desert Survival Secret",
+      "estimated_word_count": 72,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Thorny devil drinks from sand.",
+          "visual_suggestion": "Thorny devil drinking from sand"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Water moves through capillary channels to the mouth.",
+          "visual_suggestion": "Close-up of water moving through capillary channels to mouth"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "The thorny devil absorbs water from damp sand through microscopic capillary channels in its skin; the skin's hexagonal microstructures turn any moisture into a super-hydrophilic surface, letting water spread instantly.",
+          "visual_suggestion": "Close-up of damp sand, lizard skin, hexagonal microstructures"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "This survival mechanism removes the need to search for water; capillary action draws water up through those channels, and the water reaches the mouth, where the lizard can gulp.",
+          "visual_suggestion": "Animation of capillary action drawing water to the mouth, lizard gulping"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
