@@ -6084,5 +6084,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "This unusual animal action is absent from the recent picks and is supported by the public trend signal for an ostrich's lethal kick."
     }
+  },
+  {
+    "timestamp": "2026-12-26T09:05:36.809567+00:00",
+    "candidates_considered": [
+      {
+        "title": "It\u2019s fun\u2026 isn\u2019t it?!?! #animation #funny #facts #science #psychology",
+        "channel": "Mr. Smirk \ud83d\ude0f ",
+        "video_id": "hzAsJEwvlos",
+        "views": 843790,
+        "hours_since_published": 20.5,
+        "velocity_score": 41251.62,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "15 \u0c0f\u0c33\u0c4d\u0c32 \u0c24\u0c30\u0c4d\u0c35\u0c3e\u0c24 \u0c0e\u0c32\u0c3e \u0c15\u0c32\u0c3f\u0c36\u0c3e\u0c2f\u0c3f? | Hoolock Gibbon | \u0c12\u0c15 \u0c05\u0c26\u0c4d\u0c2d\u0c41\u0c24\u0c2e\u0c48\u0c28 Wildlife Story #telugu  #telugufacts",
+        "channel": "CIVA THOUGHTS",
+        "video_id": "qwxNeY2t-LY",
+        "views": 441326,
+        "hours_since_published": 45.5,
+        "velocity_score": 9708.12,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "#Horse Funny Facts Part2 in Tamil|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "atX1iaiUqvg",
+        "views": 188163,
+        "hours_since_published": 22.4,
+        "velocity_score": 8412.54,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The World's Most Incredible Mountain Climber || Spiderman of mountains || #shorts #alpineibex",
+        "channel": "Detail facts tv",
+        "video_id": "J-aUIB_3Mkg",
+        "views": 197384,
+        "hours_since_published": 40.3,
+        "velocity_score": 4903.95,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0c05\u0c21\u0c35\u0c3f\u0c32\u0c4b \u0c35\u0c26\u0c3f\u0c32\u0c47\u0c38\u0c3f\u0c28 \u0c38\u0c3f\u0c02\u0c39\u0c02... \u0c0f\u0c21\u0c3e\u0c26\u0c3f \u0c24\u0c30\u0c4d\u0c35\u0c3e\u0c24 \u0c2e\u0c33\u0c4d\u0c32\u0c40 \u0c15\u0c32\u0c3f\u0c38\u0c3f\u0c28\u0c2a\u0c4d\u0c2a\u0c41\u0c21\u0c41 \u0c0f\u0c02 \u0c1c\u0c30\u0c3f\u0c17\u0c3f\u0c02\u0c26\u0c3f? #telugufacts  #civathoughts",
+        "channel": "CIVA THOUGHTS",
+        "video_id": "J_aHVhql73s",
+        "views": 98600,
+        "hours_since_published": 21.2,
+        "velocity_score": 4648.87,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The Funniest Baby Elephant Moments \ud83e\udd23\ud83d\udc18 Part(6)",
+        "channel": "Pawzory",
+        "video_id": "DWNWRrK6zmY",
+        "views": 82862,
+        "hours_since_published": 21.1,
+        "velocity_score": 3921.94,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Emperor Shrimp Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "ztUSZMFObeo",
+        "views": 159820,
+        "hours_since_published": 45.6,
+        "velocity_score": 3503.71,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u092d\u093e\u0932\u0942 \u092a\u0942\u0930\u0940 Salmon \u092e\u091b\u0932\u0940 \u0915\u094d\u092f\u094b\u0902 \u0928\u0939\u0940\u0902 \u0916\u093e\u0924\u093e? \ud83d\ude33\ud83d\udc3b",
+        "channel": "story with Anil ",
+        "video_id": "1XN93A-LvlQ",
+        "views": 118296,
+        "hours_since_published": 44.7,
+        "velocity_score": 2646.01,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Praying mantis using scythe-like front legs to capture prey",
+      "suggested_title": "Praying Mantis Strikes with Scissors-Like Front Legs, Not Its Hands #Shorts",
+      "unique_angle": "The praying mantis doesn\u2019t chew its prey; it seizes it with specialized scythe-like front legs, a distinct raptorial action.",
+      "format": "short",
+      "source_subject": "Praying mantis",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "A praying mantis\u2019s raptorial front legs act like scythes to capture prey, an unusual animal action not covered in the recent picks or public title signals."
+    }
   }
 ]

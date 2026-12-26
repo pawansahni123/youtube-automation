@@ -3721,5 +3721,59 @@
         "url": "https://en.wikipedia.org/wiki/Ostrich"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-26T09:10:13.904402+00:00",
+    "topic": {
+      "chosen_topic": "Praying mantis using scythe-like front legs to capture prey",
+      "suggested_title": "Praying Mantis Strikes with Scissors-Like Front Legs, Not Its Hands #Shorts",
+      "unique_angle": "The praying mantis doesn\u2019t chew its prey; it seizes it with specialized scythe-like front legs, a distinct raptorial action.",
+      "format": "short",
+      "source_subject": "Praying mantis",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "A praying mantis\u2019s raptorial front legs act like scythes to capture prey, an unusual animal action not covered in the recent picks or public title signals."
+    },
+    "research": {
+      "core_fact": "Praying mantises catch and hold prey using two enlarged, spiked front legs called raptorial legs.",
+      "source_excerpt": "Mantises have two spiked, grasping forelegs (\"raptorial legs\") in which prey items are caught and held securely.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This insect doesn\u2019t use hands\u2014it traps dinner with built-in scythes.",
+        "Watch a praying mantis strike with scythe-like front legs, not teeth.",
+        "No chewing here\u2014just lightning-fast legs that lock prey in place."
+      ],
+      "key_facts": [
+        {
+          "fact": "All mantodeans have forelegs greatly enlarged and adapted for catching and gripping prey.",
+          "why_it_matters": "This means the \u201cpraying\u201d pose is actually a hunting stance loaded for action."
+        },
+        {
+          "fact": "The raptorial forelegs use spines, tubercles, and an apical claw to lock prey securely.",
+          "why_it_matters": "Viewers can see the serrated gear that turns a quick grab into an inescapable hold."
+        },
+        {
+          "fact": "The mantis stays stationary with forearms folded until prey enters striking range.",
+          "why_it_matters": "The stillness makes the sudden lunge look even faster on camera."
+        }
+      ],
+      "supporting_points": [
+        "The coxa and trochanter combine into a long segment that gives the foreleg its scythe-like reach.",
+        "Discoidal spines near the femur work with tooth-like tubercles along the tibia to form the grasp.",
+        "An apical claw near the tip adds a final point of contact to secure the prey.",
+        "The foreleg ends in a delicate walking tarsus, so the same limb can grip and walk.",
+        "When threatened, a mantis may strike or pinch with these same raptorial forelegs."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more close-ups of nature\u2019s built-in weapons.",
+      "reference": {
+        "title": "Mantis",
+        "url": "https://en.wikipedia.org/wiki/Mantis"
+      }
+    }
   }
 ]

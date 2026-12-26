@@ -3162,5 +3162,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-26T09:32:38.482302+00:00",
+    "topic": {
+      "chosen_topic": "Praying mantis using scythe-like front legs to capture prey",
+      "suggested_title": "Praying Mantis Strikes with Scissors-Like Front Legs, Not Its Hands #Shorts",
+      "unique_angle": "The praying mantis doesn\u2019t chew its prey; it seizes it with specialized scythe-like front legs, a distinct raptorial action.",
+      "format": "short",
+      "source_subject": "Praying mantis",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "A praying mantis\u2019s raptorial front legs act like scythes to capture prey, an unusual animal action not covered in the recent picks or public title signals."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Praying mantis forelegs catching prey"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Praying mantis forelegs catching prey",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "praying mantis cricket insect Praying mantis raptorial"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "praying mantis cricket insect Raptorial forelegs locking"
+      }
+    ],
+    "long_media": []
   }
 ]

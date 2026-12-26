@@ -2864,5 +2864,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-26T09:30:35.246159+00:00",
+    "topic": {
+      "chosen_topic": "Praying mantis using scythe-like front legs to capture prey",
+      "suggested_title": "Praying Mantis Strikes with Scissors-Like Front Legs, Not Its Hands #Shorts",
+      "unique_angle": "The praying mantis doesn\u2019t chew its prey; it seizes it with specialized scythe-like front legs, a distinct raptorial action.",
+      "format": "short",
+      "source_subject": "Praying mantis",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "A praying mantis\u2019s raptorial front legs act like scythes to capture prey, an unusual animal action not covered in the recent picks or public title signals."
+    },
+    "short_script": {
+      "title": "Praying Mantis Strikes with Scissors-Like Front Legs, Not Its Hands #Shorts",
+      "estimated_word_count": 66,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Not hands, built-in scythes.",
+          "visual_suggestion": "Praying mantis forelegs catching prey"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Scythe-like front legs seizing prey.",
+          "visual_suggestion": "Scythe-like front legs seizing prey"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Praying mantises catch and hold prey using two enlarged, spiked front legs called raptorial legs. This means the praying pose is actually a hunting stance loaded for action.",
+          "visual_suggestion": "Praying mantis raptorial legs catching prey"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "The raptorial forelegs use spines, tubercles, and an apical claw to lock prey securely. You can see the serrated gear that turns a quick grab into an inescapable hold.",
+          "visual_suggestion": "Raptorial forelegs locking prey"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
