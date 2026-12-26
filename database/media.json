@@ -3252,5 +3252,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-26T18:01:55.527096+00:00",
+    "topic": {
+      "chosen_topic": "Flying squirrel gliding between trees using a patagium membrane and mid-air steering",
+      "suggested_title": "Flying Squirrel Glides 150 Feet Between Trees Without Wings #Shorts",
+      "unique_angle": "It\u2019s not a bird or bat\u2014this rodent launches from treetops and steers a furry gliding membrane with wrist spurs and its tail, making 180\u00b0 turns to land precisely on bark, basically nature\u2019s wingsuit jumper.",
+      "format": "short",
+      "source_subject": "Flying squirrel",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending velocity data shows amazing animal facts dominate, especially wildlife-action clips. Recent uploads are saturated with insects, reptiles, and marine mechanisms, but no gliding mammal. The flying squirrel is native to the US, has abundant stock footage of actual gliding action, and offers a visually distinct mechanism not repeated in recent or public titles, making it ideal for a faceless Short."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "flying squirrel gliding between trees"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "flying squirrel gliding between trees",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "flying squirrel tree patagium membrane flying squirrel stretching"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "flying squirrel tree patagium membrane flying squirrel turning"
+      }
+    ],
+    "long_media": []
   }
 ]

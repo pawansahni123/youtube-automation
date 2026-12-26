@@ -3841,5 +3841,58 @@
         "url": "https://en.wikipedia.org/wiki/Alpheidae"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-26T17:52:57.388246+00:00",
+    "topic": {
+      "chosen_topic": "Flying squirrel gliding between trees using a patagium membrane and mid-air steering",
+      "suggested_title": "Flying Squirrel Glides 150 Feet Between Trees Without Wings #Shorts",
+      "unique_angle": "It\u2019s not a bird or bat\u2014this rodent launches from treetops and steers a furry gliding membrane with wrist spurs and its tail, making 180\u00b0 turns to land precisely on bark, basically nature\u2019s wingsuit jumper.",
+      "format": "short",
+      "source_subject": "Flying squirrel",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending velocity data shows amazing animal facts dominate, especially wildlife-action clips. Recent uploads are saturated with insects, reptiles, and marine mechanisms, but no gliding mammal. The flying squirrel is native to the US, has abundant stock footage of actual gliding action, and offers a visually distinct mechanism not repeated in recent or public titles, making it ideal for a faceless Short."
+    },
+    "research": {
+      "core_fact": "A flying squirrel stretches a furred skin membrane from its wrist to its ankle while gliding.",
+      "source_excerpt": "Despite their name, they are not in fact capable of full flight in the same way as birds or bats, but they are able to glide from one tree to another with the aid of a patagium, a furred skin membrane that stretches from wrist to ankle.",
+      "long_plan": {
+        "angle": "How does a flying squirrel steer its glide without wings?",
+        "footage_queries": [
+          "flying squirrel gliding slow motion",
+          "close up patagium membrane squirrel",
+          "tree to tree squirrel glide footage"
+        ]
+      },
+      "hook_ideas": [
+        "Watch this squirrel turn mid\u2011air like a wingsuit pro!",
+        "No wings? No problem\u2014this rodent flies!",
+        "Nature\u2019s furry glider in action!"
+      ],
+      "key_facts": [
+        {
+          "fact": "Flying squirrels can glide up to 90 metres (300 ft) in a single leap.",
+          "why_it_matters": "Shows the impressive distance they cover, highlighting their gliding ability."
+        }
+      ],
+      "supporting_points": [
+        "The patagium works like a furry parachute, expanding to catch air and contracting to steer.",
+        "Their flattened tail acts as an air brake, stabilizing the glide before landing.",
+        "Specialized wrist cartilage forms a wing tip that adjusts angle for precise control.",
+        "Longer forearm and lumbar vertebrae reduce wing loading, enabling longer glides.",
+        "They can execute 180\u00b0 turns mid\u2011air using limb movements and tail adjustments."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Like and subscribe for more amazing animal adaptations!",
+      "reference": {
+        "title": "Flying squirrel",
+        "url": "https://en.wikipedia.org/wiki/Flying_squirrel"
+      }
+    }
   }
 ]

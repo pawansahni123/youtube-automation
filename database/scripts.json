@@ -2946,5 +2946,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-26T18:01:25.252109+00:00",
+    "topic": {
+      "chosen_topic": "Flying squirrel gliding between trees using a patagium membrane and mid-air steering",
+      "suggested_title": "Flying Squirrel Glides 150 Feet Between Trees Without Wings #Shorts",
+      "unique_angle": "It\u2019s not a bird or bat\u2014this rodent launches from treetops and steers a furry gliding membrane with wrist spurs and its tail, making 180\u00b0 turns to land precisely on bark, basically nature\u2019s wingsuit jumper.",
+      "format": "short",
+      "source_subject": "Flying squirrel",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending velocity data shows amazing animal facts dominate, especially wildlife-action clips. Recent uploads are saturated with insects, reptiles, and marine mechanisms, but no gliding mammal. The flying squirrel is native to the US, has abundant stock footage of actual gliding action, and offers a visually distinct mechanism not repeated in recent or public titles, making it ideal for a faceless Short."
+    },
+    "short_script": {
+      "title": "Flying Squirrel Glides Up to 300 Feet Between Trees Without Wings #Shorts",
+      "estimated_word_count": 67,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Watch this squirrel glide between trees.",
+          "visual_suggestion": "flying squirrel gliding between trees"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Close-up shows furry membrane stretching wrist to ankle.",
+          "visual_suggestion": "close-up of flying squirrel wrist and ankle membrane"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "A flying squirrel stretches a furred skin membrane from wrist to ankle while gliding, like a furry parachute that expands to catch air and contracts to steer.",
+          "visual_suggestion": "flying squirrel stretching membrane from wrist to ankle"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "It can glide up to 90 metres in one leap, then use limb movements and its tail for 180 degree turns mid-air, landing precisely on bark.",
+          "visual_suggestion": "flying squirrel turning 180 degrees mid-air"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
