@@ -2987,5 +2987,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-26T19:01:40.794671+00:00",
+    "topic": {
+      "chosen_topic": "Chameleon's ballistic tongue strike: spring-loaded elastic recoil fires a sticky-tipped tongue up to twice its body length in a fraction of a second to snag prey mid-air",
+      "suggested_title": "Why a Chameleon's Tongue Fires Like a Crossbow \u2013 The Sticky Harpoon That Snags Prey in a Blink #Shorts",
+      "unique_angle": "Frame the tongue as a cocked crossbow, not a muscle throw: collagen sheaths around the accelerator muscle store elastic energy like a loaded spring, releasing a sticky-tipped projectile up to twice the chameleon's body length faster than prey can react, then reeling the catch back \u2014 no muscle ever 'lifts' the insect.",
+      "format": "short",
+      "source_subject": "Chameleon",
+      "related_short_title": "Secretarybird Stomps Cobras in 15 Milliseconds - Five Times Its Body Weight! #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trends and the channel's top-performing public titles both favor wildlife action with quantified speed-and-power reveals; the Secretarybird 15-millisecond stomp hit strongly, and lizard content resonated ('runs on two legs like a dinosaur'). A chameleon tongue strike is fresh \u2014 not in the recent picks or published history \u2014 and its slow-motion catch action has wide stock availability, satisfying the action-first requirement even though faster trends exist. The elastic-recoil projectile mechanism is distinct from published mantis foreleg strikes, archerfish water jets, and pistol-shrimp cavitation bubbles. related_short_title is set to the Secretarybird stomp title because it shows closely related audience interest in millisecond-fast predatory strikes with measurable power numbers."
+    },
+    "short_script": {
+      "title": "Why a Chameleon's Tongue Fires Like a Crossbow #Shorts",
+      "estimated_word_count": 69,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Watch this tongue fire.",
+          "visual_suggestion": "chameleon firing tongue at insect"
+        },
+        {
+          "label": "Payoff",
+          "narration": "In close-up, the sticky tip hits and holds.",
+          "visual_suggestion": "close-up replay of chameleon tongue tip contacting insect"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "That launch takes under a tenth of a second \u2014 as little as 0.07 seconds \u2014 and can reach twice the lizard\u2019s body length. The tongue accelerates past 41 g, far beyond what muscle alone can do.",
+          "visual_suggestion": "chameleon tongue extending toward prey, with timing and length comparison"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "By the time the insect reacts, the sticky tip has already made contact and the tongue is reeling the catch back in.",
+          "visual_suggestion": "chameleon tongue retracting with captured insect"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

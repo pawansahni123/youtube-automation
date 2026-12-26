@@ -866,5 +866,17 @@
     "video_sha256": {
       "short": "b687d1917a6049d321f96a8e5a2209b5b84f3885ba093eecd2b80555f40a224f"
     }
+  },
+  {
+    "timestamp": "2026-12-26T19:02:44.821868+00:00",
+    "checked_formats": [
+      "short"
+    ],
+    "passed": true,
+    "issues": [],
+    "script_timestamp": "2026-12-26T19:01:40.794671+00:00",
+    "video_sha256": {
+      "short": "7440018a1db416c633af63821eba8e7c850042bcabf259185ab27da78561bafe"
+    }
   }
 ]

@@ -3297,5 +3297,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-26T19:01:52.733930+00:00",
+    "topic": {
+      "chosen_topic": "Chameleon's ballistic tongue strike: spring-loaded elastic recoil fires a sticky-tipped tongue up to twice its body length in a fraction of a second to snag prey mid-air",
+      "suggested_title": "Why a Chameleon's Tongue Fires Like a Crossbow \u2013 The Sticky Harpoon That Snags Prey in a Blink #Shorts",
+      "unique_angle": "Frame the tongue as a cocked crossbow, not a muscle throw: collagen sheaths around the accelerator muscle store elastic energy like a loaded spring, releasing a sticky-tipped projectile up to twice the chameleon's body length faster than prey can react, then reeling the catch back \u2014 no muscle ever 'lifts' the insect.",
+      "format": "short",
+      "source_subject": "Chameleon",
+      "related_short_title": "Secretarybird Stomps Cobras in 15 Milliseconds - Five Times Its Body Weight! #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trends and the channel's top-performing public titles both favor wildlife action with quantified speed-and-power reveals; the Secretarybird 15-millisecond stomp hit strongly, and lizard content resonated ('runs on two legs like a dinosaur'). A chameleon tongue strike is fresh \u2014 not in the recent picks or published history \u2014 and its slow-motion catch action has wide stock availability, satisfying the action-first requirement even though faster trends exist. The elastic-recoil projectile mechanism is distinct from published mantis foreleg strikes, archerfish water jets, and pistol-shrimp cavitation bubbles. related_short_title is set to the Secretarybird stomp title because it shows closely related audience interest in millisecond-fast predatory strikes with measurable power numbers."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "chameleon firing tongue at insect"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "chameleon firing tongue at insect",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "chameleon tongue harpoon extending toward prey"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "chameleon tongue harpoon retracting with captured"
+      }
+    ],
+    "long_media": []
   }
 ]
