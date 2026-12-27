@@ -4010,5 +4010,50 @@
         "url": "https://en.wikipedia.org/wiki/Common_basilisk"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-27T12:07:32.848148+00:00",
+    "topic": {
+      "chosen_topic": "Crocodile death roll",
+      "suggested_title": "How Crocodiles Use the Death Roll to Tear Prey Apart #Shorts",
+      "unique_angle": "Crocodiles have a specialized fourth jaw joint and powerful neck muscles that allow them to spin their bodies up to 360 degrees per second, creating a torque that dismembers prey without needing sharp teeth\u2014a predatory adaptation unique among reptiles.",
+      "format": "short",
+      "source_subject": "Crocodile",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The crocodile death roll is an unusual wildlife action with abundant stock video potential from countless documentaries, fitting the 'amazing animal facts' niche strongly supported by trending velocities (e.g., the bird secret door at 82,858 views/hr shows audience appetite for surprising animal mechanisms). It is not repeated in the recent picks list or the six signal titles, avoiding direct competition while leveraging a timeless, visually dramatic mechanism that performs reliably in stock footage."
+    },
+    "research": {
+      "core_fact": "Crocodile teeth are shaped strictly to pierce and hold prey in place rather than cut or tear flesh.",
+      "source_excerpt": "Since they feed by grabbing and holding onto their prey, they have evolved sharp teeth for piercing and holding onto flesh, and powerful muscles to close the jaws and hold them shut.",
+      "long_plan": null,
+      "hook_ideas": [
+        "Crocodiles have the strongest bite on Earth, but they can't actually chew.",
+        "Why don't crocodile teeth slice through flesh like a shark's teeth do?",
+        "A crocodile's teeth aren't built for tearing food, but for locking it down."
+      ],
+      "key_facts": [
+        {
+          "fact": "A large crocodile can bite down with over 5,000 pounds of force solely to clamp prey.",
+          "why_it_matters": "It subverts the idea that apex predators need cutting teeth to be lethal."
+        }
+      ],
+      "supporting_points": [
+        "Unlike sharks with serrated teeth or carnivores with tearing claws, crocodile teeth lack slicing edges.",
+        "If crocodile teeth were sharp cutting blades, their massive bite force would slice straight through meat and let prey slip away.",
+        "Their conical teeth function as piercing anchors that penetrate deep and prevent any escape.",
+        "Massive jaw muscles exist almost entirely to keep the bite locked shut once contact is made."
+      ],
+      "suggested_structure": [
+        "Hook: Show a crocodile clamping onto prey and point out its blunt, non-slicing teeth.",
+        "Payoff: Explain that cutting teeth would actually let prey escape under immense biting pressure.",
+        "Explanation: Show how piercing teeth combined with massive closing power create an inescapable clamp."
+      ],
+      "cta_suggestion": "Subscribe for more quick breakdowns of nature's deadliest predators.",
+      "reference": {
+        "title": "Crocodile",
+        "url": "https://en.wikipedia.org/wiki/Crocodile"
+      }
+    }
   }
 ]

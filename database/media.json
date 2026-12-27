@@ -3387,5 +3387,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-27T12:10:03.144931+00:00",
+    "topic": {
+      "chosen_topic": "Crocodile death roll",
+      "suggested_title": "How Crocodiles Use the Death Roll to Tear Prey Apart #Shorts",
+      "unique_angle": "Crocodiles have a specialized fourth jaw joint and powerful neck muscles that allow them to spin their bodies up to 360 degrees per second, creating a torque that dismembers prey without needing sharp teeth\u2014a predatory adaptation unique among reptiles.",
+      "format": "short",
+      "source_subject": "Crocodile",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The crocodile death roll is an unusual wildlife action with abundant stock video potential from countless documentaries, fitting the 'amazing animal facts' niche strongly supported by trending velocities (e.g., the bird secret door at 82,858 views/hr shows audience appetite for surprising animal mechanisms). It is not repeated in the recent picks list or the six signal titles, avoiding direct competition while leveraging a timeless, visually dramatic mechanism that performs reliably in stock footage."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "crocodile clamping jaws on prey"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "crocodile clamping jaws on prey",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "crocodile death roll prey close up of"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "crocodile death roll prey holding in locked"
+      }
+    ],
+    "long_media": []
   }
 ]

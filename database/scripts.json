@@ -3069,5 +3069,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-27T12:08:18.666415+00:00",
+    "topic": {
+      "chosen_topic": "Crocodile death roll",
+      "suggested_title": "How Crocodiles Use the Death Roll to Tear Prey Apart #Shorts",
+      "unique_angle": "Crocodiles have a specialized fourth jaw joint and powerful neck muscles that allow them to spin their bodies up to 360 degrees per second, creating a torque that dismembers prey without needing sharp teeth\u2014a predatory adaptation unique among reptiles.",
+      "format": "short",
+      "source_subject": "Crocodile",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The crocodile death roll is an unusual wildlife action with abundant stock video potential from countless documentaries, fitting the 'amazing animal facts' niche strongly supported by trending velocities (e.g., the bird secret door at 82,858 views/hr shows audience appetite for surprising animal mechanisms). It is not repeated in the recent picks list or the six signal titles, avoiding direct competition while leveraging a timeless, visually dramatic mechanism that performs reliably in stock footage."
+    },
+    "short_script": {
+      "title": "Crocodile Teeth Pierce and Hold\u2014Not Slice #Shorts",
+      "estimated_word_count": 65,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Crocodile clamps down. No slicing.",
+          "visual_suggestion": "crocodile clamping jaws on prey"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Those teeth pierce and hold\u2014they don't cut.",
+          "visual_suggestion": "close-up replay of crocodile teeth sinking into prey"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Crocodile teeth are shaped strictly to pierce and grip, not slice. They work like anchors, locking into flesh so prey cannot pull free or escape.",
+          "visual_suggestion": "close-up of conical crocodile teeth gripping prey"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "Powerful muscles close the jaws and hold them shut. The teeth don't tear\u2014they hold, and that is enough to keep struggling prey firmly locked in place.",
+          "visual_suggestion": "crocodile holding prey in locked jaws"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
