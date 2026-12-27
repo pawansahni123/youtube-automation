@@ -3484,5 +3484,43 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-27T19:09:32.531567+00:00",
+    "topic": {
+      "chosen_topic": "Plunge-diving kingfisher hunting fish underwater",
+      "suggested_title": "How This Bird Hunts Underwater: The Kingfisher's Plunge-Dive Strategy #Shorts",
+      "unique_angle": "Explains how kingfishers instantly compensate for light refraction when diving underwater, a neurological and optical adaptation that allows them to snag prey with lethal precision.",
+      "format": "short",
+      "source_subject": "Kingfisher",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending video 'The Amazing Bird That Hunts Underwater!' garnered 8748.58 views/hr, signaling strong US audience interest in unique animal behaviors. Kingfisher plunge-diving is highly visual, stock-video-rich, and absent from the channel's recent public titles. The refraction-compensation angle provides a fresh, educational hook suitable for faceless Shorts."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "kingfisher plunge diving"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "kingfisher plunge diving",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "kingfisher fish water eye bony plate"
+      }
+    ],
+    "long_media": []
   }
 ]

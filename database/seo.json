@@ -3911,5 +3911,74 @@
       ]
     },
     "script_timestamp": "2026-12-27T18:13:14.453883+00:00"
+  },
+  {
+    "timestamp": "2026-12-27T19:15:24.547964+00:00",
+    "topic": {
+      "chosen_topic": "Plunge-diving kingfisher hunting fish underwater",
+      "suggested_title": "How This Bird Hunts Underwater: The Kingfisher's Plunge-Dive Strategy #Shorts",
+      "unique_angle": "Explains how kingfishers instantly compensate for light refraction when diving underwater, a neurological and optical adaptation that allows them to snag prey with lethal precision.",
+      "format": "short",
+      "source_subject": "Kingfisher",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending video 'The Amazing Bird That Hunts Underwater!' garnered 8748.58 views/hr, signaling strong US audience interest in unique animal behaviors. Kingfisher plunge-diving is highly visual, stock-video-rich, and absent from the channel's recent public titles. The refraction-compensation angle provides a fresh, educational hook suitable for faceless Shorts."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "How Kingfishers Hunt Underwater: The Plunge-Dive Strategy",
+          "why": "Uses the working title and broad search keywords."
+        },
+        {
+          "title": "Kingfishers Dive Underwater: How They Compensate for Light Refraction",
+          "why": "Highlights the unique angle and light refraction for higher click-through."
+        },
+        {
+          "title": "The Plunge-Dive Strategy: Kingfisher Hunting Fish Underwater",
+          "why": "Uses the unique strategy phrase and target topic."
+        },
+        {
+          "title": "Kingfisher Plunge Dive: Outsmarting Light Refraction to Catch Fish",
+          "why": "Adds curiosity and precision while staying accurate."
+        },
+        {
+          "title": "Underwater Kingfisher Hunt: Neural and Optical Adaptations Revealed",
+          "why": "Targets the adaptation angle and appeals to science-minded viewers."
+        }
+      ],
+      "recommended_title_index": 1,
+      "description": "What happens when a kingfisher hits the water and still snags a fish with lethal precision?\n\nIn this video, we break down the plunge-dive strategy of hunting kingfishers underwater. Kingfishers keep their eyes fixed while swiveling their heads to track prey. A transparent nictitating membrane protects the eye at impact, and a sliding bony plate prevents water distortion. These neural and optical adjustments instantly compensate for light refraction, allowing the bird to judge depth and snag fish with lethal precision in split seconds.\n\nThis video explains the unique adaptation that lets kingfishers accurately judge depth underwater despite light refraction. If you enjoy animal behavior, biomechanics, and the science of perception, this video is for you. Subscribe for more wildlife deep dives. #Kingfisher #UnderwaterHunting #LightRefraction #AnimalBehavior #PlungeDive",
+      "tags": [
+        "kingfisher",
+        "kingfisher hunting",
+        "kingfisher underwater",
+        "plunge dive",
+        "plunge-diving kingfisher",
+        "underwater kingfisher",
+        "kingfisher hunting fish underwater",
+        "light refraction",
+        "nictitating membrane",
+        "bird eye adaptation",
+        "animal behavior",
+        "wildlife documentary",
+        "nature education",
+        "fishing bird",
+        "underwater hunting",
+        "kingfisher video",
+        "how kingfishers hunt",
+        "kingfisher plunge dive",
+        "optical adaptation",
+        "neurological adaptation"
+      ],
+      "hashtags": [
+        "#Kingfisher",
+        "#UnderwaterHunting",
+        "#LightRefraction",
+        "#AnimalBehavior",
+        "#PlungeDive"
+      ]
+    },
+    "script_timestamp": "2026-12-27T19:09:05.472114+00:00"
   }
 ]

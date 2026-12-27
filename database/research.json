@@ -4104,5 +4104,57 @@
         "url": "https://en.wikipedia.org/wiki/Namaqua_sandgrouse"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-27T19:06:02.205315+00:00",
+    "topic": {
+      "chosen_topic": "Plunge-diving kingfisher hunting fish underwater",
+      "suggested_title": "How This Bird Hunts Underwater: The Kingfisher's Plunge-Dive Strategy #Shorts",
+      "unique_angle": "Explains how kingfishers instantly compensate for light refraction when diving underwater, a neurological and optical adaptation that allows them to snag prey with lethal precision.",
+      "format": "short",
+      "source_subject": "Kingfisher",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending video 'The Amazing Bird That Hunts Underwater!' garnered 8748.58 views/hr, signaling strong US audience interest in unique animal behaviors. Kingfisher plunge-diving is highly visual, stock-video-rich, and absent from the channel's recent public titles. The refraction-compensation angle provides a fresh, educational hook suitable for faceless Shorts."
+    },
+    "research": {
+      "core_fact": "The kingfisher keeps its eyes fixed while its head moves to track prey, and a bony plate slides across the eye when it hits the water.",
+      "source_excerpt": "They also have nictitating membranes that cover the eyes to protect them when they hit the water; the pied kingfisher has a bony plate, which slides across the eye when it hits the water.",
+      "long_plan": {
+        "angle": "How does a kingfisher see clearly while diving underwater?",
+        "footage_queries": [
+          "kingfisher diving underwater slow motion",
+          "close up bird eye nictitating membrane",
+          "bird head tracking prey underwater"
+        ]
+      },
+      "hook_ideas": [
+        "Watch a kingfisher dive and still hit its target",
+        "How does a bird see clearly underwater",
+        "The hidden trick behind the perfect plunge"
+      ],
+      "key_facts": [
+        {
+          "fact": "Kingfishers accurately judge depth underwater despite light refraction.",
+          "why_it_matters": "It reveals their unique adaptation that enables lethal precision when catching fish."
+        }
+      ],
+      "supporting_points": [
+        "Their eyes stay fixed while the head swivels to track prey.",
+        "A transparent nictitating membrane shields the eye at water impact.",
+        "A bony plate slides across the eye, preventing water distortion.",
+        "They beat prey against a perch to break spines before swallowing."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more mind\u2011blowing animal adaptations!",
+      "reference": {
+        "title": "Kingfisher",
+        "url": "https://en.wikipedia.org/wiki/Kingfisher"
+      }
+    }
   }
 ]

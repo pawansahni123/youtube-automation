@@ -6693,5 +6693,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "The trend examples favor concise, visually observable animal mechanisms. This behavior is distinct from recent picks, has a clear action for stock footage, and delivers a surprising fact in a short format."
     }
+  },
+  {
+    "timestamp": "2026-12-27T19:05:27.176133+00:00",
+    "candidates_considered": [
+      {
+        "title": "\u0d05\u0d2f\u0d3e\u0d7e \u0d2d\u0d4d\u0d30\u0d3e\u0d28\u0d4d\u0d24\u0d28\u0d32\u0d4d\u0d32... \u0d12\u0d30\u0d41 \u0d2d\u0d7c\u0d24\u0d4d\u0d24\u0d3e\u0d35\u0d3e\u0d2f\u0d3f\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d41",
+        "channel": "THE WONDER OFFICE",
+        "video_id": "kDiQ9BChxzQ",
+        "views": 162795,
+        "hours_since_published": 15.0,
+        "velocity_score": 10861.87,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "AMAZING ANIMAL TRANSFORMATIONS | From Tiny Beginnings to Nature's Giants! \ud83d\udc3e #animals #transformation",
+        "channel": "WildDudeYT",
+        "video_id": "HY_ffJlC2Nc",
+        "views": 51861,
+        "hours_since_published": 5.7,
+        "velocity_score": 9019.81,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The Amazing Bird That Hunts Underwater!",
+        "channel": "EurekaVerse",
+        "video_id": "GgRNtJl4O64",
+        "views": 258039,
+        "hours_since_published": 29.5,
+        "velocity_score": 8748.58,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Ranking the Most Random Cat Moments \ud83d\ude02 #shorts #animalfacts #facts #animals #wildlife #viral",
+        "channel": "ZooFlick",
+        "video_id": "ZAPQUHjdPxI",
+        "views": 206043,
+        "hours_since_published": 35.0,
+        "velocity_score": 5887.84,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Punganur Cow #facts #hindifacts #dailyfacts #punganurcow",
+        "channel": "Rishabh Sir - BIOLOGY",
+        "video_id": "qSoMVdqWTAA",
+        "views": 157446,
+        "hours_since_published": 28.0,
+        "velocity_score": 5624.36,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Places Where Animals Rule \ud83d\ude33",
+        "channel": "Mozzam Facts",
+        "video_id": "SsNt6K2BAng",
+        "views": 150584,
+        "hours_since_published": 33.4,
+        "velocity_score": 4504.99,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Puma: The Wild Cat That Can Jump 18 Feet High #shorts #wildlife #nature",
+        "channel": "Arjun UK",
+        "video_id": "WE3fq02ufN8",
+        "views": 165342,
+        "hours_since_published": 37.0,
+        "velocity_score": 4471.33,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83e\udd23Greater Bilby Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "4fXZ0isCwsE",
+        "views": 137362,
+        "hours_since_published": 31.5,
+        "velocity_score": 4361.24,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Plunge-diving kingfisher hunting fish underwater",
+      "suggested_title": "How This Bird Hunts Underwater: The Kingfisher's Plunge-Dive Strategy #Shorts",
+      "unique_angle": "Explains how kingfishers instantly compensate for light refraction when diving underwater, a neurological and optical adaptation that allows them to snag prey with lethal precision.",
+      "format": "short",
+      "source_subject": "Kingfisher",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending video 'The Amazing Bird That Hunts Underwater!' garnered 8748.58 views/hr, signaling strong US audience interest in unique animal behaviors. Kingfisher plunge-diving is highly visual, stock-video-rich, and absent from the channel's recent public titles. The refraction-compensation angle provides a fresh, educational hook suitable for faceless Shorts."
+    }
   }
 ]

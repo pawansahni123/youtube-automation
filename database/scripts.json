@@ -3156,5 +3156,41 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-27T19:09:05.472114+00:00",
+    "topic": {
+      "chosen_topic": "Plunge-diving kingfisher hunting fish underwater",
+      "suggested_title": "How This Bird Hunts Underwater: The Kingfisher's Plunge-Dive Strategy #Shorts",
+      "unique_angle": "Explains how kingfishers instantly compensate for light refraction when diving underwater, a neurological and optical adaptation that allows them to snag prey with lethal precision.",
+      "format": "short",
+      "source_subject": "Kingfisher",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trending video 'The Amazing Bird That Hunts Underwater!' garnered 8748.58 views/hr, signaling strong US audience interest in unique animal behaviors. Kingfisher plunge-diving is highly visual, stock-video-rich, and absent from the channel's recent public titles. The refraction-compensation angle provides a fresh, educational hook suitable for faceless Shorts."
+    },
+    "short_script": {
+      "title": "How Kingfishers Hunt Underwater: The Plunge-Dive Strategy",
+      "estimated_word_count": 66,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Watch kingfisher plunge dive",
+          "visual_suggestion": "kingfisher plunge diving"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Head tracks prey eyes",
+          "visual_suggestion": "close-up kingfisher head eyes"
+        },
+        {
+          "label": "Explanation",
+          "narration": "Kingfishers keep their eyes fixed while swiveling their heads to track prey underwater. A transparent nictitating membrane protects the eye at impact, and a sliding bony plate prevents water distortion. These neural and optical adjustments instantly correct for light refraction, allowing the bird to snag fish with lethal precision despite the surface's optical shift, even in split seconds.",
+          "visual_suggestion": "kingfisher eye bony plate membrane"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
