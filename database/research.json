@@ -3946,5 +3946,69 @@
         "url": "https://en.wikipedia.org/wiki/Chameleon"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-27T09:26:42.204108+00:00",
+    "topic": {
+      "chosen_topic": "Common basilisk running on water",
+      "suggested_title": "This Lizard Runs on Water Without Sinking \u2013 The Jesus Lizard\u2019s Secret #Shorts",
+      "unique_angle": "The video isolates one observable physics trick: when the basilisk slaps its hind feet down, lateral scales spread to trap air pockets, turning each step into a temporary paddle that supports its weight for several meters before it sinks.",
+      "format": "short",
+      "source_subject": "Common basilisk",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts is the clear velocity leader in the trends and recent uploads. The basilisk\u2019s water-running is a distinct, high-stock-footage action not repeated in the recent or public title lists, and it fits a single Wikipedia article under its common name while giving viewers a visible, repeatable mechanism to watch."
+    },
+    "research": {
+      "core_fact": "When the basilisk sprints across water, flaps of skin along its toes open outward against the surface, widening the foot and trapping tiny air bubbles so the foot pushes against water instead of sliding through it.",
+      "source_excerpt": "The common basilisk is adroit on water because its feet are large and equipped with flaps of skin along the toes that allow it to catch on tiny air bubbles.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This lizard slaps water \u2014 and doesn't sink.",
+        "Its toes open like tiny paddles mid-sprint.",
+        "Watch its foot hit water: it spreads and traps air."
+      ],
+      "key_facts": [
+        {
+          "fact": "The basilisk runs on only its hind legs, held upright with its forelegs tucked to its sides.",
+          "why_it_matters": "A bipedal sprint across open water looks impossible, so the silhouette alone stops the scroll."
+        },
+        {
+          "fact": "Each step has three parts: a slap that pushes water out and away, a backward stroke that propels it, then a recovery as the foot lifts.",
+          "why_it_matters": "Gives the viewer a simple three-beat rhythm to track in slow motion footage."
+        },
+        {
+          "fact": "The fringes sit on the third, fourth, and fifth toes, and they stay compressed when the lizard walks on land.",
+          "why_it_matters": "Shows the paddle is switchable \u2014 it deploys the moment the lizard senses danger."
+        },
+        {
+          "fact": "The slap creates pockets of air around the foot as it drives water outward.",
+          "why_it_matters": "The air pocket is the actual invisible trick the footage reveals in slow motion."
+        },
+        {
+          "fact": "When it can no longer stay on top, the basilisk keeps going \u2014 swimming underwater until it is far from the pursuer.",
+          "why_it_matters": "A clean ending beat: the water runway runs out, then the escape continues."
+        }
+      ],
+      "supporting_points": [
+        "The escape is triggered by being startled \u2014 it sprints to the nearest water edge and keeps running straight in.",
+        "Land walking keeps the toe fringes folded flat; entering water springs them open against the surface.",
+        "Opening the fringes increases the foot's surface area, which is why a fast-moving lizard can cross water before sinking.",
+        "The downward slap pushes water out and away from the leg while forming the air pockets around the foot.",
+        "The backward stroke is what actually drives the lizard forward, and the recovery lifts the foot to repeat the cycle.",
+        "Once submerged, swimming takes over \u2014 the same escape continues below the surface."
+      ],
+      "suggested_structure": [
+        "Hook: slow-motion foot slap hitting the water surface, text asking how it doesn't sink.",
+        "Payoff: reveal the toe fringes fanning open to widen the foot and trap air bubbles.",
+        "Explanation: break the step into slap, stroke, recovery so the viewer can re-watch and identify each beat.",
+        "Close: the lizard runs out of speed and switches to swimming, ending the magic on a grounded note."
+      ],
+      "cta_suggestion": "Watch the foot slap again at half speed and tell me if you can spot the fringes open \u2014 and subscribe for more slow-motion nature physics.",
+      "reference": {
+        "title": "Common basilisk",
+        "url": "https://en.wikipedia.org/wiki/Common_basilisk"
+      }
+    }
   }
 ]

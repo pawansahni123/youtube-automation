@@ -6432,5 +6432,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Trends and the channel's top-performing public titles both favor wildlife action with quantified speed-and-power reveals; the Secretarybird 15-millisecond stomp hit strongly, and lizard content resonated ('runs on two legs like a dinosaur'). A chameleon tongue strike is fresh \u2014 not in the recent picks or published history \u2014 and its slow-motion catch action has wide stock availability, satisfying the action-first requirement even though faster trends exist. The elastic-recoil projectile mechanism is distinct from published mantis foreleg strikes, archerfish water jets, and pistol-shrimp cavitation bubbles. related_short_title is set to the Secretarybird stomp title because it shows closely related audience interest in millisecond-fast predatory strikes with measurable power numbers."
     }
+  },
+  {
+    "timestamp": "2026-12-27T09:21:30.604065+00:00",
+    "candidates_considered": [
+      {
+        "title": "This Bird Has a SECRET Door to Fool Snakes! Liya decoding Tamil",
+        "channel": "Liya Decoding Tamil ",
+        "video_id": "hVszvLxf7E0",
+        "views": 3928651,
+        "hours_since_published": 44.8,
+        "velocity_score": 87698.73,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "It\u2019s fun\u2026 isn\u2019t it?!?! #animation #funny #facts #science #psychology",
+        "channel": "Mr. Smirk \ud83d\ude0f ",
+        "video_id": "hzAsJEwvlos",
+        "views": 1052965,
+        "hours_since_published": 44.8,
+        "velocity_score": 23507.13,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "Real Life Super Dog! \ud83e\udd2f This Dog Will Leave You Speechless! #shorts",
+        "channel": "J Mind",
+        "video_id": "qqRXQZaXKcc",
+        "views": 391352,
+        "hours_since_published": 39.1,
+        "velocity_score": 10014.01,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "What If We Designed the Perfect Animal to Survive -50\u00b0C?",
+        "channel": "Shreejal Arya",
+        "video_id": "nwxShYxQrj4",
+        "views": 337544,
+        "hours_since_published": 44.8,
+        "velocity_score": 7536.16,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u092e\u093f\u091f\u094d\u091f\u0940 \u0938\u0947 \u092c\u0928\u093e\u0908 \u0905\u0928\u094b\u0916\u0940 \u092a\u0936\u0941\u0913\u0902 \u0935\u093e\u0932\u0940 \u090f\u0902\u092c\u0941\u0932\u0947\u0902\u0938 \ud83d\ude91\ud83d\udc04Amazing Animal Ambulance Made From Clay! \ud83d\ude91 #shorts #clay",
+        "channel": "Team Of Time ",
+        "video_id": "Ow5D4Y97DKo",
+        "views": 266380,
+        "hours_since_published": 44.7,
+        "velocity_score": 5963.48,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "#Horse Funny Facts Part2 in Tamil|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "atX1iaiUqvg",
+        "views": 271123,
+        "hours_since_published": 46.7,
+        "velocity_score": 5804.92,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Places Where Animals Rule \ud83d\ude33",
+        "channel": "Mozzam Facts",
+        "video_id": "SsNt6K2BAng",
+        "views": 137572,
+        "hours_since_published": 23.7,
+        "velocity_score": 5797.82,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Puma: The Wild Cat That Can Jump 18 Feet High #shorts #wildlife #nature",
+        "channel": "Arjun UK",
+        "video_id": "WE3fq02ufN8",
+        "views": 153836,
+        "hours_since_published": 27.3,
+        "velocity_score": 5639.05,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Common basilisk running on water",
+      "suggested_title": "This Lizard Runs on Water Without Sinking \u2013 The Jesus Lizard\u2019s Secret #Shorts",
+      "unique_angle": "The video isolates one observable physics trick: when the basilisk slaps its hind feet down, lateral scales spread to trap air pockets, turning each step into a temporary paddle that supports its weight for several meters before it sinks.",
+      "format": "short",
+      "source_subject": "Common basilisk",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts is the clear velocity leader in the trends and recent uploads. The basilisk\u2019s water-running is a distinct, high-stock-footage action not repeated in the recent or public title lists, and it fits a single Wikipedia article under its common name while giving viewers a visible, repeatable mechanism to watch."
+    }
   }
 ]

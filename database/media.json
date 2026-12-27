@@ -3342,5 +3342,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-27T09:39:28.161864+00:00",
+    "topic": {
+      "chosen_topic": "Common basilisk running on water",
+      "suggested_title": "This Lizard Runs on Water Without Sinking \u2013 The Jesus Lizard\u2019s Secret #Shorts",
+      "unique_angle": "The video isolates one observable physics trick: when the basilisk slaps its hind feet down, lateral scales spread to trap air pockets, turning each step into a temporary paddle that supports its weight for several meters before it sinks.",
+      "format": "short",
+      "source_subject": "Common basilisk",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts is the clear velocity leader in the trends and recent uploads. The basilisk\u2019s water-running is a distinct, high-stock-footage action not repeated in the recent or public title lists, and it fits a single Wikipedia article under its common name while giving viewers a visible, repeatable mechanism to watch."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "common basilisk lizard sprinting across water"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "common basilisk lizard sprinting across water",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "basilisk lizard water surface lizard slow motion replay"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "basilisk lizard water surface lizard basilisk walking on"
+      }
+    ],
+    "long_media": []
   }
 ]

@@ -3028,5 +3028,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-27T09:33:33.851394+00:00",
+    "topic": {
+      "chosen_topic": "Common basilisk running on water",
+      "suggested_title": "This Lizard Runs on Water Without Sinking \u2013 The Jesus Lizard\u2019s Secret #Shorts",
+      "unique_angle": "The video isolates one observable physics trick: when the basilisk slaps its hind feet down, lateral scales spread to trap air pockets, turning each step into a temporary paddle that supports its weight for several meters before it sinks.",
+      "format": "short",
+      "source_subject": "Common basilisk",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts is the clear velocity leader in the trends and recent uploads. The basilisk\u2019s water-running is a distinct, high-stock-footage action not repeated in the recent or public title lists, and it fits a single Wikipedia article under its common name while giving viewers a visible, repeatable mechanism to watch."
+    },
+    "short_script": {
+      "title": "The Jesus Lizard's Secret: Running on Water Without Sinking",
+      "estimated_word_count": 94,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "It slaps water and doesn't sink.",
+          "visual_suggestion": "common basilisk lizard sprinting across water"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Its toe flaps open outward, trapping air bubbles.",
+          "visual_suggestion": "close-up slow-motion replay of the hind foot slapping the surface, toe flaps fanned open"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Each step is three beats. The slap drives water out and away, trapping air pockets around the foot so it pushes against the water instead of sliding through. The backward stroke shoves against that trapped water to propel it forward, then the foot lifts and the cycle repeats.",
+          "visual_suggestion": "slow-motion replay of one stride broken into slap, stroke, recovery"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "On land those flaps stay folded flat. The second they touch water they spring open, widening each foot into a temporary paddle that supports its weight for several meters before it sinks.",
+          "visual_suggestion": "basilisk walking on land with folded toe flaps, then bursting into the water and running"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
