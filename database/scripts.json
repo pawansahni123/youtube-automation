@@ -3110,5 +3110,51 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-27T18:13:14.453883+00:00",
+    "topic": {
+      "chosen_topic": "Male Namaqua sandgrouse wading into water and carrying it back to chicks trapped in specially adapted belly feathers",
+      "suggested_title": "This Bird Carries Water in Its Belly Feathers to Feed Its Chicks #Shorts",
+      "unique_angle": "Show the full observable sequence: the male sandgrouse steps into water, lets his belly feathers soak up a portable water supply, flies miles back to the nest, and the chicks drink directly from his feathers.",
+      "format": "short",
+      "source_subject": "Namaqua sandgrouse",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trend examples favor concise, visually observable animal mechanisms. This behavior is distinct from recent picks, has a clear action for stock footage, and delivers a surprising fact in a short format."
+    },
+    "short_script": {
+      "title": "Bird Carries Water in Belly Feathers to Feed Chicks",
+      "estimated_word_count": 79,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Watch a bird ferry water!",
+          "visual_suggestion": "Male Namaqua sandgrouse steps into water"
+        },
+        {
+          "label": "Payoff",
+          "narration": "He soaks belly feathers, flies back, chicks drink.",
+          "visual_suggestion": "Close\u2011up of sandgrouse belly feathers soaking water"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "A male Namaqua sandgrouse wades into water, lets his specially adapted belly feathers soak up a portable supply, then flies miles back to the nest where chicks drink directly.",
+          "visual_suggestion": "Male sandgrouse wading, feathers absorbing water, then flying"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "The chicks, hatched in a simple earth scrape, immediately drink from the wet feathers, gaining vital hydration in arid deserts.",
+          "visual_suggestion": "Chicks in nest drinking from wet feathers"
+        },
+        {
+          "label": "Fact 3",
+          "narration": "This water\u2011transport adaptation boosts chick survival, especially after seasonal rains, making the sandgrouse a remarkable desert parent.",
+          "visual_suggestion": "Wide shot of desert landscape with sandgrouse returning"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

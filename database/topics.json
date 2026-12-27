@@ -6606,5 +6606,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "The crocodile death roll is an unusual wildlife action with abundant stock video potential from countless documentaries, fitting the 'amazing animal facts' niche strongly supported by trending velocities (e.g., the bird secret door at 82,858 views/hr shows audience appetite for surprising animal mechanisms). It is not repeated in the recent picks list or the six signal titles, avoiding direct competition while leveraging a timeless, visually dramatic mechanism that performs reliably in stock footage."
     }
+  },
+  {
+    "timestamp": "2026-12-27T18:10:28.969214+00:00",
+    "candidates_considered": [
+      {
+        "title": "\u0d05\u0d2f\u0d3e\u0d7e \u0d2d\u0d4d\u0d30\u0d3e\u0d28\u0d4d\u0d24\u0d28\u0d32\u0d4d\u0d32... \u0d12\u0d30\u0d41 \u0d2d\u0d7c\u0d24\u0d4d\u0d24\u0d3e\u0d35\u0d3e\u0d2f\u0d3f\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d41",
+        "channel": "THE WONDER OFFICE",
+        "video_id": "kDiQ9BChxzQ",
+        "views": 155648,
+        "hours_since_published": 14.2,
+        "velocity_score": 10992.37,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "AMAZING ANIMAL TRANSFORMATIONS | From Tiny Beginnings to Nature's Giants! \ud83d\udc3e #animals #transformation",
+        "channel": "WildDudeYT",
+        "video_id": "HY_ffJlC2Nc",
+        "views": 45219,
+        "hours_since_published": 4.9,
+        "velocity_score": 9187.96,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The Amazing Bird That Hunts Underwater!",
+        "channel": "EurekaVerse",
+        "video_id": "GgRNtJl4O64",
+        "views": 257629,
+        "hours_since_published": 28.7,
+        "velocity_score": 8987.01,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Real Life Super Dog! \ud83e\udd2f This Dog Will Leave You Speechless! #shorts",
+        "channel": "J Mind",
+        "video_id": "qqRXQZaXKcc",
+        "views": 392269,
+        "hours_since_published": 48.0,
+        "velocity_score": 8180.76,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Ranking the Most Random Cat Moments \ud83d\ude02 #shorts #animalfacts #facts #animals #wildlife #viral",
+        "channel": "ZooFlick",
+        "video_id": "ZAPQUHjdPxI",
+        "views": 201607,
+        "hours_since_published": 34.2,
+        "velocity_score": 5900.71,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Punganur Cow #facts #hindifacts #dailyfacts #punganurcow",
+        "channel": "Rishabh Sir - BIOLOGY",
+        "video_id": "qSoMVdqWTAA",
+        "views": 156296,
+        "hours_since_published": 27.2,
+        "velocity_score": 5753.49,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Places Where Animals Rule \ud83d\ude33",
+        "channel": "Mozzam Facts",
+        "video_id": "SsNt6K2BAng",
+        "views": 149724,
+        "hours_since_published": 32.6,
+        "velocity_score": 4593.05,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Puma: The Wild Cat That Can Jump 18 Feet High #shorts #wildlife #nature",
+        "channel": "Arjun UK",
+        "video_id": "WE3fq02ufN8",
+        "views": 164194,
+        "hours_since_published": 36.2,
+        "velocity_score": 4542.0,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Male Namaqua sandgrouse wading into water and carrying it back to chicks trapped in specially adapted belly feathers",
+      "suggested_title": "This Bird Carries Water in Its Belly Feathers to Feed Its Chicks #Shorts",
+      "unique_angle": "Show the full observable sequence: the male sandgrouse steps into water, lets his belly feathers soak up a portable water supply, flies miles back to the nest, and the chicks drink directly from his feathers.",
+      "format": "short",
+      "source_subject": "Namaqua sandgrouse",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trend examples favor concise, visually observable animal mechanisms. This behavior is distinct from recent picks, has a clear action for stock footage, and delivers a surprising fact in a short format."
+    }
   }
 ]

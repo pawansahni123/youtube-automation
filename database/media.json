@@ -3432,5 +3432,57 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-27T18:13:25.682284+00:00",
+    "topic": {
+      "chosen_topic": "Male Namaqua sandgrouse wading into water and carrying it back to chicks trapped in specially adapted belly feathers",
+      "suggested_title": "This Bird Carries Water in Its Belly Feathers to Feed Its Chicks #Shorts",
+      "unique_angle": "Show the full observable sequence: the male sandgrouse steps into water, lets his belly feathers soak up a portable water supply, flies miles back to the nest, and the chicks drink directly from his feathers.",
+      "format": "short",
+      "source_subject": "Namaqua sandgrouse",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trend examples favor concise, visually observable animal mechanisms. This behavior is distinct from recent picks, has a clear action for stock footage, and delivers a surprising fact in a short format."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Male Namaqua sandgrouse steps into water"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Male Namaqua sandgrouse steps into water",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "Namaqua sandgrouse belly feathers waterhole Male sandgrouse wading"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "Namaqua sandgrouse belly feathers waterhole Chicks in nest"
+      },
+      {
+        "section": 5,
+        "label": "Fact 3",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_05.mp4",
+        "query": "Namaqua sandgrouse belly feathers waterhole Wide shot of"
+      }
+    ],
+    "long_media": []
   }
 ]

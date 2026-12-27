@@ -4055,5 +4055,54 @@
         "url": "https://en.wikipedia.org/wiki/Crocodile"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-27T18:11:00.660452+00:00",
+    "topic": {
+      "chosen_topic": "Male Namaqua sandgrouse wading into water and carrying it back to chicks trapped in specially adapted belly feathers",
+      "suggested_title": "This Bird Carries Water in Its Belly Feathers to Feed Its Chicks #Shorts",
+      "unique_angle": "Show the full observable sequence: the male sandgrouse steps into water, lets his belly feathers soak up a portable water supply, flies miles back to the nest, and the chicks drink directly from his feathers.",
+      "format": "short",
+      "source_subject": "Namaqua sandgrouse",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The trend examples favor concise, visually observable animal mechanisms. This behavior is distinct from recent picks, has a clear action for stock footage, and delivers a surprising fact in a short format."
+    },
+    "research": {
+      "core_fact": "A male Namaqua sandgrouse steps into water, lets his belly feathers soak up water, and flies back to feed his chicks.",
+      "source_excerpt": "The male brings them water absorbed on the specially adapted feathers of his breast.",
+      "long_plan": null,
+      "hook_ideas": [
+        "A sandgrouse ferries fresh water to its chicks!",
+        "Watching a bird carry water in its belly.",
+        "Miles of flight, droplets of life."
+      ],
+      "key_facts": [
+        {
+          "fact": "Male Namaqua sandgrouse brings water to its chicks on specially adapted breast feathers.",
+          "why_it_matters": "This shows a unique method of transporting water across arid deserts, ensuring chicks stay hydrated."
+        },
+        {
+          "fact": "Chicks drink directly from the adult's feathers right after hatching.",
+          "why_it_matters": "It demonstrates rapid development and immediate nutrition, boosting survival chances in dry habitats."
+        }
+      ],
+      "supporting_points": [
+        "The nest is a simple scrape in the earth, scantily lined with dried plant material.",
+        "Breeding success relies on seasonal rainfall, so chick survival ties to wet years.",
+        "Outside breeding season, many birds gather at early-morning watering holes in large groups.",
+        "Predators such as mongooses target young sandgrouse, making parental provisioning essential."
+      ],
+      "suggested_structure": [
+        "Hook: Start with the shocking image of a bird carrying water.",
+        "Payoff: Show the male wading, feathers soaking, and flying back to feed the chicks.",
+        "Explanation: This adaptation gives chicks instant access to water in harsh, dry environments."
+      ],
+      "cta_suggestion": "If you loved this bird trick, hit like and subscribe for more hidden nature secrets!",
+      "reference": {
+        "title": "Namaqua sandgrouse",
+        "url": "https://en.wikipedia.org/wiki/Namaqua_sandgrouse"
+      }
+    }
   }
 ]
