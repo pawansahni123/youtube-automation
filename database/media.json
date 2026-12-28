@@ -3567,5 +3567,57 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-28T14:53:47.249696+00:00",
+    "topic": {
+      "chosen_topic": "Cuttlefish dynamic camouflage: the ability to rapidly change skin color, pattern, and texture using chromatophores, iridophores, and leucophores in milliseconds.",
+      "suggested_title": "The Ocean's Instant Photoshop: How Cuttlefish Change Skin in Milliseconds #Shorts",
+      "unique_angle": "The observable fact: cuttlefish can alter their skin's appearance faster than any computer graphics, using biological 'pixels' called chromatophores. This angle frames the real-time transformation as a nature-made visual effect.",
+      "format": "short",
+      "source_subject": "Cuttlefish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This topic was selected because it is an unusual, highly visual animal mechanism absent from the channel's recent published topics and the high-velocity trending list, ensuring freshness for a US audience. Cuttlefish camouflage has abundant stock video footage of instant color and texture shifts, ideal for a faceless Shorts format. It fits the 'amazing animal facts' niche and provides a unique angle around the observable fact of biological instant transformation, which is both scientifically captivating and visually engaging."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "cuttlefish rapidly changing skin color"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "cuttlefish rapidly changing skin color",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "cuttlefish chromatophores iridophores displaying rapid color"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "cuttlefish chromatophores iridophores skin layers expanding"
+      },
+      {
+        "section": 5,
+        "label": "Fact 3",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_05.mp4",
+        "query": "cuttlefish chromatophores iridophores camouflaged against dark"
+      }
+    ],
+    "long_media": []
   }
 ]

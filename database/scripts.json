@@ -3233,5 +3233,51 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-28T14:52:58.129922+00:00",
+    "topic": {
+      "chosen_topic": "Cuttlefish dynamic camouflage: the ability to rapidly change skin color, pattern, and texture using chromatophores, iridophores, and leucophores in milliseconds.",
+      "suggested_title": "The Ocean's Instant Photoshop: How Cuttlefish Change Skin in Milliseconds #Shorts",
+      "unique_angle": "The observable fact: cuttlefish can alter their skin's appearance faster than any computer graphics, using biological 'pixels' called chromatophores. This angle frames the real-time transformation as a nature-made visual effect.",
+      "format": "short",
+      "source_subject": "Cuttlefish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This topic was selected because it is an unusual, highly visual animal mechanism absent from the channel's recent published topics and the high-velocity trending list, ensuring freshness for a US audience. Cuttlefish camouflage has abundant stock video footage of instant color and texture shifts, ideal for a faceless Shorts format. It fits the 'amazing animal facts' niche and provides a unique angle around the observable fact of biological instant transformation, which is both scientifically captivating and visually engaging."
+    },
+    "short_script": {
+      "title": "Instant Ocean Photoshop: Cuttlefish Skin Changes in Milliseconds",
+      "estimated_word_count": 76,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Cuttlefish disappear in a flash!",
+          "visual_suggestion": "cuttlefish rapidly changing skin color"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Close\u2011up shows skin texture and pattern shift in milliseconds.",
+          "visual_suggestion": "close-up cuttlefish skin texture changing"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "In under a second, cuttlefish use neural control of chromatophores, iridophores and leucophores to change color, pattern and texture faster than any computer graphics, demonstrating instant natural camouflage.",
+          "visual_suggestion": "cuttlefish displaying rapid color pattern shift"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "Their skin layers work like pixels, expanding or contracting instantly to match any background, proving evolution\u2019s speed surpasses digital effects.",
+          "visual_suggestion": "cuttlefish skin layers expanding and contracting"
+        },
+        {
+          "label": "Fact 3",
+          "narration": "Even in darkness they match substrate color, contrast and texture through coordinated cell activity.",
+          "visual_suggestion": "cuttlefish camouflaged against dark substrate"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

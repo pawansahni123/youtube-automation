@@ -6867,5 +6867,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Velocity trends are dominated by amazing-animal-fact shorts, and bird action is resonating ('The Amazing Bird That Hunts Underwater!' at 6025 views/hr). Channel audience titles favor mechanism-reveal hooks like power reveals and physics tricks, and owl head rotation is fresh against every recent pick - no owl, head-rotation, or blood-flow mechanism has been published. Stock footage of an owl actually swiveling its head is abundant, satisfying the action-first requirement even though faster Tamil-language funny-fact trends exist that don't fit a US faceless channel. The viral visual pairs with an underknown vascular mechanism, giving a fresh angle on one observable fact."
     }
+  },
+  {
+    "timestamp": "2026-12-28T14:48:16.499160+00:00",
+    "candidates_considered": [
+      {
+        "title": "Saw Scaled Viper Funny Facts In Tamil|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "_FXXhMYQULU",
+        "views": 52688,
+        "hours_since_published": 3.1,
+        "velocity_score": 17106.39,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Bat Sleeping Funny Facts In Tamil|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "fAQHy4l5_pg",
+        "views": 212085,
+        "hours_since_published": 28.2,
+        "velocity_score": 7533.21,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0d05\u0d2f\u0d3e\u0d7e \u0d2d\u0d4d\u0d30\u0d3e\u0d28\u0d4d\u0d24\u0d28\u0d32\u0d4d\u0d32... \u0d12\u0d30\u0d41 \u0d2d\u0d7c\u0d24\u0d4d\u0d24\u0d3e\u0d35\u0d3e\u0d2f\u0d3f\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d41",
+        "channel": "THE WONDER OFFICE",
+        "video_id": "kDiQ9BChxzQ",
+        "views": 227010,
+        "hours_since_published": 34.7,
+        "velocity_score": 6548.51,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "He Threw Her To The COWS... Then He Came BACK \ud83d\udc04\ud83d\udc94\ud83e\udd7a",
+        "channel": "Sam",
+        "video_id": "KX3jUFaoOi4",
+        "views": 76265,
+        "hours_since_published": 20.7,
+        "velocity_score": 3690.58,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "AMAZING ANIMAL TRANSFORMATIONS | From Tiny Beginnings to Nature's Giants! \ud83d\udc3e #animals #transformation",
+        "channel": "WildDudeYT",
+        "video_id": "HY_ffJlC2Nc",
+        "views": 87472,
+        "hours_since_published": 25.4,
+        "velocity_score": 3440.01,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Punganur Cow #facts #hindifacts #dailyfacts #punganurcow",
+        "channel": "Rishabh Sir - BIOLOGY",
+        "video_id": "qSoMVdqWTAA",
+        "views": 160792,
+        "hours_since_published": 47.7,
+        "velocity_score": 3372.9,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The 3 Rarest Snakes You Won't Believe Exist!\ud83d\ude44#shorts #shortsfeed #snake #animals #rare #newpost #yt",
+        "channel": "Unique Fact Official",
+        "video_id": "SO9AOb8eRTw",
+        "views": 45541,
+        "hours_since_published": 13.7,
+        "velocity_score": 3332.87,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "This Bee Cuts Leaves Like a PRO! \ud83d\ude31\ud83d\udc1d #shorts #shortsfeed #animals",
+        "channel": "FACTS OF RASU",
+        "video_id": "AMN2Tuyhc2g",
+        "views": 86351,
+        "hours_since_published": 32.2,
+        "velocity_score": 2684.11,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Cuttlefish dynamic camouflage: the ability to rapidly change skin color, pattern, and texture using chromatophores, iridophores, and leucophores in milliseconds.",
+      "suggested_title": "The Ocean's Instant Photoshop: How Cuttlefish Change Skin in Milliseconds #Shorts",
+      "unique_angle": "The observable fact: cuttlefish can alter their skin's appearance faster than any computer graphics, using biological 'pixels' called chromatophores. This angle frames the real-time transformation as a nature-made visual effect.",
+      "format": "short",
+      "source_subject": "Cuttlefish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This topic was selected because it is an unusual, highly visual animal mechanism absent from the channel's recent published topics and the high-velocity trending list, ensuring freshness for a US audience. Cuttlefish camouflage has abundant stock video footage of instant color and texture shifts, ideal for a faceless Shorts format. It fits the 'amazing animal facts' niche and provides a unique angle around the observable fact of biological instant transformation, which is both scientifically captivating and visually engaging."
+    }
   }
 ]

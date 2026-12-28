@@ -4040,5 +4040,71 @@
       ]
     },
     "script_timestamp": "2026-12-28T10:24:08.866412+00:00"
+  },
+  {
+    "timestamp": "2026-12-28T14:56:31.881875+00:00",
+    "topic": {
+      "chosen_topic": "Cuttlefish dynamic camouflage: the ability to rapidly change skin color, pattern, and texture using chromatophores, iridophores, and leucophores in milliseconds.",
+      "suggested_title": "The Ocean's Instant Photoshop: How Cuttlefish Change Skin in Milliseconds #Shorts",
+      "unique_angle": "The observable fact: cuttlefish can alter their skin's appearance faster than any computer graphics, using biological 'pixels' called chromatophores. This angle frames the real-time transformation as a nature-made visual effect.",
+      "format": "short",
+      "source_subject": "Cuttlefish",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This topic was selected because it is an unusual, highly visual animal mechanism absent from the channel's recent published topics and the high-velocity trending list, ensuring freshness for a US audience. Cuttlefish camouflage has abundant stock video footage of instant color and texture shifts, ideal for a faceless Shorts format. It fits the 'amazing animal facts' niche and provides a unique angle around the observable fact of biological instant transformation, which is both scientifically captivating and visually engaging."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "Cuttlefish Camouflage Is Faster Than CGI \u2013 Skin Changes in Milliseconds",
+          "why": "States the video's core claim upfront, sparks curiosity with the nature-vs-CGI comparison, and front-loads the searchable keyword 'cuttlefish camouflage' before truncation."
+        },
+        {
+          "title": "Instant Ocean Photoshop: Cuttlefish Skin Changes in Milliseconds",
+          "why": "Preserves your working title's brandable 'Instant Ocean Photoshop' metaphor while the colon lets 'Cuttlefish Skin Changes' lead discovery."
+        },
+        {
+          "title": "How Cuttlefish Change Skin Color in Under a Second (Nature's Living Pixels)",
+          "why": "How-format matches common search queries like 'how do cuttlefish change color', and the parenthetical previews the biological-pixels angle."
+        },
+        {
+          "title": "Cuttlefish Disappear in a Flash \u2013 Nature's Real-Time Visual Effects",
+          "why": "Mirrors the narration's opening hook and frames the transformation as a live visual effect, the video's unique angle."
+        },
+        {
+          "title": "This Cuttlefish Beats Computer Graphics With Its Own Skin",
+          "why": "Personal pronoun plus a bold but accurate claim (evolution's speed surpasses digital effects) drives clicks from the title-to-thumbnail comparison."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "Watch a cuttlefish vanish in a flash. In under a second, its skin shifts color, pattern, and texture in milliseconds \u2014 faster than any computer graphics can render. This isn't a visual effect; it's real-time camouflage from one of the ocean's strangest cephalopods.\n\nUp close, you'll see the biology behind the illusion: chromatophores, iridophores, and leucophores working together like millions of living pixels, expanding and contracting under neural control to match any background. Even in darkness, this cuttlefish matches the seafloor's color, contrast, and texture through coordinated cell activity \u2014 dynamic camouflage that proves evolution's speed surpasses digital effects.\n\nIf nature's fastest special effects blew your mind, subscribe and hit the bell so you never miss our next deep dive into ocean camouflage, cephalopods, and the sea's most mind-blowing survival tricks.\n\n#Cuttlefish #Camouflage #Cephalopod #MarineBiology #OceanWildlife #NatureDocumentary #Wildlife",
+      "tags": [
+        "cuttlefish",
+        "cuttlefish camouflage",
+        "cuttlefish color change",
+        "cuttlefish facts",
+        "cuttlefish skin",
+        "chromatophores",
+        "iridophores",
+        "leucophores",
+        "cephalopod",
+        "cephalopod camouflage",
+        "ocean camouflage",
+        "marine biology",
+        "animal camouflage",
+        "how animals change color",
+        "underwater camouflage",
+        "ocean wildlife",
+        "camouflage science",
+        "sea creature facts"
+      ],
+      "hashtags": [
+        "#Cuttlefish",
+        "#Camouflage",
+        "#Ocean",
+        "#Cephalopod"
+      ]
+    },
+    "script_timestamp": "2026-12-28T14:52:58.129922+00:00"
   }
 ]
