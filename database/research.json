@@ -4156,5 +4156,58 @@
         "url": "https://en.wikipedia.org/wiki/Kingfisher"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-28T10:19:05.774344+00:00",
+    "topic": {
+      "chosen_topic": "Owl rotating its head up to 270 degrees without cutting blood flow to the brain, using specialized neck blood reservoirs and a connecting bridge artery",
+      "suggested_title": "Owls Rotate Heads 270 Degrees Without Cutting Blood Flow | The Neck's Secret Reservoirs #Shorts",
+      "unique_angle": "An owl's eyes are tubular and locked inside its skull, so to look around it must swivel its neck nearly a full circle - up to 270 degrees. That extreme twist should pinch off blood to the brain, but the owl's neck arteries widen into pooling reservoirs just below the jaw, and a connecting bridge vessel reroutes blood while one carotid is compressed. With 14 neck vertebrae (double a human's) and arteries threaded through bony canals, the owl keeps scanning mid-rotation without ever passing out.",
+      "format": "short",
+      "source_subject": "Owl",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Velocity trends are dominated by amazing-animal-fact shorts, and bird action is resonating ('The Amazing Bird That Hunts Underwater!' at 6025 views/hr). Channel audience titles favor mechanism-reveal hooks like power reveals and physics tricks, and owl head rotation is fresh against every recent pick - no owl, head-rotation, or blood-flow mechanism has been published. Stock footage of an owl actually swiveling its head is abundant, satisfying the action-first requirement even though faster Tamil-language funny-fact trends exist that don't fit a US faceless channel. The viral visual pairs with an underknown vascular mechanism, giving a fresh angle on one observable fact."
+    },
+    "research": {
+      "core_fact": "Owls rotate their heads up to 270\u00b0 thanks to 14 neck vertebrae and arterial adaptations.",
+      "source_excerpt": "Owls have 14 neck vertebrae\u2014humans have only seven\u2014and their vertebral circulatory systems are adapted to allow them to rotate their heads without cutting off blood to the brain.",
+      "long_plan": {
+        "angle": "How do owl neck adaptations prevent blood flow cutoff during head rotation?",
+        "footage_queries": [
+          "owl head rotation 270 degrees slow motion",
+          "bird neck artery anatomy illustration",
+          "wild owl swiveling head to look behind"
+        ]
+      },
+      "hook_ideas": [
+        "Can owls turn heads 270\u00b0 without passing out?",
+        "Their eyes are stuck so how do they swivel?",
+        "A neck artery trick keeps blood flowing."
+      ],
+      "key_facts": [
+        {
+          "fact": "Owls have 14 neck vertebrae, double the human count, enabling extreme head rotation.",
+          "why_it_matters": "More vertebrae allow greater range of motion without compromising brain blood supply."
+        }
+      ],
+      "supporting_points": [
+        "The vertebral artery passageways in owl neck vertebrae are roughly ten times the diameter of the artery, providing significant slack during rotation.",
+        "The carotid arteries merge into a vast junction, the biggest of any bird's, safeguarding brain blood supply during neck twisting.",
+        "Owl eyes are locked inside bony tubes called sclerotic rings, making head swivel essential for changing view direction.",
+        "With 14 neck vertebrae\u2014twice the human number\u2014owls achieve nearly 270\u00b0 rotation without structural failure.",
+        "Other anastomoses between the carotid and vertebral arteries further support blood flow during neck rotation."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more jaw-dropping animal adaptations.",
+      "reference": {
+        "title": "Owl",
+        "url": "https://en.wikipedia.org/wiki/Owl"
+      }
+    }
   }
 ]

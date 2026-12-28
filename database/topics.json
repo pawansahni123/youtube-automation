@@ -6780,5 +6780,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "The trending video 'The Amazing Bird That Hunts Underwater!' garnered 8748.58 views/hr, signaling strong US audience interest in unique animal behaviors. Kingfisher plunge-diving is highly visual, stock-video-rich, and absent from the channel's recent public titles. The refraction-compensation angle provides a fresh, educational hook suitable for faceless Shorts."
     }
+  },
+  {
+    "timestamp": "2026-12-28T10:11:17.554876+00:00",
+    "candidates_considered": [
+      {
+        "title": "Bat Sleeping Funny Facts In Tamil|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "fAQHy4l5_pg",
+        "views": 190635,
+        "hours_since_published": 23.6,
+        "velocity_score": 8077.19,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0d05\u0d2f\u0d3e\u0d7e \u0d2d\u0d4d\u0d30\u0d3e\u0d28\u0d4d\u0d24\u0d28\u0d32\u0d4d\u0d32... \u0d12\u0d30\u0d41 \u0d2d\u0d7c\u0d24\u0d4d\u0d24\u0d3e\u0d35\u0d3e\u0d2f\u0d3f\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d41",
+        "channel": "THE WONDER OFFICE",
+        "video_id": "kDiQ9BChxzQ",
+        "views": 217257,
+        "hours_since_published": 30.1,
+        "velocity_score": 7214.44,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "The Amazing Bird That Hunts Underwater!",
+        "channel": "EurekaVerse",
+        "video_id": "GgRNtJl4O64",
+        "views": 268875,
+        "hours_since_published": 44.6,
+        "velocity_score": 6025.7,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The 3 Rarest Snakes You Won't Believe Exist!\ud83d\ude44#shorts #shortsfeed #snake #animals #rare #newpost #yt",
+        "channel": "Unique Fact Official",
+        "video_id": "SO9AOb8eRTw",
+        "views": 39225,
+        "hours_since_published": 9.1,
+        "velocity_score": 4304.53,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "AMAZING ANIMAL TRANSFORMATIONS | From Tiny Beginnings to Nature's Giants! \ud83d\udc3e #animals #transformation",
+        "channel": "WildDudeYT",
+        "video_id": "HY_ffJlC2Nc",
+        "views": 84813,
+        "hours_since_published": 20.9,
+        "velocity_score": 4062.68,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Punganur Cow #facts #hindifacts #dailyfacts #punganurcow",
+        "channel": "Rishabh Sir - BIOLOGY",
+        "video_id": "qSoMVdqWTAA",
+        "views": 160214,
+        "hours_since_published": 43.1,
+        "velocity_score": 3715.54,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "He Threw Her To The COWS... Then He Came BACK \ud83d\udc04\ud83d\udc94\ud83e\udd7a",
+        "channel": "Sam",
+        "video_id": "KX3jUFaoOi4",
+        "views": 53261,
+        "hours_since_published": 16.1,
+        "velocity_score": 3305.45,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "\ud83e\udd23Greater Bilby Funny Facts In Tamil\ud83d\ude02|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "4fXZ0isCwsE",
+        "views": 148695,
+        "hours_since_published": 46.6,
+        "velocity_score": 3189.34,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Owl rotating its head up to 270 degrees without cutting blood flow to the brain, using specialized neck blood reservoirs and a connecting bridge artery",
+      "suggested_title": "Owls Rotate Heads 270 Degrees Without Cutting Blood Flow | The Neck's Secret Reservoirs #Shorts",
+      "unique_angle": "An owl's eyes are tubular and locked inside its skull, so to look around it must swivel its neck nearly a full circle - up to 270 degrees. That extreme twist should pinch off blood to the brain, but the owl's neck arteries widen into pooling reservoirs just below the jaw, and a connecting bridge vessel reroutes blood while one carotid is compressed. With 14 neck vertebrae (double a human's) and arteries threaded through bony canals, the owl keeps scanning mid-rotation without ever passing out.",
+      "format": "short",
+      "source_subject": "Owl",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Velocity trends are dominated by amazing-animal-fact shorts, and bird action is resonating ('The Amazing Bird That Hunts Underwater!' at 6025 views/hr). Channel audience titles favor mechanism-reveal hooks like power reveals and physics tricks, and owl head rotation is fresh against every recent pick - no owl, head-rotation, or blood-flow mechanism has been published. Stock footage of an owl actually swiveling its head is abundant, satisfying the action-first requirement even though faster Tamil-language funny-fact trends exist that don't fit a US faceless channel. The viral visual pairs with an underknown vascular mechanism, giving a fresh angle on one observable fact."
+    }
   }
 ]
