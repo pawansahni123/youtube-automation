@@ -3279,5 +3279,41 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-28T23:01:22.348952+00:00",
+    "topic": {
+      "chosen_topic": "Bombardier beetle defending against predators by detonating hydroquinone and hydrogen peroxide in an abdominal combustion chamber to fire boiling 100\u00b0C toxic spray in high-speed pulses",
+      "suggested_title": "Bombardier Beetle Fires 100\u00b0C Chemical Explosions Like a Jet Engine #Shorts",
+      "unique_angle": "Focus on the micro-engineering of its abdominal combustion chamber: it mixes separate chemical tanks and uses rapid pulsing explosions (up to 500 pulses per second) to prevent cooking its own body while blasting 212\u00b0F liquid at attackers.",
+      "format": "short",
+      "source_subject": "Bombardier beetle",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Top trends show strong appetite for extreme animal adaptations, offensive/defensive physical mechanics, and fast micro-actions. While previous channel topics covered mechanical strikes and aquatic defense mechanisms, the bombardier beetle introduces a completely distinct biochemical propulsion mechanism that has spectacular macro footage readily available."
+    },
+    "short_script": {
+      "title": "Bombardier Beetle Fires 100\u00b0C Chemical Pulses",
+      "estimated_word_count": 78,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Beetle fires rapid pulses.",
+          "visual_suggestion": "bombardier beetle pulsing spray"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Close-up of beetle abdominal chamber pulsing.",
+          "visual_suggestion": "bombardier beetle abdominal pulsing"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "The beetle stores hydroquinone and hydrogen peroxide in separate abdominal reservoirs. A valve opens, sending them to a vestibule lined with catalase. This triggers rapid decomposition, heating the mixture to nearly 100 degrees Celsius. Ejection fires in about 70 pulses per second, at a rate of roughly 500 pulses per second. The quick pulsing cycles in fresh reactants, cooling the chamber and protecting the beetle's enzymes from overheating.",
+          "visual_suggestion": "bombardier beetle abdominal chamber"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

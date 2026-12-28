@@ -6954,5 +6954,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "This topic was selected because it is an unusual, highly visual animal mechanism absent from the channel's recent published topics and the high-velocity trending list, ensuring freshness for a US audience. Cuttlefish camouflage has abundant stock video footage of instant color and texture shifts, ideal for a faceless Shorts format. It fits the 'amazing animal facts' niche and provides a unique angle around the observable fact of biological instant transformation, which is both scientifically captivating and visually engaging."
     }
+  },
+  {
+    "timestamp": "2026-12-28T22:54:24.051863+00:00",
+    "candidates_considered": [
+      {
+        "title": "Saw Scaled Viper Funny Facts In Tamil|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "_FXXhMYQULU",
+        "views": 204417,
+        "hours_since_published": 11.2,
+        "velocity_score": 18205.02,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u0d05\u0d2f\u0d3e\u0d7e \u0d2d\u0d4d\u0d30\u0d3e\u0d28\u0d4d\u0d24\u0d28\u0d32\u0d4d\u0d32... \u0d12\u0d30\u0d41 \u0d2d\u0d7c\u0d24\u0d4d\u0d24\u0d3e\u0d35\u0d3e\u0d2f\u0d3f\u0d30\u0d41\u0d28\u0d4d\u0d28\u0d41",
+        "channel": "THE WONDER OFFICE",
+        "video_id": "kDiQ9BChxzQ",
+        "views": 248404,
+        "hours_since_published": 42.8,
+        "velocity_score": 5801.87,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "He Threw Her To The COWS... Then He Came BACK \ud83d\udc04\ud83d\udc94\ud83e\udd7a",
+        "channel": "Sam",
+        "video_id": "KX3jUFaoOi4",
+        "views": 99256,
+        "hours_since_published": 28.8,
+        "velocity_score": 3444.79,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "AMAZING ANIMAL TRANSFORMATIONS | From Tiny Beginnings to Nature's Giants! \ud83d\udc3e #animals #transformation",
+        "channel": "WildDudeYT",
+        "video_id": "HY_ffJlC2Nc",
+        "views": 90752,
+        "hours_since_published": 33.6,
+        "velocity_score": 2702.85,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "African Safari Adventure! \ud83e\udd81 Amazing Animal Facts for Kids | Savanna Explorers",
+        "channel": "Mumu Zoom",
+        "video_id": "Hzk1QAC-uiE",
+        "views": 115484,
+        "hours_since_published": 44.0,
+        "velocity_score": 2625.12,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\u09ed\u099f\u09bf \u0985\u09ac\u09bf\u09b6\u09cd\u09ac\u09be\u09b8\u09cd\u09af \u09ac\u09bf\u099c\u09cd\u099e\u09be\u09a8 \u09aa\u09b0\u09c0\u0995\u09cd\u09b7\u09be \u09af\u09be \u09a6\u09c7\u0996\u09c7 \u0985\u09ac\u09be\u0995 \u09b9\u09ac\u09c7\u09a8! \ud83d\ude31 | Amazing Science Experiments #Shorts",
+        "channel": "DigitazShorts",
+        "video_id": "Mw1b-W-kZrc",
+        "views": 82827,
+        "hours_since_published": 32.2,
+        "velocity_score": 2571.32,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "This Bee Cuts Leaves Like a PRO! \ud83d\ude31\ud83d\udc1d #shorts #shortsfeed #animals",
+        "channel": "FACTS OF RASU",
+        "video_id": "AMN2Tuyhc2g",
+        "views": 87199,
+        "hours_since_published": 40.3,
+        "velocity_score": 2162.69,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "0 to 200 Teeth: Amazing Animal Facts! #NumberOfTeeth #AnimalFacts #GK #Shorts",
+        "channel": "Yuvraj Jatav",
+        "video_id": "RomVefXX64k",
+        "views": 36532,
+        "hours_since_published": 20.3,
+        "velocity_score": 1798.47,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Bombardier beetle defending against predators by detonating hydroquinone and hydrogen peroxide in an abdominal combustion chamber to fire boiling 100\u00b0C toxic spray in high-speed pulses",
+      "suggested_title": "Bombardier Beetle Fires 100\u00b0C Chemical Explosions Like a Jet Engine #Shorts",
+      "unique_angle": "Focus on the micro-engineering of its abdominal combustion chamber: it mixes separate chemical tanks and uses rapid pulsing explosions (up to 500 pulses per second) to prevent cooking its own body while blasting 212\u00b0F liquid at attackers.",
+      "format": "short",
+      "source_subject": "Bombardier beetle",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Top trends show strong appetite for extreme animal adaptations, offensive/defensive physical mechanics, and fast micro-actions. While previous channel topics covered mechanical strikes and aquatic defense mechanisms, the bombardier beetle introduces a completely distinct biochemical propulsion mechanism that has spectacular macro footage readily available."
+    }
   }
 ]
