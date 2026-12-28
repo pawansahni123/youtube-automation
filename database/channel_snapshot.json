@@ -1,16 +1,464 @@
 {
-  "timestamp": "2026-12-21T11:03:00.466111+00:00",
+  "timestamp": "2026-12-28T12:10:54.463564+00:00",
   "source": "YouTube Data API v3 (public data)",
   "channel": {
     "id": "UCuTo_47D9JNduAByXvR4utg",
     "statistics": {
-      "viewCount": "85139",
-      "subscriberCount": "91",
+      "viewCount": "104385",
+      "subscriberCount": "100",
       "hiddenSubscriberCount": false,
-      "videoCount": "519"
+      "videoCount": "547"
     }
   },
   "videos": [
+    {
+      "id": "IlgwR_pKq-Q",
+      "snippet": {
+        "title": "How Owls Rotate Their Heads 270\u00b0 Without Cutting Blood Flow #Shorts",
+        "publishedAt": "2026-12-28T10:34:14Z"
+      },
+      "statistics": {
+        "viewCount": "40",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT30S"
+      }
+    },
+    {
+      "id": "-5KKLIeEtJM",
+      "snippet": {
+        "title": "Kingfishers Dive Underwater: How They Compensate for Light Refraction #Shorts",
+        "publishedAt": "2026-12-27T19:15:46Z"
+      },
+      "statistics": {
+        "viewCount": "381",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT25S"
+      }
+    },
+    {
+      "id": "NkHUc0i42To",
+      "snippet": {
+        "title": "Namaqua Sandgrouse Carries Water in Belly Feathers to Feed Chicks #Shorts",
+        "publishedAt": "2026-12-27T18:18:25Z"
+      },
+      "statistics": {
+        "viewCount": "921",
+        "likeCount": "6",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT32S"
+      }
+    },
+    {
+      "id": "CqqCI4I6qkY",
+      "snippet": {
+        "title": "Crocodile Death Roll Explained: How They Disembowel Prey Without Cutting Teeth #Shorts",
+        "publishedAt": "2026-12-27T12:15:36Z"
+      },
+      "statistics": {
+        "viewCount": "917",
+        "likeCount": "5",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT26S"
+      }
+    },
+    {
+      "id": "aCDi9cOz_dw",
+      "snippet": {
+        "title": "The Jesus Lizard's Secret: How Air Pockets Enable Water Running #Shorts",
+        "publishedAt": "2026-12-27T09:50:17Z"
+      },
+      "statistics": {
+        "viewCount": "1051",
+        "likeCount": "7",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT34S"
+      }
+    },
+    {
+      "id": "uUQto8Zj5pQ",
+      "snippet": {
+        "title": "Why a Chameleon\u2019s Tongue Fires Like a Crossbow \u2013 The Science Behind the Snap #Shorts",
+        "publishedAt": "2026-12-26T19:03:33Z"
+      },
+      "statistics": {
+        "viewCount": "257",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT25S"
+      }
+    },
+    {
+      "id": "9mhIH2kZa08",
+      "snippet": {
+        "title": "Flying Squirrel Glides 300 Feet Between Trees \u2013 No Wings Needed #Shorts",
+        "publishedAt": "2026-12-26T18:04:55Z"
+      },
+      "statistics": {
+        "viewCount": "312",
+        "likeCount": "5",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT24S"
+      }
+    },
+    {
+      "id": "SmMruiKJyUk",
+      "snippet": {
+        "title": "Pistol Shrimp's Bubble Shot Stuns Prey (210dB Sonic Boom) #Shorts",
+        "publishedAt": "2026-12-26T12:20:23Z"
+      },
+      "statistics": {
+        "viewCount": "1072",
+        "likeCount": "6",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT20S"
+      }
+    },
+    {
+      "id": "SfNpkaMbAQs",
+      "snippet": {
+        "title": "Praying Mantis Strike: Scythe-Like Front Legs, Not Hands #Shorts",
+        "publishedAt": "2026-12-26T09:38:08Z"
+      },
+      "statistics": {
+        "viewCount": "989",
+        "likeCount": "5",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT28S"
+      }
+    },
+    {
+      "id": "Jdh3cQwKiGc",
+      "snippet": {
+        "title": "Ostrich's Deadly Two-Leg Kick: 70 km/h Sprint, Fatal Strike #Shorts",
+        "publishedAt": "2026-12-25T20:18:18Z"
+      },
+      "statistics": {
+        "viewCount": "986",
+        "likeCount": "12",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT28S"
+      }
+    },
+    {
+      "id": "beqNszKsK0M",
+      "snippet": {
+        "title": "Thorny Devil's Water Trick: How a Desert Lizard Drinks Through Its Feet #Shorts",
+        "publishedAt": "2026-12-25T19:13:32Z"
+      },
+      "statistics": {
+        "viewCount": "172",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT29S"
+      }
+    },
+    {
+      "id": "Ne_1tFKafRk",
+      "snippet": {
+        "title": "The Shrimp Punch So Fast It Creates Light #Shorts",
+        "publishedAt": "2026-12-25T12:38:50Z"
+      },
+      "statistics": {
+        "viewCount": "102",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT25S"
+      }
+    },
+    {
+      "id": "YcqVZGjbjBM",
+      "snippet": {
+        "title": "How a Peregrine Falcon Survives 240\u202fMPH Dives \u2013 The Secret of Its Nostril Baffles #Shorts",
+        "publishedAt": "2026-12-25T09:48:02Z"
+      },
+      "statistics": {
+        "viewCount": "548",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT31S"
+      }
+    },
+    {
+      "id": "uVT0A0GjXNs",
+      "snippet": {
+        "title": "Why Lions Can't Crack a Pangolin #Shorts",
+        "publishedAt": "2026-12-24T20:20:07Z"
+      },
+      "statistics": {
+        "viewCount": "134",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT33S"
+      }
+    },
+    {
+      "id": "rK1wBJIJR0c",
+      "snippet": {
+        "title": "How Archerfish Beat Refraction to Hit Aerial Prey #Shorts",
+        "publishedAt": "2026-12-24T19:26:31Z"
+      },
+      "statistics": {
+        "viewCount": "917",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT30S"
+      }
+    },
+    {
+      "id": "tTALBzVbsTQ",
+      "snippet": {
+        "title": "Crocodile Death Roll: How a Locking Bite Tears Prey in Seconds #Shorts",
+        "publishedAt": "2026-12-24T12:56:36Z"
+      },
+      "statistics": {
+        "viewCount": "1007",
+        "likeCount": "9",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT30S"
+      }
+    },
+    {
+      "id": "EysfGGCBXDE",
+      "snippet": {
+        "title": "Aardvark Chisel Claws Crack Termite Mounds #Shorts",
+        "publishedAt": "2026-12-24T09:34:32Z"
+      },
+      "statistics": {
+        "viewCount": "1006",
+        "likeCount": "10",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT28S"
+      }
+    },
+    {
+      "id": "64Jzu-xJhqs",
+      "snippet": {
+        "title": "Mantis Shrimp's Bullet\u2011Speed Punch: The Ocean's Fastest Fist #Shorts",
+        "publishedAt": "2026-12-23T20:09:06Z"
+      },
+      "statistics": {
+        "viewCount": "57",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT31S"
+      }
+    },
+    {
+      "id": "mEqrvB2nAxw",
+      "snippet": {
+        "title": "The Science Behind Honey Badgers' 2-Hour Snake Bite Coma #Shorts",
+        "publishedAt": "2026-12-23T19:22:03Z"
+      },
+      "statistics": {
+        "viewCount": "976",
+        "likeCount": "6",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT28S"
+      }
+    },
+    {
+      "id": "NyrsaITjQh8",
+      "snippet": {
+        "title": "How Elephants Drink Water Without Touching It | The Trunk Water Pump #Shorts",
+        "publishedAt": "2026-12-23T12:58:08Z"
+      },
+      "statistics": {
+        "viewCount": "892",
+        "likeCount": "8",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT25S"
+      }
+    },
+    {
+      "id": "fmMVoBNGdFY",
+      "snippet": {
+        "title": "Platypus Hunts with Electricity \u2013 The Sixth Sense in Its Bill #Shorts",
+        "publishedAt": "2026-12-23T09:34:47Z"
+      },
+      "statistics": {
+        "viewCount": "45",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT44S"
+      }
+    },
+    {
+      "id": "qRUTe8IAYug",
+      "snippet": {
+        "title": "Dung Beetle Uses the Milky Way as a GPS #Shorts",
+        "publishedAt": "2026-12-22T20:42:31Z"
+      },
+      "statistics": {
+        "viewCount": "82",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT23S"
+      }
+    },
+    {
+      "id": "Cxf9qDvJiFs",
+      "snippet": {
+        "title": "Electric Eels Use 860\u2011Volt Doublet Pulses to Hijack Prey Nerves \u2013 Not Just Shock #Shorts",
+        "publishedAt": "2026-12-22T19:43:36Z"
+      },
+      "statistics": {
+        "viewCount": "53",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT32S"
+      }
+    },
+    {
+      "id": "Z3g0GMURsQU",
+      "snippet": {
+        "title": "Archerfish Physics: How a Tiny Fish Calculates Snell's Law Before Meals #Shorts",
+        "publishedAt": "2026-12-22T13:14:48Z"
+      },
+      "statistics": {
+        "viewCount": "57",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT27S"
+      }
+    },
+    {
+      "id": "TnaO__FujQs",
+      "snippet": {
+        "title": "Octopus Squeezes Through Hole Smaller Than Its Head \u2013 No Bones Needed #Shorts",
+        "publishedAt": "2026-12-22T09:59:55Z"
+      },
+      "statistics": {
+        "viewCount": "968",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT25S"
+      }
+    },
+    {
+      "id": "nNNWByiNLgM",
+      "snippet": {
+        "title": "Dolphins Build Bubble Nets to Trap Fish \u2013 Aerial Hunting #Shorts",
+        "publishedAt": "2026-12-21T22:23:10Z"
+      },
+      "statistics": {
+        "viewCount": "959",
+        "likeCount": "7",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT24S"
+      }
+    },
+    {
+      "id": "lc4Tv1v-kRw",
+      "snippet": {
+        "title": "How This Desert Lizard Drinks Water Through Its Feet #Shorts",
+        "publishedAt": "2026-12-21T21:30:56Z"
+      },
+      "statistics": {
+        "viewCount": "568",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT29S"
+      }
+    },
+    {
+      "id": "wdufam07gHs",
+      "snippet": {
+        "title": "Secretarybird Stomps Cobras in 15 Milliseconds - Five Times Its Body Weight! #Shorts",
+        "publishedAt": "2026-12-21T13:26:40Z"
+      },
+      "statistics": {
+        "viewCount": "3104",
+        "likeCount": "10",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "contentDetails": {
+        "duration": "PT32S"
+      }
+    },
     {
       "id": "HvN1a5_UTL8",
       "snippet": {
@@ -18,7 +466,7 @@
         "publishedAt": "2026-12-20T19:01:02Z"
       },
       "statistics": {
-        "viewCount": "776",
+        "viewCount": "980",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -34,8 +482,8 @@
         "publishedAt": "2026-12-20T17:47:16Z"
       },
       "statistics": {
-        "viewCount": "913",
-        "likeCount": "8",
+        "viewCount": "995",
+        "likeCount": "10",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -50,8 +498,8 @@
         "publishedAt": "2026-12-20T11:19:25Z"
       },
       "statistics": {
-        "viewCount": "739",
-        "likeCount": "3",
+        "viewCount": "903",
+        "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -66,7 +514,7 @@
         "publishedAt": "2026-12-19T18:50:45Z"
       },
       "statistics": {
-        "viewCount": "1011",
+        "viewCount": "1001",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -82,7 +530,7 @@
         "publishedAt": "2026-12-19T17:20:12Z"
       },
       "statistics": {
-        "viewCount": "70",
+        "viewCount": "74",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -98,7 +546,7 @@
         "publishedAt": "2026-12-19T08:40:28Z"
       },
       "statistics": {
-        "viewCount": "856",
+        "viewCount": "858",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -114,7 +562,7 @@
         "publishedAt": "2026-12-18T19:22:55Z"
       },
       "statistics": {
-        "viewCount": "918",
+        "viewCount": "921",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -162,7 +610,7 @@
         "publishedAt": "2026-12-18T08:50:33Z"
       },
       "statistics": {
-        "viewCount": "54",
+        "viewCount": "56",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -178,7 +626,7 @@
         "publishedAt": "2026-12-17T19:17:32Z"
       },
       "statistics": {
-        "viewCount": "477",
+        "viewCount": "483",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -194,7 +642,7 @@
         "publishedAt": "2026-12-17T18:19:01Z"
       },
       "statistics": {
-        "viewCount": "15",
+        "viewCount": "16",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -210,7 +658,7 @@
         "publishedAt": "2026-12-17T11:59:23Z"
       },
       "statistics": {
-        "viewCount": "194",
+        "viewCount": "195",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -226,8 +674,8 @@
         "publishedAt": "2026-12-17T09:18:53Z"
       },
       "statistics": {
-        "viewCount": "144",
-        "likeCount": "1",
+        "viewCount": "145",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -242,7 +690,7 @@
         "publishedAt": "2026-12-16T22:29:12Z"
       },
       "statistics": {
-        "viewCount": "981",
+        "viewCount": "989",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -258,7 +706,7 @@
         "publishedAt": "2026-12-16T21:36:16Z"
       },
       "statistics": {
-        "viewCount": "69",
+        "viewCount": "70",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -274,7 +722,7 @@
         "publishedAt": "2026-12-16T16:27:16Z"
       },
       "statistics": {
-        "viewCount": "377",
+        "viewCount": "381",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -290,7 +738,7 @@
         "publishedAt": "2026-12-16T14:12:46Z"
       },
       "statistics": {
-        "viewCount": "979",
+        "viewCount": "980",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -322,7 +770,7 @@
         "publishedAt": "2026-12-16T06:06:58Z"
       },
       "statistics": {
-        "viewCount": "121",
+        "viewCount": "125",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -370,7 +818,7 @@
         "publishedAt": "2026-12-15T10:40:00Z"
       },
       "statistics": {
-        "viewCount": "105",
+        "viewCount": "107",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -386,7 +834,7 @@
         "publishedAt": "2026-12-14T23:07:24Z"
       },
       "statistics": {
-        "viewCount": "1011",
+        "viewCount": "1018",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -418,7 +866,7 @@
         "publishedAt": "2026-12-14T18:06:58Z"
       },
       "statistics": {
-        "viewCount": "1010",
+        "viewCount": "1013",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -466,7 +914,7 @@
         "publishedAt": "2026-12-13T16:40:51Z"
       },
       "statistics": {
-        "viewCount": "1009",
+        "viewCount": "1010",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -498,7 +946,7 @@
         "publishedAt": "2026-12-12T07:19:15Z"
       },
       "statistics": {
-        "viewCount": "1133",
+        "viewCount": "1134",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -514,7 +962,7 @@
         "publishedAt": "2026-12-12T06:04:17Z"
       },
       "statistics": {
-        "viewCount": "938",
+        "viewCount": "939",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -530,7 +978,7 @@
         "publishedAt": "2026-12-11T07:16:25Z"
       },
       "statistics": {
-        "viewCount": "1020",
+        "viewCount": "1021",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -546,7 +994,7 @@
         "publishedAt": "2026-12-11T06:04:15Z"
       },
       "statistics": {
-        "viewCount": "689",
+        "viewCount": "691",
         "likeCount": "16",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -642,7 +1090,7 @@
         "publishedAt": "2026-12-09T19:37:18Z"
       },
       "statistics": {
-        "viewCount": "539",
+        "viewCount": "540",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -722,7 +1170,7 @@
         "publishedAt": "2026-12-08T14:11:38Z"
       },
       "statistics": {
-        "viewCount": "6",
+        "viewCount": "7",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -770,7 +1218,7 @@
         "publishedAt": "2026-12-08T03:57:53Z"
       },
       "statistics": {
-        "viewCount": "3",
+        "viewCount": "5",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -802,7 +1250,7 @@
         "publishedAt": "2026-12-07T17:50:29Z"
       },
       "statistics": {
-        "viewCount": "15",
+        "viewCount": "18",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -818,7 +1266,7 @@
         "publishedAt": "2026-12-07T12:33:28Z"
       },
       "statistics": {
-        "viewCount": "9",
+        "viewCount": "11",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -850,7 +1298,7 @@
         "publishedAt": "2026-12-06T21:01:08Z"
       },
       "statistics": {
-        "viewCount": "20",
+        "viewCount": "22",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -882,7 +1330,7 @@
         "publishedAt": "2026-12-06T11:45:55Z"
       },
       "statistics": {
-        "viewCount": "2",
+        "viewCount": "3",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -898,7 +1346,7 @@
         "publishedAt": "2026-12-06T11:45:31Z"
       },
       "statistics": {
-        "viewCount": "56",
+        "viewCount": "59",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -930,7 +1378,7 @@
         "publishedAt": "2026-12-05T22:19:16Z"
       },
       "statistics": {
-        "viewCount": "314",
+        "viewCount": "316",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -978,7 +1426,7 @@
         "publishedAt": "2026-12-05T11:40:59Z"
       },
       "statistics": {
-        "viewCount": "74",
+        "viewCount": "75",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1058,7 +1506,7 @@
         "publishedAt": "2026-12-04T21:32:07Z"
       },
       "statistics": {
-        "viewCount": "678",
+        "viewCount": "679",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1074,7 +1522,7 @@
         "publishedAt": "2026-12-04T06:24:49Z"
       },
       "statistics": {
-        "viewCount": "878",
+        "viewCount": "879",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1122,7 +1570,7 @@
         "publishedAt": "2026-12-03T17:13:36Z"
       },
       "statistics": {
-        "viewCount": "8",
+        "viewCount": "9",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1234,7 +1682,7 @@
         "publishedAt": "2026-12-02T13:11:52Z"
       },
       "statistics": {
-        "viewCount": "159",
+        "viewCount": "160",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1346,7 +1794,7 @@
         "publishedAt": "2026-12-01T02:53:29Z"
       },
       "statistics": {
-        "viewCount": "4",
+        "viewCount": "5",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1362,7 +1810,7 @@
         "publishedAt": "2026-11-30T17:23:26Z"
       },
       "statistics": {
-        "viewCount": "89",
+        "viewCount": "90",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1410,7 +1858,7 @@
         "publishedAt": "2026-11-29T22:33:20Z"
       },
       "statistics": {
-        "viewCount": "97",
+        "viewCount": "101",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1426,7 +1874,7 @@
         "publishedAt": "2026-11-29T22:32:55Z"
       },
       "statistics": {
-        "viewCount": "488",
+        "viewCount": "489",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1442,7 +1890,7 @@
         "publishedAt": "2026-11-29T20:55:01Z"
       },
       "statistics": {
-        "viewCount": "17",
+        "viewCount": "18",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1522,7 +1970,7 @@
         "publishedAt": "2026-11-28T22:17:14Z"
       },
       "statistics": {
-        "viewCount": "30",
+        "viewCount": "31",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1618,7 +2066,7 @@
         "publishedAt": "2026-11-27T21:40:20Z"
       },
       "statistics": {
-        "viewCount": "68",
+        "viewCount": "69",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1650,7 +2098,7 @@
         "publishedAt": "2026-11-27T11:47:13Z"
       },
       "statistics": {
-        "viewCount": "46",
+        "viewCount": "50",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1666,7 +2114,7 @@
         "publishedAt": "2026-11-27T11:47:11Z"
       },
       "statistics": {
-        "viewCount": "65",
+        "viewCount": "68",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1698,7 +2146,7 @@
         "publishedAt": "2026-11-26T11:59:07Z"
       },
       "statistics": {
-        "viewCount": "19",
+        "viewCount": "23",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1778,7 +2226,7 @@
         "publishedAt": "2026-11-25T16:01:45Z"
       },
       "statistics": {
-        "viewCount": "65",
+        "viewCount": "66",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1826,7 +2274,7 @@
         "publishedAt": "2026-11-24T23:55:15Z"
       },
       "statistics": {
-        "viewCount": "37",
+        "viewCount": "40",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1922,7 +2370,7 @@
         "publishedAt": "2026-11-24T00:17:15Z"
       },
       "statistics": {
-        "viewCount": "49",
+        "viewCount": "54",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1938,7 +2386,7 @@
         "publishedAt": "2026-11-23T16:39:42Z"
       },
       "statistics": {
-        "viewCount": "66",
+        "viewCount": "67",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2114,7 +2562,7 @@
         "publishedAt": "2026-11-21T13:47:48Z"
       },
       "statistics": {
-        "viewCount": "143",
+        "viewCount": "144",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2146,7 +2594,7 @@
         "publishedAt": "2026-11-21T11:01:06Z"
       },
       "statistics": {
-        "viewCount": "61",
+        "viewCount": "62",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2162,7 +2610,7 @@
         "publishedAt": "2026-11-21T07:58:47Z"
       },
       "statistics": {
-        "viewCount": "63",
+        "viewCount": "64",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2226,7 +2674,7 @@
         "publishedAt": "2026-11-20T14:22:33Z"
       },
       "statistics": {
-        "viewCount": "19",
+        "viewCount": "27",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2274,7 +2722,7 @@
         "publishedAt": "2026-11-19T23:00:20Z"
       },
       "statistics": {
-        "viewCount": "57",
+        "viewCount": "63",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2402,7 +2850,7 @@
         "publishedAt": "2026-11-18T20:54:51Z"
       },
       "statistics": {
-        "viewCount": "26",
+        "viewCount": "27",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2434,7 +2882,7 @@
         "publishedAt": "2026-11-18T11:18:24Z"
       },
       "statistics": {
-        "viewCount": "40",
+        "viewCount": "42",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2450,7 +2898,7 @@
         "publishedAt": "2026-11-18T11:18:10Z"
       },
       "statistics": {
-        "viewCount": "46",
+        "viewCount": "47",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2498,7 +2946,7 @@
         "publishedAt": "2026-11-17T21:18:15Z"
       },
       "statistics": {
-        "viewCount": "66",
+        "viewCount": "67",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2546,7 +2994,7 @@
         "publishedAt": "2026-11-17T11:40:14Z"
       },
       "statistics": {
-        "viewCount": "41",
+        "viewCount": "42",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2578,7 +3026,7 @@
         "publishedAt": "2026-11-16T23:50:22Z"
       },
       "statistics": {
-        "viewCount": "393",
+        "viewCount": "394",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2690,7 +3138,7 @@
         "publishedAt": "2026-11-15T19:17:13Z"
       },
       "statistics": {
-        "viewCount": "12",
+        "viewCount": "13",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2738,7 +3186,7 @@
         "publishedAt": "2026-11-15T10:33:16Z"
       },
       "statistics": {
-        "viewCount": "313",
+        "viewCount": "319",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2770,7 +3218,7 @@
         "publishedAt": "2026-11-14T19:57:03Z"
       },
       "statistics": {
-        "viewCount": "32",
+        "viewCount": "36",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2786,7 +3234,7 @@
         "publishedAt": "2026-11-14T18:33:41Z"
       },
       "statistics": {
-        "viewCount": "39",
+        "viewCount": "40",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2818,7 +3266,7 @@
         "publishedAt": "2026-11-14T09:53:49Z"
       },
       "statistics": {
-        "viewCount": "31",
+        "viewCount": "32",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2866,7 +3314,7 @@
         "publishedAt": "2026-11-13T21:21:53Z"
       },
       "statistics": {
-        "viewCount": "89",
+        "viewCount": "90",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2946,7 +3394,7 @@
         "publishedAt": "2026-11-12T21:58:54Z"
       },
       "statistics": {
-        "viewCount": "67",
+        "viewCount": "68",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3090,7 +3538,7 @@
         "publishedAt": "2026-11-11T10:20:40Z"
       },
       "statistics": {
-        "viewCount": "1234",
+        "viewCount": "1235",
         "likeCount": "21",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3266,7 +3714,7 @@
         "publishedAt": "2026-11-08T18:09:58Z"
       },
       "statistics": {
-        "viewCount": "23",
+        "viewCount": "24",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3490,7 +3938,7 @@
         "publishedAt": "2026-11-05T21:33:27Z"
       },
       "statistics": {
-        "viewCount": "165",
+        "viewCount": "167",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3634,7 +4082,7 @@
         "publishedAt": "2026-11-04T10:22:16Z"
       },
       "statistics": {
-        "viewCount": "100",
+        "viewCount": "103",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3650,7 +4098,7 @@
         "publishedAt": "2026-11-04T10:21:50Z"
       },
       "statistics": {
-        "viewCount": "6",
+        "viewCount": "7",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3906,7 +4354,7 @@
         "publishedAt": "2026-11-01T10:17:51Z"
       },
       "statistics": {
-        "viewCount": "30",
+        "viewCount": "31",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4178,7 +4626,7 @@
         "publishedAt": "2026-10-28T09:32:33Z"
       },
       "statistics": {
-        "viewCount": "30",
+        "viewCount": "32",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4194,7 +4642,7 @@
         "publishedAt": "2026-10-28T09:32:32Z"
       },
       "statistics": {
-        "viewCount": "6",
+        "viewCount": "7",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4546,7 +4994,7 @@
         "publishedAt": "2026-10-21T17:35:26Z"
       },
       "statistics": {
-        "viewCount": "38",
+        "viewCount": "50",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4562,7 +5010,7 @@
         "publishedAt": "2026-10-21T10:34:08Z"
       },
       "statistics": {
-        "viewCount": "82",
+        "viewCount": "84",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4802,7 +5250,7 @@
         "publishedAt": "2026-10-18T09:49:49Z"
       },
       "statistics": {
-        "viewCount": "877",
+        "viewCount": "878",
         "likeCount": "21",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4818,7 +5266,7 @@
         "publishedAt": "2026-10-17T15:51:02Z"
       },
       "statistics": {
-        "viewCount": "455",
+        "viewCount": "465",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4930,7 +5378,7 @@
         "publishedAt": "2026-10-15T15:37:25Z"
       },
       "statistics": {
-        "viewCount": "113",
+        "viewCount": "115",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4962,7 +5410,7 @@
         "publishedAt": "2026-10-15T10:12:23Z"
       },
       "statistics": {
-        "viewCount": "497",
+        "viewCount": "499",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5154,7 +5602,7 @@
         "publishedAt": "2026-10-10T09:18:01Z"
       },
       "statistics": {
-        "viewCount": "156",
+        "viewCount": "160",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5442,7 +5890,7 @@
         "publishedAt": "2026-10-04T11:17:36Z"
       },
       "statistics": {
-        "viewCount": "48",
+        "viewCount": "49",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5698,8 +6146,8 @@
         "publishedAt": "2026-09-28T09:12:07Z"
       },
       "statistics": {
-        "viewCount": "97",
-        "likeCount": "1",
+        "viewCount": "104",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -5810,7 +6258,7 @@
         "publishedAt": "2026-09-25T10:32:04Z"
       },
       "statistics": {
-        "viewCount": "167",
+        "viewCount": "168",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6130,7 +6578,7 @@
         "publishedAt": "2026-09-19T09:45:35Z"
       },
       "statistics": {
-        "viewCount": "374",
+        "viewCount": "377",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6370,7 +6818,7 @@
         "publishedAt": "2026-09-13T10:29:58Z"
       },
       "statistics": {
-        "viewCount": "177",
+        "viewCount": "178",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6594,7 +7042,7 @@
         "publishedAt": "2026-09-07T10:38:26Z"
       },
       "statistics": {
-        "viewCount": "45",
+        "viewCount": "46",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6626,7 +7074,7 @@
         "publishedAt": "2026-09-07T07:51:38Z"
       },
       "statistics": {
-        "viewCount": "165",
+        "viewCount": "166",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6946,7 +7394,7 @@
         "publishedAt": "2026-08-29T11:56:04Z"
       },
       "statistics": {
-        "viewCount": "126",
+        "viewCount": "127",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7074,7 +7522,7 @@
         "publishedAt": "2026-08-25T03:49:18Z"
       },
       "statistics": {
-        "viewCount": "32",
+        "viewCount": "34",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
