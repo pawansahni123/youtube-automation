@@ -3397,5 +3397,41 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-29T14:24:33.811815+00:00",
+    "topic": {
+      "chosen_topic": "Bottlenose dolphin carrying a marine sponge on its snout to forage",
+      "suggested_title": "Dolphins Carry Sponges on Their Snouts to Forage \u2013 Tool Use #Shorts",
+      "unique_angle": "A bottlenose dolphin uses a marine sponge as a portable foraging tool, covering its snout to protect it while probing for fish",
+      "format": "short",
+      "source_subject": "Bottlenose dolphin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual tool-use behavior is a different mechanism from the recent bubble-net picks and has a closely related supplied example."
+    },
+    "short_script": {
+      "title": "Bottlenose Dolphin Uses Sponge on Snout to Forage \u2013 Tool Use #Shorts",
+      "estimated_word_count": 66,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Dolphin wears sea sponge on snout",
+          "visual_suggestion": "Frame one: Bottlenose dolphin placing marine sponge over rostrum"
+        },
+        {
+          "label": "Payoff",
+          "narration": "The sponge protects the rostrum while foraging.",
+          "visual_suggestion": "Close-up of rostrum with marine sponge"
+        },
+        {
+          "label": "Explanation",
+          "narration": "Wild bottlenose dolphins in Shark Bay place a marine sponge over their rostrum to protect it while searching for food along the sandy seafloor. The sponge is placed over the rostrum, and this protects the rostrum while the dolphin searches for food along the sandy seafloor. The sponge protects the rostrum while foraging.",
+          "visual_suggestion": "Shark Bay dolphins placing marine sponges over rostrum while searching seafloor"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

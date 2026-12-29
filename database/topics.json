@@ -7215,5 +7215,92 @@
       "matched_keyword": "amazing animal facts",
       "reasoning": "Venomous snake content is driving the highest viral velocity in current trends (over 19,000 views/hour), and internal analytics show cobra-related topics perform exceptionally well. Focusing on the fluid-dynamics and muscular oscillation mechanism provides fresh, observable science backed by abundant slow-motion stock footage."
     }
+  },
+  {
+    "timestamp": "2026-12-29T14:12:37.219155+00:00",
+    "candidates_considered": [
+      {
+        "title": "Saw Scaled Viper Funny Facts In Tamil|#tamil #shorts #facts #tamilshorts #shortvideo",
+        "channel": "@ThinkWithStar",
+        "video_id": "_FXXhMYQULU",
+        "views": 533203,
+        "hours_since_published": 26.5,
+        "velocity_score": 20152.22,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "\ud83d\udd25\u09b8\u09be\u09af\u09bc\u09c7\u09a8\u09cd\u09b8\u09c7\u09b0 \u09e9\u099f\u09bf \u0985\u09b8\u09be\u09a7\u09be\u09b0\u09a3 \u09ae\u09cd\u09af\u09be\u099c\u09bf\u0995 \u099f\u09cd\u09b0\u09bf\u0995\u09b8! \ud83d\ude31 #shorts #ytshorts",
+        "channel": " \u2022 \u09b0\u09b9\u09b8\u09cd\u09af \u09ac\u09be\u0982\u09b2\u09be \u2022",
+        "video_id": "9AqqIPN_Pvg",
+        "views": 31283,
+        "hours_since_published": 6.6,
+        "velocity_score": 4775.12,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "The McDonald's Widow Who Secretly Sent $15M to Grand Forks | True Kindness Story",
+        "channel": "evolore_media",
+        "video_id": "dDNjumtd2Xk",
+        "views": 71810,
+        "hours_since_published": 22.8,
+        "velocity_score": 3150.52,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "He Threw Her To The COWS... Then He Came BACK \ud83d\udc04\ud83d\udc94\ud83e\udd7a",
+        "channel": "Sam",
+        "video_id": "KX3jUFaoOi4",
+        "views": 114291,
+        "hours_since_published": 44.0,
+        "velocity_score": 2594.95,
+        "matched_keyword": "inspiring true stories"
+      },
+      {
+        "title": "\u09ed\u099f\u09bf \u0985\u09ac\u09bf\u09b6\u09cd\u09ac\u09be\u09b8\u09cd\u09af \u09ac\u09bf\u099c\u09cd\u099e\u09be\u09a8 \u09aa\u09b0\u09c0\u0995\u09cd\u09b7\u09be \u09af\u09be \u09a6\u09c7\u0996\u09c7 \u0985\u09ac\u09be\u0995 \u09b9\u09ac\u09c7\u09a8! \ud83d\ude31 | Amazing Science Experiments #Shorts",
+        "channel": "DigitazShorts",
+        "video_id": "Mw1b-W-kZrc",
+        "views": 85898,
+        "hours_since_published": 47.4,
+        "velocity_score": 1810.59,
+        "matched_keyword": "fun science facts"
+      },
+      {
+        "title": "\u0c2e\u0c3e\u0c30\u0c4d\u0c15\u0c4b\u0c30\u0c4d \u0c1c\u0c40\u0c35\u0c28 \u0c2a\u0c4b\u0c30\u0c3e\u0c1f\u0c02! \ud83d\udc10\ud83d\udd25 | Markhor \u2013 Mountain Survivor | Part 5",
+        "channel": "Saijuno360",
+        "video_id": "0b5Ya9sHTSI",
+        "views": 56578,
+        "hours_since_published": 34.5,
+        "velocity_score": 1637.9,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "The Miraculous Growth of Giant Animals!\u00a0#animal #youtubeshorts",
+        "channel": "Incredible World Journeys",
+        "video_id": "TLobbOMsFuc",
+        "views": 35107,
+        "hours_since_published": 21.7,
+        "velocity_score": 1617.57,
+        "matched_keyword": "amazing animal facts"
+      },
+      {
+        "title": "Let's Create This Animal !",
+        "channel": "Stay4Facto ",
+        "video_id": "lbNxHemiKh0",
+        "views": 38326,
+        "hours_since_published": 25.5,
+        "velocity_score": 1500.05,
+        "matched_keyword": "amazing animal facts"
+      }
+    ],
+    "chosen": {
+      "chosen_topic": "Bottlenose dolphin carrying a marine sponge on its snout to forage",
+      "suggested_title": "Dolphins Carry Sponges on Their Snouts to Forage \u2013 Tool Use #Shorts",
+      "unique_angle": "A bottlenose dolphin uses a marine sponge as a portable foraging tool, covering its snout to protect it while probing for fish",
+      "format": "short",
+      "source_subject": "Bottlenose dolphin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual tool-use behavior is a different mechanism from the recent bubble-net picks and has a closely related supplied example."
+    }
   }
 ]

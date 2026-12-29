@@ -3747,5 +3747,43 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-29T14:25:36.409267+00:00",
+    "topic": {
+      "chosen_topic": "Bottlenose dolphin carrying a marine sponge on its snout to forage",
+      "suggested_title": "Dolphins Carry Sponges on Their Snouts to Forage \u2013 Tool Use #Shorts",
+      "unique_angle": "A bottlenose dolphin uses a marine sponge as a portable foraging tool, covering its snout to protect it while probing for fish",
+      "format": "short",
+      "source_subject": "Bottlenose dolphin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual tool-use behavior is a different mechanism from the recent bubble-net picks and has a closely related supplied example."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Frame one Bottlenose dolphin placing marine"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Frame one Bottlenose dolphin placing marine",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "bottlenose dolphin marine sponge snout Shark Bay dolphins"
+      }
+    ],
+    "long_media": []
   }
 ]

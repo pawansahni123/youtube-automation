@@ -4286,5 +4286,65 @@
       ]
     },
     "script_timestamp": "2026-12-29T09:59:39.174723+00:00"
+  },
+  {
+    "timestamp": "2026-12-29T14:27:45.209261+00:00",
+    "topic": {
+      "chosen_topic": "Bottlenose dolphin carrying a marine sponge on its snout to forage",
+      "suggested_title": "Dolphins Carry Sponges on Their Snouts to Forage \u2013 Tool Use #Shorts",
+      "unique_angle": "A bottlenose dolphin uses a marine sponge as a portable foraging tool, covering its snout to protect it while probing for fish",
+      "format": "short",
+      "source_subject": "Bottlenose dolphin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual tool-use behavior is a different mechanism from the recent bubble-net picks and has a closely related supplied example."
+    },
+    "seo": {
+      "title_variants": [
+        {
+          "title": "Bottlenose Dolphin Uses Sponge on Snout to Forage for Fish",
+          "why": "Directly names the species, the tool (sponge), and the purpose (foraging for fish), matching the core query and appealing to viewers."
+        },
+        {
+          "title": "Marine Sponge Tool: Dolphin Covers Rostrum While Probing Sandy Seafloor in Shark Bay",
+          "why": "Highlights the unusual behavior and specific location, creating curiosity and emphasizing the novel aspect of tool use in wild dolphins."
+        },
+        {
+          "title": "Cetacean Tool Use Discovered: Dolphin Places Sponge Over Snout to Hunt Food",
+          "why": "Frames the finding as a scientific breakthrough in animal tool use and cultural learning, attracting an audience interested in marine mammal behavior."
+        }
+      ],
+      "recommended_title_index": 0,
+      "description": "Did you know a bottlenose dolphin carries a tiny sea sponge over its snout when it searches for food? In Shark Bay, wild dolphins place a marine sponge on their rostrum to protect it while probing the sandy seafloor for fish and other prey. This behavior shows that cetaceans can use objects as tools, and mothers directly teach their calves, offering rare evidence of cultural learning in marine mammals.\n\nStay tuned for more surprising animal tricks and science behind wild wildlife. Subscribe to our channel for daily marine biology discoveries and dolphin behavior videos! #BottlenoseDolphin #MarineSponge #ToolUse #SharkBay #OceanResearch #Wildlife #ScienceFacts #YouTubeShorts",
+      "tags": [
+        "bottlenose dolphin",
+        "dolphin",
+        "marine sponge",
+        "tool use",
+        "cetacean",
+        "Shark Bay",
+        "foraging",
+        "ocean",
+        "behavior study",
+        "wild animal",
+        "animal intelligence",
+        "marine mammals",
+        "coastal ecology",
+        "shark bay dolphin",
+        "sponge protection",
+        "evolutionary adaptation",
+        "social learning",
+        "marine biology",
+        "short video",
+        "wildlife documentary"
+      ],
+      "hashtags": [
+        "#BottlenoseDolphin",
+        "#MarineSponge",
+        "#ToolUse",
+        "#SharkBay"
+      ]
+    },
+    "script_timestamp": "2026-12-29T14:24:33.811815+00:00"
   }
 ]

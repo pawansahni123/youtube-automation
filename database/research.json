@@ -4432,5 +4432,56 @@
         "url": "https://en.wikipedia.org/wiki/Spitting_cobra"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-29T14:15:23.290664+00:00",
+    "topic": {
+      "chosen_topic": "Bottlenose dolphin carrying a marine sponge on its snout to forage",
+      "suggested_title": "Dolphins Carry Sponges on Their Snouts to Forage \u2013 Tool Use #Shorts",
+      "unique_angle": "A bottlenose dolphin uses a marine sponge as a portable foraging tool, covering its snout to protect it while probing for fish",
+      "format": "short",
+      "source_subject": "Bottlenose dolphin",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "This unusual tool-use behavior is a different mechanism from the recent bubble-net picks and has a closely related supplied example."
+    },
+    "research": {
+      "core_fact": "Wild bottlenose dolphins in Shark Bay place marine sponges over their rostra to protect them while searching for food along the sandy seafloor.",
+      "source_excerpt": "In Shark Bay, off Western Australia, dolphins place a marine sponge on their rostrum, presumably to protect it when searching for food on the sandy sea bottom.",
+      "long_plan": null,
+      "hook_ideas": [
+        "Why is this wild dolphin wearing a sea sponge on its nose?",
+        "This dolphin isn't playing\u2014that sponge on its snout is actually a tool.",
+        "Did you know dolphins wear protective gear when hunting on the seafloor?"
+      ],
+      "key_facts": [
+        {
+          "fact": "Bottlenose dolphins use marine sponges as physical shields to forage for food sources they normally could not access.",
+          "why_it_matters": "It proves that cetaceans are capable of complex, purposeful tool use in the wild."
+        },
+        {
+          "fact": "Dolphin mothers teach this sponging technique directly to their calves.",
+          "why_it_matters": "It provides rare evidence of cultural learning and generational knowledge transfer in marine mammals."
+        }
+      ],
+      "supporting_points": [
+        "The sponge fits snugly over the dolphin's rostrum, serving as a protective cushion while poking through rough sand and coral.",
+        "This behavior allows dolphins to safely uncover prey buried in abrasive substrate without injuring their sensitive snouts.",
+        "First recorded in 1997, this unique foraging habit is predominantly practiced by female dolphins.",
+        "The practice is localized to Shark Bay, Western Australia, showing how specific cultures can develop within isolated populations."
+      ],
+      "suggested_structure": [
+        "Hook: Close-up visual of a dolphin gliding along the seafloor with a sponge covering its snout.",
+        "Payoff: Explain that the dolphin is actively utilizing the sponge as a protective hunting tool.",
+        "Explanation: Detail how the sponge prevents scrapes while probing sandy sediment for bottom-dwelling prey.",
+        "Cultural Context: Highlight that this specialized skill is passed down socially from mothers to offspring.",
+        "Outro/CTA: Brief closing thought on marine intelligence and a subscribe prompt."
+      ],
+      "cta_suggestion": "Subscribe to discover more surprising ways wild animals use tools!",
+      "reference": {
+        "title": "Bottlenose dolphin",
+        "url": "https://en.wikipedia.org/wiki/Bottlenose_dolphin"
+      }
+    }
   }
 ]
