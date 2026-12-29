@@ -3356,5 +3356,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-29T09:59:39.174723+00:00",
+    "topic": {
+      "chosen_topic": "Spitting cobras expelling high-velocity venom streams up to two meters by contracting venom glands and oscillating their heads to blanket predator eyes in a defensive spray",
+      "suggested_title": "How Spitting Cobras Shoot Venom Like a Shotgun #Shorts",
+      "unique_angle": "Focuses on the hydraulic pressure inside the snake's venom glands and the 45-degree angled fang orifices that oscillate rapidly mid-shot to guarantee an accurate hit on a predator's eyes from six feet away.",
+      "format": "short",
+      "source_subject": "Spitting cobra",
+      "related_short_title": "Secretarybird Stomps Cobras in 15 Milliseconds - Five Times Its Body Weight! #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Venomous snake content is driving the highest viral velocity in current trends (over 19,000 views/hour), and internal analytics show cobra-related topics perform exceptionally well. Focusing on the fluid-dynamics and muscular oscillation mechanism provides fresh, observable science backed by abundant slow-motion stock footage."
+    },
+    "short_script": {
+      "title": "How Spitting Cobras Shoot Venom Like a Shotgun",
+      "estimated_word_count": 82,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This cobra shoots venom forward.",
+          "visual_suggestion": "spitting cobra expelling venom stream"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Muscles squeeze glands through forward-facing fang holes.",
+          "visual_suggestion": "macro close-up of cobra fangs releasing venom fluid"
+        },
+        {
+          "label": "Explanation",
+          "narration": "Instead of directing venom downward into a bite, these forward-facing openings project fluid straight out. When cornered, the snake contracts muscles directly around its venom glands, generating intense pressure to blast the toxungen up to two meters away.",
+          "visual_suggestion": "animated cross section of snake head showing muscles contracting around venom gland"
+        },
+        {
+          "label": "Consequence",
+          "narration": "This powerful muscular squeeze forces the fluid into a geometric spray pattern, consciously targeting an attacker's eyes with ninety percent accuracy. It transforms venom from an offensive bite into a precision defensive weapon.",
+          "visual_suggestion": "slow-motion view of venom spray expanding in mid-air toward camera"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

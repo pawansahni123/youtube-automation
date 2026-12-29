@@ -3702,5 +3702,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-29T09:59:53.027613+00:00",
+    "topic": {
+      "chosen_topic": "Spitting cobras expelling high-velocity venom streams up to two meters by contracting venom glands and oscillating their heads to blanket predator eyes in a defensive spray",
+      "suggested_title": "How Spitting Cobras Shoot Venom Like a Shotgun #Shorts",
+      "unique_angle": "Focuses on the hydraulic pressure inside the snake's venom glands and the 45-degree angled fang orifices that oscillate rapidly mid-shot to guarantee an accurate hit on a predator's eyes from six feet away.",
+      "format": "short",
+      "source_subject": "Spitting cobra",
+      "related_short_title": "Secretarybird Stomps Cobras in 15 Milliseconds - Five Times Its Body Weight! #Shorts",
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Venomous snake content is driving the highest viral velocity in current trends (over 19,000 views/hour), and internal analytics show cobra-related topics perform exceptionally well. Focusing on the fluid-dynamics and muscular oscillation mechanism provides fresh, observable science backed by abundant slow-motion stock footage."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "spitting cobra expelling venom stream"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "spitting cobra expelling venom stream",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "spitting cobra snake fangs venom animated cross section"
+      },
+      {
+        "section": 4,
+        "label": "Consequence",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "spitting cobra snake fangs venom slow motion view"
+      }
+    ],
+    "long_media": []
   }
 ]
