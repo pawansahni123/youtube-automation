@@ -3830,5 +3830,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-29T21:27:23.896732+00:00",
+    "topic": {
+      "chosen_topic": "Alpine ibex scaling near-vertical dam walls to lick mineral salts using specialized split hooves with rubbery traction pads and sharp outer rims",
+      "suggested_title": "Why Alpine Ibex Climb 90\u00b0 Dam Walls Without Falling #Shorts",
+      "unique_angle": "Focus on the biomechanics of their two-toed cloven hooves: hard outer rims that hook onto millimeter-wide masonry crevices paired with soft, concave rubbery center pads that act like suction cups to grip sheer 90-degree vertical surfaces.",
+      "format": "short",
+      "source_subject": "Alpine ibex",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Taps directly into the proven velocity around gravity-defying mountain ungulates (as seen in the trending Markhor short) and aligns with the channel's high-performing biomechanics format. The visual of goats walking sideways on an almost vertical man-made dam provides an immediate 3-second hook that readily translates into high retention on YouTube Shorts."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Alpine ibex climbing steep dam wall"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Alpine ibex climbing steep dam wall",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "Alpine ibex dam wall ibex hooves Macro shot of"
+      },
+      {
+        "section": 4,
+        "label": "Detail",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "Alpine ibex dam wall ibex hooves Female Alpine ibex"
+      }
+    ],
+    "long_media": []
   }
 ]
