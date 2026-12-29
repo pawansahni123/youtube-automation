@@ -3433,5 +3433,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-29T20:28:04.452859+00:00",
+    "topic": {
+      "chosen_topic": "Flying snake (Chrysopelea) aerial undulation gliding \u2014 flattening its body into a concave airfoil and undulating to stabilize controlled glides over 100 meters without limbs",
+      "suggested_title": "This Snake Flattens Into a Wing to Glide 100 Meters #Shorts",
+      "unique_angle": "Reveal the real-time biomechanics: how a limbless vertebrate dynamically morphs its cross-section from round to a shallow concave wing, uses coordinated S-shaped undulations for pitch/yaw stability, and launches from branches \u2014 turning its entire body into a controllable airfoil.",
+      "format": "short",
+      "source_subject": "Chrysopelea",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending velocity is dominated by extreme animal mechanics (viper strike, alpaca spit, longest tongue). Recent channel analytics confirm high retention for locomotion specializations (ostrich kick, basilisk water-run, flying squirrel glide). Chrysopelea's limbless flight \u2014 a snake voluntarily reshaping its body into a lifting surface \u2014 is visually dramatic, has abundant high-speed/ROV stock footage, and extends the proven 'gliding vertebrate' interest into a completely novel morphological mechanism not yet covered."
+    },
+    "short_script": {
+      "title": "Snake Flattens Into Wing, Glides 100 Meters",
+      "estimated_word_count": 67,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This snake flattens into a wing",
+          "visual_suggestion": "flying snake launching from branch tip"
+        },
+        {
+          "label": "Payoff",
+          "narration": "It launches, glides 100 meters, no limbs",
+          "visual_suggestion": "close-up of snake gliding, body flattened"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Its body flattens into a concave wing, doubling its width and forming a frisbee\u2011shaped cross\u2011section that generates lift.",
+          "visual_suggestion": "snake flattening body to create concave wing"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "Coordinated S\u2011shaped undulations keep pitch and yaw stable, letting it steer while gliding over 100 meters. No limbs, just pure physics magic. Watch it dominate the canopy. Its aerodynamic shape turns jungle canopies into a runway.",
+          "visual_suggestion": "snake undulating S-shaped while airborne"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

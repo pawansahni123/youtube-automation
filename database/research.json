@@ -4483,5 +4483,58 @@
         "url": "https://en.wikipedia.org/wiki/Bottlenose_dolphin"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-29T20:26:37.398496+00:00",
+    "topic": {
+      "chosen_topic": "Flying snake (Chrysopelea) aerial undulation gliding \u2014 flattening its body into a concave airfoil and undulating to stabilize controlled glides over 100 meters without limbs",
+      "suggested_title": "This Snake Flattens Into a Wing to Glide 100 Meters #Shorts",
+      "unique_angle": "Reveal the real-time biomechanics: how a limbless vertebrate dynamically morphs its cross-section from round to a shallow concave wing, uses coordinated S-shaped undulations for pitch/yaw stability, and launches from branches \u2014 turning its entire body into a controllable airfoil.",
+      "format": "short",
+      "source_subject": "Chrysopelea",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending velocity is dominated by extreme animal mechanics (viper strike, alpaca spit, longest tongue). Recent channel analytics confirm high retention for locomotion specializations (ostrich kick, basilisk water-run, flying squirrel glide). Chrysopelea's limbless flight \u2014 a snake voluntarily reshaping its body into a lifting surface \u2014 is visually dramatic, has abundant high-speed/ROV stock footage, and extends the proven 'gliding vertebrate' interest into a completely novel morphological mechanism not yet covered."
+    },
+    "research": {
+      "core_fact": "Its body flattens into a concave wing that resembles a frisbee during gliding",
+      "source_excerpt": "The concave wing that the snake creates in flattening itself nearly doubles the width of its body from the back of the head to the anal vent, causing the cross section of the snake's body to resemble the cross section of a frisbee or flying disc.",
+      "long_plan": {
+        "angle": "How does a snake morph its entire body into a controllable airfoil while gliding?",
+        "footage_queries": [
+          "flying snake glide stock footage",
+          "chrysopelea aerial undulation",
+          "reptile mid-air shape change"
+        ]
+      },
+      "hook_ideas": [
+        "This snake glides like a frisbee",
+        "No legs just body magic in the air",
+        "See it soar 100 meters without wings"
+      ],
+      "key_facts": [
+        {
+          "fact": "Flying snakes can glide up to 100 meters through jungle canopies despite having no wings or limbs.",
+          "why_it_matters": "Stuns viewers with the distance a limbless animal can cover, making physics feel like superpowers."
+        }
+      ],
+      "supporting_points": [
+        "The snake launches with a J-shaped bend from branch tips to initiate glide",
+        "Rib-flaring and abdominal suction create the concave wing profile that catches air",
+        "Continuous lateral undulation maintains lift and stabilizes pitch and yaw in midair",
+        "The flattened cross-section mimics a frisbee, generating aerodynamic lift similar to discs",
+        "Adjusting body inclination allows precise steering left or right during the glide"
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more wild biomechanics revealed!",
+      "reference": {
+        "title": "Chrysopelea",
+        "url": "https://en.wikipedia.org/wiki/Chrysopelea"
+      }
+    }
   }
 ]

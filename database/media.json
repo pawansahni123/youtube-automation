@@ -3785,5 +3785,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-29T20:30:05.752642+00:00",
+    "topic": {
+      "chosen_topic": "Flying snake (Chrysopelea) aerial undulation gliding \u2014 flattening its body into a concave airfoil and undulating to stabilize controlled glides over 100 meters without limbs",
+      "suggested_title": "This Snake Flattens Into a Wing to Glide 100 Meters #Shorts",
+      "unique_angle": "Reveal the real-time biomechanics: how a limbless vertebrate dynamically morphs its cross-section from round to a shallow concave wing, uses coordinated S-shaped undulations for pitch/yaw stability, and launches from branches \u2014 turning its entire body into a controllable airfoil.",
+      "format": "short",
+      "source_subject": "Chrysopelea",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending velocity is dominated by extreme animal mechanics (viper strike, alpaca spit, longest tongue). Recent channel analytics confirm high retention for locomotion specializations (ostrich kick, basilisk water-run, flying squirrel glide). Chrysopelea's limbless flight \u2014 a snake voluntarily reshaping its body into a lifting surface \u2014 is visually dramatic, has abundant high-speed/ROV stock footage, and extends the proven 'gliding vertebrate' interest into a completely novel morphological mechanism not yet covered."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "flying snake launching from branch tip"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "flying snake launching from branch tip",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "flying snake Chrysopelea snake flattening body to"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "flying snake Chrysopelea snake undulating S shaped"
+      }
+    ],
+    "long_media": []
   }
 ]
