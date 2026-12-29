@@ -3657,5 +3657,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-28T23:59:20.437391+00:00",
+    "topic": {
+      "chosen_topic": "Horned lizard ocular autohemorrhaging: it builds pressure in head sinuses to rupture vessels in the corners of its eyes and aim a foul-tasting blood spray at predators.",
+      "suggested_title": "This Lizard Shoots Blood From Its Eyes \u2013 Here's Why #Shorts",
+      "unique_angle": "Instead of hiding or biting, the horned lizard turns its own blood into a targeted defense weapon, pressurizing sinuses until eye capillaries burst and spraying predators up to 5 feet away.",
+      "format": "short",
+      "source_subject": "Horned lizard",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts is the highest-velocity niche in the supplied trends, and recent channel successes favor specific animal defense mechanisms with strong visual hooks. A horned lizard squirting blood from its eyes is an unwatched, highly shareable wildlife action with likely stock footage, and it duplicates none of the recent uploads or public title signals."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Horned lizard spitting blood from eye"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Horned lizard spitting blood from eye",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "horned lizard blood spray lizard eye Side view of"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "horned lizard blood spray lizard eye Slow motion of"
+      }
+    ],
+    "long_media": []
   }
 ]

@@ -4312,5 +4312,64 @@
         "url": "https://en.wikipedia.org/wiki/Bombardier_beetle"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-28T23:57:07.026764+00:00",
+    "topic": {
+      "chosen_topic": "Horned lizard ocular autohemorrhaging: it builds pressure in head sinuses to rupture vessels in the corners of its eyes and aim a foul-tasting blood spray at predators.",
+      "suggested_title": "This Lizard Shoots Blood From Its Eyes \u2013 Here's Why #Shorts",
+      "unique_angle": "Instead of hiding or biting, the horned lizard turns its own blood into a targeted defense weapon, pressurizing sinuses until eye capillaries burst and spraying predators up to 5 feet away.",
+      "format": "short",
+      "source_subject": "Horned lizard",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts is the highest-velocity niche in the supplied trends, and recent channel successes favor specific animal defense mechanisms with strong visual hooks. A horned lizard squirting blood from its eyes is an unwatched, highly shareable wildlife action with likely stock footage, and it duplicates none of the recent uploads or public title signals."
+    },
+    "research": {
+      "core_fact": "A horned lizard can squirt an aimed stream of blood from the corners of its eyes.",
+      "source_excerpt": "At least eight species (P. asio, P. cornutum, P. coronatum, P. ditmarsi, P. hernandesi, P. orbiculare, P. solare, and P. taurus) are also able to squirt an aimed stream of blood from the corners of the eyes for a distance up to 5 ft (1.5 m).",
+      "long_plan": null,
+      "hook_ideas": [
+        "This lizard shoots blood from its eyes at predators.",
+        "It aims a blood spray up to five feet away.",
+        "No bite. No hiding. Just eye blood."
+      ],
+      "key_facts": [
+        {
+          "fact": "At least eight horned lizard species can squirt an aimed stream of blood from the corners of their eyes.",
+          "why_it_matters": "It is a rare, instantly visual defense that sounds impossible."
+        },
+        {
+          "fact": "The aimed blood stream can reach up to 5 feet (1.5 m).",
+          "why_it_matters": "The distance makes the defense feel more like a weapon than a leak."
+        },
+        {
+          "fact": "They do it by restricting blood flow leaving the head, increasing blood pressure and rupturing tiny vessels around the eyelids.",
+          "why_it_matters": "The pressure mechanism explains the visible spray in one clear step."
+        },
+        {
+          "fact": "The blood confuses predators and tastes foul to canine and feline predators.",
+          "why_it_matters": "It shows the blood spray is not just strange but functionally defensive."
+        }
+      ],
+      "supporting_points": [
+        "The blood is squirted specifically from the corners of the eyes, not randomly from the body.",
+        "The lizard restricts blood flow leaving the head, which raises blood pressure.",
+        "That pressure ruptures tiny vessels around the eyelids and produces the spray.",
+        "The spray can confuse predators and tastes foul to canine and feline predators.",
+        "The reference notes it appears to have no effect against predatory birds."
+      ],
+      "suggested_structure": [
+        "Hook: A horned lizard faces a predator and shoots blood from its eye corners.",
+        "Payoff: Show the aimed blood stream reaching up to 5 feet away.",
+        "Explanation: It restricts blood flow leaving the head, raising pressure until tiny eyelid vessels rupture.",
+        "Close: The blood confuses predators and tastes foul to canines and felines, but not birds."
+      ],
+      "cta_suggestion": "Follow for more weird animal defenses.",
+      "reference": {
+        "title": "Horned lizard",
+        "url": "https://en.wikipedia.org/wiki/Horned_lizard"
+      }
+    }
   }
 ]

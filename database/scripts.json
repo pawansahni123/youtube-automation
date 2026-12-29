@@ -3315,5 +3315,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-28T23:59:12.231035+00:00",
+    "topic": {
+      "chosen_topic": "Horned lizard ocular autohemorrhaging: it builds pressure in head sinuses to rupture vessels in the corners of its eyes and aim a foul-tasting blood spray at predators.",
+      "suggested_title": "This Lizard Shoots Blood From Its Eyes \u2013 Here's Why #Shorts",
+      "unique_angle": "Instead of hiding or biting, the horned lizard turns its own blood into a targeted defense weapon, pressurizing sinuses until eye capillaries burst and spraying predators up to 5 feet away.",
+      "format": "short",
+      "source_subject": "Horned lizard",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Amazing animal facts is the highest-velocity niche in the supplied trends, and recent channel successes favor specific animal defense mechanisms with strong visual hooks. A horned lizard squirting blood from its eyes is an unwatched, highly shareable wildlife action with likely stock footage, and it duplicates none of the recent uploads or public title signals."
+    },
+    "short_script": {
+      "title": "This Lizard Shoots Blood From Its Eyes \u2013 Here's Why #Shorts",
+      "estimated_word_count": 82,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Lizard shoots blood from eye corners.",
+          "visual_suggestion": "Horned lizard spitting blood from eye corners"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Close-up shows aimed spray reaching five feet.",
+          "visual_suggestion": "Close-up of horned lizard squirting blood from eye corners"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "By restricting blood flow out of its head, the lizard raises pressure until tiny vessels near the eyelids burst, squirting an aimed stream up to five feet that confuses and repels canine and feline predators.",
+          "visual_suggestion": "Side view of horned lizard with blood streaming from eye corners"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "The pressurized blood erupts from the eye corners, creating a visible spray that can travel five feet, a rare defense that sounds impossible.",
+          "visual_suggestion": "Slow motion of blood spray traveling five feet"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
