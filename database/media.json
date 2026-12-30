@@ -3875,5 +3875,43 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-30T10:04:30.074962+00:00",
+    "topic": {
+      "chosen_topic": "Bombardier beetle's explosive chemical defense that ejects a boiling 100\u00b0C toxic spray",
+      "suggested_title": "Bombardier Beetle's 100\u00b0C Explosive Spray \u2013 Nature's Tiny Bomb in Action #Shorts",
+      "unique_angle": "Explore how this tiny beetle mixes hydroquinone and hydrogen peroxide in its abdomen to create a rapid, high\u2011pressure chemical blast that deters predators in milliseconds.",
+      "format": "short",
+      "source_subject": "Bombardier beetle",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The bombardier beetle's unique defensive mechanism is visually striking and scientifically fascinating, fitting the 'amazing animal facts' niche. Recent trends show strong audience engagement with unusual animal behaviors, and the beetle's explosive spray provides a clear, dramatic visual that can be captured on stock footage. This topic is distinct from the currently repeated titles, ensuring freshness while aligning with high\u2011interest animal content."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "bombardier beetle ejects spray"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "bombardier beetle ejects spray",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "bombardier beetle beetle liquid spray bombardier abdominal glands"
+      }
+    ],
+    "long_media": []
   }
 ]

@@ -3515,5 +3515,41 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-30T10:01:15.227474+00:00",
+    "topic": {
+      "chosen_topic": "Bombardier beetle's explosive chemical defense that ejects a boiling 100\u00b0C toxic spray",
+      "suggested_title": "Bombardier Beetle's 100\u00b0C Explosive Spray \u2013 Nature's Tiny Bomb in Action #Shorts",
+      "unique_angle": "Explore how this tiny beetle mixes hydroquinone and hydrogen peroxide in its abdomen to create a rapid, high\u2011pressure chemical blast that deters predators in milliseconds.",
+      "format": "short",
+      "source_subject": "Bombardier beetle",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The bombardier beetle's unique defensive mechanism is visually striking and scientifically fascinating, fitting the 'amazing animal facts' niche. Recent trends show strong audience engagement with unusual animal behaviors, and the beetle's explosive spray provides a clear, dramatic visual that can be captured on stock footage. This topic is distinct from the currently repeated titles, ensuring freshness while aligning with high\u2011interest animal content."
+    },
+    "short_script": {
+      "title": "Bombardier Beetle's 100 C Explosive Spray - Nature's Tiny Bomb",
+      "estimated_word_count": 68,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Beetle fires 100 C spray now!",
+          "visual_suggestion": "bombardier beetle ejects spray"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Spray erupts in a boiling cloud instantly.",
+          "visual_suggestion": "bombardier beetle sprays liquid"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Abdominal glands keep hydroquinone and hydrogen peroxide in separate reservoirs. Mixing triggers a rapid exothermic reaction that climbs toward 100 C vaporizing roughly a fifth of the solution. The resulting pressure surge forces the superheated liquid through a narrow outlet valve creating the loud pop and a boiling toxic spray cloud that erupts in milliseconds.",
+          "visual_suggestion": "bombardier beetle abdominal glands"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

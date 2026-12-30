@@ -4586,5 +4586,66 @@
         "url": "https://en.wikipedia.org/wiki/Alpine_ibex"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-30T09:54:09.755742+00:00",
+    "topic": {
+      "chosen_topic": "Bombardier beetle's explosive chemical defense that ejects a boiling 100\u00b0C toxic spray",
+      "suggested_title": "Bombardier Beetle's 100\u00b0C Explosive Spray \u2013 Nature's Tiny Bomb in Action #Shorts",
+      "unique_angle": "Explore how this tiny beetle mixes hydroquinone and hydrogen peroxide in its abdomen to create a rapid, high\u2011pressure chemical blast that deters predators in milliseconds.",
+      "format": "short",
+      "source_subject": "Bombardier beetle",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The bombardier beetle's unique defensive mechanism is visually striking and scientifically fascinating, fitting the 'amazing animal facts' niche. Recent trends show strong audience engagement with unusual animal behaviors, and the beetle's explosive spray provides a clear, dramatic visual that can be captured on stock footage. This topic is distinct from the currently repeated titles, ensuring freshness while aligning with high\u2011interest animal content."
+    },
+    "research": {
+      "core_fact": "The bombardier beetle ejects a fast moving near 100 C liquid spray from its abdomen in a fraction of a second, creating a boiling cloud.",
+      "source_excerpt": "The boiling, foul-smelling liquid is expelled violently through an outlet valve, with a loud popping sound.",
+      "long_plan": {
+        "angle": "Why does the beetle use rapid high pressure pulses to shoot the spray instead of a simple jet?",
+        "footage_queries": [
+          "Bombardier beetle explosive spray video",
+          "beetle abdominal valve opening and spray",
+          "hydroquinone hydrogen peroxide reaction animation"
+        ]
+      },
+      "hook_ideas": [
+        "A tiny beetle launches a boiling chemical bomb!",
+        "Watch a beetle fire a 100 C spray in milliseconds.",
+        "Nature's mini cannon: the beetle's explosive defense."
+      ],
+      "key_facts": [
+        {
+          "fact": "It mixes hydroquinone and hydrogen peroxide in its abdomen to form a reactive solution.",
+          "why_it_matters": "This unique cocktail is the foundation of its deadly chemical weapon."
+        },
+        {
+          "fact": "The reaction heats to near 100 C, vaporizing about a fifth of the mixture and generating pressure.",
+          "why_it_matters": "The resulting steam and pressure turn the liquid into a violent, boiling projectile."
+        },
+        {
+          "fact": "It can release enough spray - roughly 20 times its capacity - to kill a predator in a single burst.",
+          "why_it_matters": "Shows the beetle's powerful and efficient defense against threats."
+        }
+      ],
+      "supporting_points": [
+        "Each beetle has two large glands at the tip that store hydroquinone and hydrogen peroxide in separate reservoirs.",
+        "Microexplosions caused by continuous pressure drive the valves, allowing controlled, rapid discharge.",
+        "An elongated abdomen lets the beetle steer the spray in many directions.",
+        "Some related species like Metrius contractus produce a foamy discharge, illustrating variation among defenses.",
+        "The system likely evolved stepwise from other beetles' quinone based deterrents."
+      ],
+      "suggested_structure": [
+        "Hook: Start with a startling image of a beetle popping a boiling spray.",
+        "Payoff: Show the explosive cloud hitting a potential predator.",
+        "Explanation: Dive into the chemistry, temperature rise, and pulse timing."
+      ],
+      "cta_suggestion": "Hit like and subscribe for more hidden nature battles!",
+      "reference": {
+        "title": "Bombardier beetle",
+        "url": "https://en.wikipedia.org/wiki/Bombardier_beetle"
+      }
+    }
   }
 ]
