@@ -4693,5 +4693,45 @@
         "url": "https://en.wikipedia.org/wiki/Secretarybird"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-30T19:58:58.855371+00:00",
+    "topic": {
+      "chosen_topic": "Trap-jaw ant's mandible strike and escape jump",
+      "suggested_title": "The Ant That Jumps With Its Face: 140 MPH Mandible Strike #Shorts",
+      "unique_angle": "Reveal how trap-jaw ants use their mandibles not just to bite, but as spring-loaded catapults that snap shut at 140 mph\u2014the fastest recorded animal movement\u2014launching the ant backward up to 40 times its body length to escape predators in milliseconds.",
+      "format": "short",
+      "source_subject": "Odontomachus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trap-jaw ants (Odontomachus) possess the fastest predatory strike in the animal kingdom (140 mph / 60 m/s), using a latch-spring mechanism in their mandibles that doubles as an escape catapult. This extreme biomechanics story aligns with the channel's high-performing 'extreme performance' niche (ostrich kick, secretarybird stomp, mantis shrimp punch) and has abundant high-speed stock footage. No ant content exists in the published library, making it a fresh entrant with high viral potential for the US 'amazing animal facts' audience."
+    },
+    "research": {
+      "core_fact": "Its mandibles snap forward and catapult its body backward to escape.",
+      "source_excerpt": "The ants were also observed to use their jaws as a catapult to eject intruders or fling themselves backwards to escape a threat.",
+      "long_plan": null,
+      "hook_ideas": [
+        "Ants that launch with their jaws!",
+        "The ant flips backward with a snap.",
+        "Its mandibles function like a catapult."
+      ],
+      "key_facts": [
+        {
+          "fact": "Its mandibles function as a spring-loaded catapult, flipping its body backward.",
+          "why_it_matters": "It escapes predators faster than human perception."
+        }
+      ],
+      "supporting_points": [
+        "Mandibles lock closed until trigger hairs detect contact.",
+        "They snap shut with explosive force to subdue prey.",
+        "The stored energy flips the ant backward for escape.",
+        "They permit delicate tasks like nest construction and larval care.",
+        "Studies record jaw-closing speeds reaching up to 143 mph."
+      ],
+      "reference": {
+        "title": "Odontomachus",
+        "url": "https://en.wikipedia.org/wiki/Odontomachus"
+      }
+    }
   }
 ]

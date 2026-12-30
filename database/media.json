@@ -3972,5 +3972,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-30T20:00:37.025975+00:00",
+    "topic": {
+      "chosen_topic": "Trap-jaw ant's mandible strike and escape jump",
+      "suggested_title": "The Ant That Jumps With Its Face: 140 MPH Mandible Strike #Shorts",
+      "unique_angle": "Reveal how trap-jaw ants use their mandibles not just to bite, but as spring-loaded catapults that snap shut at 140 mph\u2014the fastest recorded animal movement\u2014launching the ant backward up to 40 times its body length to escape predators in milliseconds.",
+      "format": "short",
+      "source_subject": "Odontomachus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trap-jaw ants (Odontomachus) possess the fastest predatory strike in the animal kingdom (140 mph / 60 m/s), using a latch-spring mechanism in their mandibles that doubles as an escape catapult. This extreme biomechanics story aligns with the channel's high-performing 'extreme performance' niche (ostrich kick, secretarybird stomp, mantis shrimp punch) and has abundant high-speed stock footage. No ant content exists in the published library, making it a fresh entrant with high viral potential for the US 'amazing animal facts' audience."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "trap jaw ant snapping mandibles jumping"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "trap jaw ant snapping mandibles jumping",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "ant mandible leap macro shot of"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "ant mandible leap launching backward from"
+      }
+    ],
+    "long_media": []
   }
 ]

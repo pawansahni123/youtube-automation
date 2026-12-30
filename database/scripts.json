@@ -3602,5 +3602,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-30T20:00:17.624274+00:00",
+    "topic": {
+      "chosen_topic": "Trap-jaw ant's mandible strike and escape jump",
+      "suggested_title": "The Ant That Jumps With Its Face: 140 MPH Mandible Strike #Shorts",
+      "unique_angle": "Reveal how trap-jaw ants use their mandibles not just to bite, but as spring-loaded catapults that snap shut at 140 mph\u2014the fastest recorded animal movement\u2014launching the ant backward up to 40 times its body length to escape predators in milliseconds.",
+      "format": "short",
+      "source_subject": "Odontomachus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trap-jaw ants (Odontomachus) possess the fastest predatory strike in the animal kingdom (140 mph / 60 m/s), using a latch-spring mechanism in their mandibles that doubles as an escape catapult. This extreme biomechanics story aligns with the channel's high-performing 'extreme performance' niche (ostrich kick, secretarybird stomp, mantis shrimp punch) and has abundant high-speed stock footage. No ant content exists in the published library, making it a fresh entrant with high viral potential for the US 'amazing animal facts' audience."
+    },
+    "short_script": {
+      "title": "The Ant That Jumps With Its Face: 140 MPH Mandible Strike #Shorts",
+      "estimated_word_count": 82,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This ant jumps with its face.",
+          "visual_suggestion": "trap-jaw ant snapping mandibles jumping backward"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Watch its jaws catapult it backward.",
+          "visual_suggestion": "close-up slow motion mandible strike and backward launch"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "Trigger hairs lock the mandibles open like a spring. When touched, they snap shut at 143 miles per hour \u2014 the fastest animal movement ever recorded.",
+          "visual_suggestion": "macro shot of trigger hairs and mandible mechanism"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "That explosive force flings the ant up to 40 body lengths away in milliseconds, escaping predators before they even register the strike.",
+          "visual_suggestion": "ant launching backward from predator attack in real time"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
