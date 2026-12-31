@@ -4107,5 +4107,43 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-31T13:34:30.098553+00:00",
+    "topic": {
+      "chosen_topic": "Woodpecker hyoid bone wrapping around the skull like an internal seatbelt to absorb 1,200 Gs of impact force",
+      "suggested_title": "Why Woodpeckers Don't Get Concussions at 1,200 Gs #Shorts",
+      "unique_angle": "Focus on the counterintuitive internal anatomy: woodpeckers hammer tree bark 20 times per second at forces ten times higher than a fatal human car crash, protected not by a thick skull, but by an elongated hyoid tongue bone that loops all the way around the braincase like a biological harness.",
+      "format": "short",
+      "source_subject": "Woodpecker",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Animal biomechanics and extreme physical impact feats consistently drive high engagement in the channel's niche, as shown by strong retention on bird impact mechanics. Woodpecker drilling is ubiquitous in high-frame-rate stock footage, making faceless editing seamless, and the internal skull-looping tongue mechanism delivers an immediate, visually arresting reveal that hasn't been covered in recent uploads."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "woodpecker hammering tree trunk"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "woodpecker hammering tree trunk",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "woodpecker bird skull tree trunk X ray hyoid"
+      }
+    ],
+    "long_media": []
   }
 ]
