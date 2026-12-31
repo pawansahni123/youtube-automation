@@ -4062,5 +4062,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-31T09:54:50.860562+00:00",
+    "topic": {
+      "chosen_topic": "Shoebill's statue-like hunting ambush and bill-clattering display",
+      "suggested_title": "This Bird Stands Motionless for Hours Then Strikes Like a Guillotine #Shorts",
+      "unique_angle": "Focus on the extreme patience mechanism: the shoebill reduces its metabolic rate to stand perfectly still for 30+ minutes in swamp heat, then explodes into a 150-millisecond strike that decapitates lungfish and baby crocodiles with its razor-edged, shoe-shaped bill \u2014 followed by a machine-gun bill-clatter that echoes across the wetlands.",
+      "format": "short",
+      "source_subject": "Shoebill",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "The shoebill is trending in Tamil shorts (9,112 views/hr) proving high audience curiosity, yet it's absent from our recent English-language uploads. Its three visual hooks \u2014 statue pose, guillotine bill, machine-gun clatter \u2014 are distinct from our covered mechanisms (stomps, sprays, glides, punches) and have ample stock footage of the hunt sequence and bill-clattering display. The 'statue strategy' angle frames a familiar sit-and-wait behavior as an extreme physiological feat, differentiating it from typical 'fastest strike' narratives."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Shoebill standing motionless in swamp water"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Shoebill standing motionless in swamp water",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Explanation",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "shoebill stork swamp fish Shoebill perched on"
+      },
+      {
+        "section": 4,
+        "label": "Detail",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "shoebill stork swamp fish Shoebill emerging from"
+      }
+    ],
+    "long_media": []
   }
 ]
