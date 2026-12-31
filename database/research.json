@@ -4951,5 +4951,54 @@
         "url": "https://en.wikipedia.org/wiki/Humpback_whale"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-31T21:03:48.774934+00:00",
+    "topic": {
+      "chosen_topic": "Hairy frog (Wolverine frog) intentionally breaking its own toe bones to push sharp bone claws through skin for defense",
+      "suggested_title": "This Frog Breaks Its Own Bones to Make Claws \ud83e\uddb4\ud83d\udc38 #Shorts",
+      "unique_angle": "Only known vertebrate that deliberately fractures its own bones to create weapons \u2014 the claws are pure bone, not keratin, and retract passively when muscles relax.",
+      "format": "short",
+      "source_subject": "Trichobatrachus robustus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending animal shorts show high velocity for extreme, visually shocking defense mechanisms (horned lizard blood-shooting, bombardier beetle explosions). The hairy frog's deliberate bone-breaking claw deployment is a unique, undercovered vertebrate adaptation with high shock value and clear visual mechanism suitable for stock footage. It differentiates from recent uploads focused on anatomical structures (hooves, hyoid bones, stomping mechanics) by highlighting a behavioral self-mutilation survival tactic."
+    },
+    "research": {
+      "core_fact": "When attacked, the hairy frog forces sharpened toe bones through its own skin to act as claws.",
+      "source_excerpt": "When the frog is grabbed or attacked, it breaks the nodule connection and forces the sharpened bones through the skin.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This real-life Wolverine frog breaks its own bones to produce sharp claws.",
+        "Meet the frog that punches its own skeleton right through its skin.",
+        "When this frog gets attacked, it snaps its own toes on purpose."
+      ],
+      "key_facts": [
+        {
+          "fact": "The frog's claws are composed of bare bone rather than keratin like typical claws.",
+          "why_it_matters": "It subverts viewer expectations of claws by turning actual skeletal fragments into defensive weapons."
+        },
+        {
+          "fact": "Each claw is normally anchored inside the toe to a tiny bony nodule with collagen.",
+          "why_it_matters": "It highlights the physical anatomical mechanism that must snap to release the weapon."
+        }
+      ],
+      "supporting_points": [
+        "Known as the hairy frog or horror frog, it lives in Central Africa.",
+        "Under resting conditions, the sharp bone tips stay fully sheathed under the skin.",
+        "When grabbed or threatened, the frog breaks the nodule bond to project the bones outward.",
+        "Scientists hypothesize that the claws retract passively when muscles relax, allowing the skin to regenerate."
+      ],
+      "suggested_structure": [
+        "Hook: Introduce the Wolverine frog and its extreme self-injuring defense.",
+        "Payoff: Detail how sharpened toe bones pierce through the frog's own skin when grabbed.",
+        "Explanation: Explain how the collagen-anchored nodule breaks, and how the claws retract to heal."
+      ],
+      "cta_suggestion": "Subscribe for more bizarre animal survival tactics.",
+      "reference": {
+        "title": "Hairy frog",
+        "url": "https://en.wikipedia.org/wiki/Hairy_frog"
+      }
+    }
   }
 ]

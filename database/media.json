@@ -4190,5 +4190,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-31T21:04:34.281204+00:00",
+    "topic": {
+      "chosen_topic": "Hairy frog (Wolverine frog) intentionally breaking its own toe bones to push sharp bone claws through skin for defense",
+      "suggested_title": "This Frog Breaks Its Own Bones to Make Claws \ud83e\uddb4\ud83d\udc38 #Shorts",
+      "unique_angle": "Only known vertebrate that deliberately fractures its own bones to create weapons \u2014 the claws are pure bone, not keratin, and retract passively when muscles relax.",
+      "format": "short",
+      "source_subject": "Trichobatrachus robustus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending animal shorts show high velocity for extreme, visually shocking defense mechanisms (horned lizard blood-shooting, bombardier beetle explosions). The hairy frog's deliberate bone-breaking claw deployment is a unique, undercovered vertebrate adaptation with high shock value and clear visual mechanism suitable for stock footage. It differentiates from recent uploads focused on anatomical structures (hooves, hyoid bones, stomping mechanics) by highlighting a behavioral self-mutilation survival tactic."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "hairy frog extending bone claws"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "hairy frog extending bone claws",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "hairy frog toe bone claw frog toe bone"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "hairy frog toe bone claw hairy frog in"
+      }
+    ],
+    "long_media": []
   }
 ]

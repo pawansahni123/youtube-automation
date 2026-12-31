@@ -3802,5 +3802,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2026-12-31T21:04:22.705830+00:00",
+    "topic": {
+      "chosen_topic": "Hairy frog (Wolverine frog) intentionally breaking its own toe bones to push sharp bone claws through skin for defense",
+      "suggested_title": "This Frog Breaks Its Own Bones to Make Claws \ud83e\uddb4\ud83d\udc38 #Shorts",
+      "unique_angle": "Only known vertebrate that deliberately fractures its own bones to create weapons \u2014 the claws are pure bone, not keratin, and retract passively when muscles relax.",
+      "format": "short",
+      "source_subject": "Trichobatrachus robustus",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending animal shorts show high velocity for extreme, visually shocking defense mechanisms (horned lizard blood-shooting, bombardier beetle explosions). The hairy frog's deliberate bone-breaking claw deployment is a unique, undercovered vertebrate adaptation with high shock value and clear visual mechanism suitable for stock footage. It differentiates from recent uploads focused on anatomical structures (hooves, hyoid bones, stomping mechanics) by highlighting a behavioral self-mutilation survival tactic."
+    },
+    "short_script": {
+      "title": "This Frog Breaks Its Own Bones to Make Claws \ud83e\uddb4\ud83d\udc38 #Shorts",
+      "estimated_word_count": 90,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "This frog breaks its own bones.",
+          "visual_suggestion": "hairy frog extending bone claws"
+        },
+        {
+          "label": "Payoff",
+          "narration": "Bone claws burst through its own skin.",
+          "visual_suggestion": "close-up of sharp bone piercing frog skin"
+        },
+        {
+          "label": "Fact 1",
+          "narration": "The claws are pure bone, not keratin. Each is anchored by collagen to a tiny nodule. When threatened, the frog snaps that bond and forces the sharpened bone through its skin. Scientists think the claws slide back as muscles relax, letting the skin heal.",
+          "visual_suggestion": "frog toe bone anchored by collagen nodule"
+        },
+        {
+          "label": "Fact 2",
+          "narration": "Known as the horror frog, it lives in Central Africa. At rest, the bone tips stay sheathed under the skin. After the attack, the claws likely retract passively so the wounds can close.",
+          "visual_suggestion": "hairy frog in Central African stream"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]
