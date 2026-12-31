@@ -4145,5 +4145,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2026-12-31T20:10:55.923876+00:00",
+    "topic": {
+      "chosen_topic": "Humpback whale bubble net feeding",
+      "suggested_title": "How Humpback Whales Fish With a Net Made of Bubbles #Shorts",
+      "unique_angle": "Break down the choreographed roles: one whale acts as the 'engineer' spiraling a precise bubble curtain while herd whales blast feeding calls to panic fish into the center, triggering a perfectly synchronized vertical lunge\u2014a culturally learned strategy, not instinct.",
+      "format": "short",
+      "source_subject": "Humpback whale",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending velocity data shows strong audience appetite for discrete, visual biomechanisms (Secretarybird stomp 27k/hr, Bombardier beetle 4.5k/hr, Trap-jaw ant 4.1k/hr). Our analytics titles confirm high interest in unique anatomical mechanisms (elephant trunk pump, pufferfish inflation). Bubble net feeding is a cooperative hunting mechanism with spectacular stock footage availability, distinct from the solitary adaptations dominating our upload history, and fits the 'amazing animal facts' niche's top-performing format of 'how does that work?' visual explanations."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "humpback whales blowing a ring of"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "humpback whales blowing a ring of",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Fact 1",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "humpback whale bubble net school of fish humpback whales circling"
+      },
+      {
+        "section": 4,
+        "label": "Fact 2",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "humpback whale bubble net school of fish humpback whales lunging"
+      }
+    ],
+    "long_media": []
   }
 ]

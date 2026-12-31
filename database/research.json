@@ -4890,5 +4890,66 @@
         "url": "https://en.wikipedia.org/wiki/Woodpecker"
       }
     }
+  },
+  {
+    "timestamp": "2026-12-31T20:09:27.376152+00:00",
+    "topic": {
+      "chosen_topic": "Humpback whale bubble net feeding",
+      "suggested_title": "How Humpback Whales Fish With a Net Made of Bubbles #Shorts",
+      "unique_angle": "Break down the choreographed roles: one whale acts as the 'engineer' spiraling a precise bubble curtain while herd whales blast feeding calls to panic fish into the center, triggering a perfectly synchronized vertical lunge\u2014a culturally learned strategy, not instinct.",
+      "format": "short",
+      "source_subject": "Humpback whale",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Trending velocity data shows strong audience appetite for discrete, visual biomechanisms (Secretarybird stomp 27k/hr, Bombardier beetle 4.5k/hr, Trap-jaw ant 4.1k/hr). Our analytics titles confirm high interest in unique anatomical mechanisms (elephant trunk pump, pufferfish inflation). Bubble net feeding is a cooperative hunting mechanism with spectacular stock footage availability, distinct from the solitary adaptations dominating our upload history, and fits the 'amazing animal facts' niche's top-performing format of 'how does that work?' visual explanations."
+    },
+    "research": {
+      "core_fact": "A group of humpbacks swims in a shrinking circle while blowing air from their blowholes, trapping prey in a cylinder of bubbles, then swims into the net with mouths gaping and ready to swallow.",
+      "source_excerpt": "A group swims in a shrinking circle while blowing air from their blowholes, capturing prey above in a cylinder of bubbles.",
+      "long_plan": null,
+      "hook_ideas": [
+        "These whales fish with a net they blow themselves.",
+        "Watch humpbacks trap fish in a net made of bubbles.",
+        "No fishing gear needed \u2014 this whale blows its own net."
+      ],
+      "key_facts": [
+        {
+          "fact": "Bubble-net feeding is considered a form of tool use.",
+          "why_it_matters": "It reframes whales as toolmakers, instantly changing how viewers see a simple feeding clip."
+        },
+        {
+          "fact": "A group swims in a shrinking circle while blowing air from their blowholes, capturing prey above in a cylinder of bubbles.",
+          "why_it_matters": "This is the visible choreography viewers can actually watch the ring tighten in real footage."
+        },
+        {
+          "fact": "Whales may dive up to 20 m (70 ft) while performing this technique.",
+          "why_it_matters": "The bubble net rises from two-story depth, giving the shot scale and drama."
+        },
+        {
+          "fact": "After the humpbacks create the nets, the whales swim into them with their mouths gaping and ready to swallow.",
+          "why_it_matters": "The gaping mouths surging through the bubbles is the money shot of every bubble-net clip."
+        }
+      ],
+      "supporting_points": [
+        "Upward spirals involve whales blowing air from their blowholes continuously as they circle towards the surface, creating a spiral of bubbles.",
+        "Double loops consist of a deep, long loop of bubbles that herds the prey, followed by slapping the surface and then a smaller loop of bubbles that precedes the final capture.",
+        "Combinations of spiraling and looping have been recorded.",
+        "Bubble-net feeding allows whales to consume more food per mouthful while using less energy, particularly useful for low-density prey patches.",
+        "Bubble-net feeding has also been observed in solitary humpbacks, so the technique is not strictly a group behavior.",
+        "Bubble-netting comes in two main forms: upward spirals and double loops."
+      ],
+      "suggested_structure": [
+        "Hook (0:00\u20130:05): Open on underwater footage of bubbles rising in a ring; tease with the hook line about a net made of bubbles.",
+        "Payoff (0:05\u20130:15): Reveal the full bubble cylinder with fish trapped inside, and whales rising underneath with mouths gaping and ready to swallow.",
+        "Explanation (0:15\u20130:35): Break down the mechanism \u2014 a group swims in a shrinking circle blowing air from their blowholes, capturing prey above in a cylinder of bubbles, then swims into the net mouths gaping.",
+        "Zoom out (0:35\u20130:45): Add scale and variety \u2014 whales dive up to 20 m (70 ft) to run the technique, and it comes in two forms: upward spirals and double loops, with double loops featuring a surface slap before the final capture.",
+        "CTA (0:45\u20130:50): Close with the call to action."
+      ],
+      "cta_suggestion": "Which ocean hunter's trick should we break down next? Drop it in the comments \u2014 and subscribe so you never miss an episode.",
+      "reference": {
+        "title": "Humpback whale",
+        "url": "https://en.wikipedia.org/wiki/Humpback_whale"
+      }
+    }
   }
 ]
