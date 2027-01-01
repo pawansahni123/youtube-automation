@@ -5206,5 +5206,87 @@
         "retrieved_at": "2027-01-01T14:23:35.827443+00:00"
       }
     }
+  },
+  {
+    "timestamp": "2027-01-01T20:14:34.320009+00:00",
+    "topic": {
+      "chosen_topic": "Bull moose abruptly shedding 40-pound bone antlers in a single head shake to conserve energy for winter survival",
+      "source_subject": "Moose",
+      "suggested_title": "Why Moose Drop 40 Pounds of Antlers in One Second #Shorts",
+      "unique_angle": "Dropping a massive rack of antlers is not a slow decay but an instant, violent detachment triggered by dropping testosterone, saving the moose crucial calories needed to survive freezing temperatures.",
+      "matched_keyword": "animal survival",
+      "format": "short",
+      "related_short_title": null,
+      "pillar": "survival",
+      "reasoning": "Antler casting is a visually shocking event that captures immediate attention on Shorts and connects to the active trend query while explaining the biological survival trade-off.",
+      "run_id": "53193109548",
+      "topic_id": "dd5c1e09cc3ee4bdab0c117aaed0b2a5d56e9d7244d8f849ceac0e261d3672fe",
+      "hook_style": "action then question",
+      "experiment": "opening-v1",
+      "title_examples": {
+        "short": [
+          "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed #Shorts",
+          "Secretarybird Stomps Cobras in 15 Milliseconds - Five Times Its Body Weight! #Shorts",
+          "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts"
+        ]
+      }
+    },
+    "research": {
+      "core_fact": "Male moose shed their antlers after the mating season to save energy for the winter.",
+      "source_excerpt": "After the mating season males drop their antlers to conserve energy for the winter.",
+      "claims": {
+        "C1": {
+          "statement": "Male moose shed their antlers after the mating season to save energy for the winter.",
+          "quote": "After the mating season males drop their antlers to conserve energy for the winter.",
+          "source_url": "https://en.wikipedia.org/wiki/Moose"
+        },
+        "C2": {
+          "statement": "A fresh set of antlers regrows every spring after the old set is shed.",
+          "quote": "A new set of antlers will then regrow in the spring.",
+          "source_url": "https://en.wikipedia.org/wiki/Moose"
+        },
+        "C3": {
+          "statement": "Developing antlers are among the fastest growing animal organs, taking three to five months to mature.",
+          "quote": "Antlers take three to five months to fully develop, making them one of the fastest growing animal organs.",
+          "source_url": "https://en.wikipedia.org/wiki/Moose"
+        }
+      },
+      "long_plan": null,
+      "hook_ideas": [
+        "Why does a massive bull moose suddenly shed its entire rack?",
+        "Every winter, bull moose ditch their antlers to stay alive.",
+        "Watching a bull moose drop both antlers looks like a magic trick."
+      ],
+      "key_facts": [
+        {
+          "fact": "Bull moose drop their antlers after mating season to reduce the energy needed during winter.",
+          "why_it_matters": "Viewers often assume antlers are permanent horns rather than seasonal, shed structures."
+        },
+        {
+          "fact": "A complete replacement set of antlers regrows each spring within three to five months.",
+          "why_it_matters": "It explains why bulls can afford to lose such massive bone structures every year."
+        }
+      ],
+      "supporting_points": [
+        "Carrying heavy antlers demands extra calories during freezing conditions when food consists mostly of twigs and bark.",
+        "Immature bulls do not always shed their antlers before winter, sometimes retaining them until spring.",
+        "Once cast off, the discarded antlers provide valuable protein and minerals for rodents, carnivores, and birds."
+      ],
+      "suggested_structure": [
+        "Hook: Show footage of a bull moose abruptly shaking off an antler in the snow.",
+        "Payoff: Explain that males shed their antlers after the mating season specifically to conserve energy.",
+        "Explanation: Detail how the antlers regrow completely each spring as one of the fastest growing animal organs."
+      ],
+      "cta_suggestion": "Subscribe for more real wildlife mechanics explained in under a minute.",
+      "reference": {
+        "title": "Moose",
+        "url": "https://en.wikipedia.org/wiki/Moose",
+        "evidence": "The moose or elk (Alces alces) is the world's tallest, largest and heaviest extant species of deer and the only extant species in the genus Alces. It is also the tallest, and the second-largest, land animal in North America, falling short only to the American bison in body mass. Most adult male moose have broad, palmate (\"open-hand shaped\") antlers; most other members of the deer family have pointed antlers with a dendritic (\"twig-like\") configuration. Moose inhabit the circumpolar boreal forests or temperate broadleaf and mixed forests of the Northern Hemisphere, thriving in cooler, temperate areas as well as subarctic climates.\n\nIf a bull moose is castrated, either by accidental or chemical means, he will shed his current set of antlers within two weeks and then immediately begin to grow a new set of misshapen and deformed antlers that are permanent without ever shedding again; similarly deformed antlers can result from a deficiency of testosterone caused by cryptorchidism or old age. These deformed antlers are composed of living bone which is still growing or able to grow, since testosterone is needed to stop antler growth; they may take one of two forms. \"Cactus antlers\" or velericorn antlers usually retain the approximate shape of a normal moose's antlers but have numerous pearl-shaped exostoses on their surface; being made of living bone, they are easily broken but can grow back. Perukes (US: ) are constantly growing, tumor-like antlers with a distinctive appearance similar to coral. Like roe deer, moose are more likely to develop perukes, rather than cactus antlers, than the more developed cervine deer, but unlike roe deer, moose do not suffer fatal decalcification of the skull as a result of peruke growth, but rather can support their continued growth until they become too large to be fully supplied with blood. The distinctive-looking perukes (often referred to as \"devil's antlers\") are the source of several narratives among many groups of Inuit as well as several other tribes of indigenous peoples of North America.\n\nAfter the mating season males drop their antlers to conserve energy for the winter. A new set of antlers will then regrow in the spring. Antlers take three to five months to fully develop, making them one of the fastest growing animal organs. Antler growth is \"nourished by an extensive system of blood vessels in the skin covering, which contains numerous hair follicles that give it a 'velvet' texture.\" This requires intense grazing on a highly-nutritious diet. By September the velvet is removed by rubbing and thrashing which changes the colour of the antlers. Immature bulls may not shed their antlers for the winter, but retain them until the following spring. Birds, carnivores and rodents eat dropped antlers as they are full of protein and moose themselves will eat antler velvet for the nutrients.\n\nOn average, an adult moose stands 1.4\u20132.1 m (4.6\u20136.9 ft) high at the shoulder, which is more than 30 cm (1 ft) higher than the next-largest deer on average, the wapiti. The tail is short (6\u20138 cm (2.4\u20133.1 in) in length) and vestigial in appearance; unlike other ungulates the moose tail is too short to swish away insects. Males (or \"bulls\") normally weigh from 380 to 700 kg (838 to 1,543 lb) and females (or \"cows\") typically weigh 200 to 490 kg (441 to 1,080 lb), depending on racial or clinal as well as individual age or nutritional variations. The head-and-body length is 2.4\u20133.1 m (7 ft 10 in \u2013 10 ft 2 in), with the vestigial tail adding only a further 5\u201312 cm (2\u20134+1\u20442 in). The largest subspecies is the Alaskan moose (A. a. gigas), which can stand over 2.1 m (6 ft 11 in) at the shoulder, has a span across the antlers of 1.8 m (5 ft 11 in) and averages 634.5 kg (1,399 lb) in males and 478 kg (1,054 lb) in females. Typically, however, the antlers of a mature bull are between 1.2 and 1.5 m (3 ft 11 in and 4 ft 11 in). The largest confirmed size for this species was a bull shot at the Yukon River in September 1897 that weighed 820 kg (1,808 lb) and measured 2.33 m (7 ft 8 in) high at the shoulder. There have been reported cases of even larger moose, including a bull killed in 2004 that weighed 1,043 kg (2,299 lb), and a bull that reportedly scaled 1,180 kg (2,601 lb), but none are authenticated and some may not be considered reliable.\n\nThe earliest known species in the moose lineage is Libralces gallicus, which lived in the Pliocene-Early Pleistocene. Libralces gallicus came from the warm savannas of Pliocene Europe, with the best-preserved skeletons being found in southern France. L. gallicus was 1.25 times larger than the Alaskan moose in linear dimensions, making it nearly twice as massive. L. gallicus had many striking differences from its modern descendants. It had a longer, narrower snout and a less-developed nasal cavity, more resembling that of a modern deer, lacking any sign of the modern moose-snout. Its face resembled that of the modern wapiti. However, the rest of its skull structure, skeletal structure and teeth bore strong resemblance to those features that are unmistakable in modern moose, indicating a similar diet. Its antlers consisted of a horizontal bar 2.5 m (8 ft 2 in) long, with no tines, ending in small palmations. Its skull and neck structure suggest an animal that fought using high-speed impacts, much like the Dall sheep, rather than locking and twisting antlers the way modern moose combat. Their long legs and bone structure suggest an animal that was adapted to running at high speeds over rough terrain.\n\nPredominantly a browser, the moose's diet consists of both terrestrial and aquatic vegetation, depending on the season, with branches, twigs and dead wood making up a large portion of their winter diet. Predators of moose include wolves, bears, humans, wolverines (rarely, though may take calves), and (rarely, if swimming in the ocean) orcas. Unlike most other deer species, moose do not form herds and are solitary animals, aside from calves who remain with their mother until the cow begins estrus again (typically 18 months after the birth of a calf). At this point, the cow chases her calf away. Although generally slow-moving and sedentary, moose can become defensively aggressive, and move very quickly if angered or startled. Their mating season in the autumn features energetic fights between males competing for a female.\n\nBull moose have antlers like other members of the deer family. The size and growth rate of antlers is determined by diet an",
+        "publisher": "Wikipedia contributors",
+        "revision": 1393149050,
+        "published_at": null,
+        "retrieved_at": "2027-01-01T20:14:20.096030+00:00"
+      }
+    }
   }
 ]
