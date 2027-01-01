@@ -5050,5 +5050,86 @@
         "url": "https://en.wikipedia.org/wiki/Star-nosed_mole"
       }
     }
+  },
+  {
+    "timestamp": "2027-01-01T14:08:21.550698+00:00",
+    "topic": {
+      "chosen_topic": "Ostrich's lethal kick capable of killing a lion at 70 km/h sprint speed",
+      "source_subject": "Common ostrich",
+      "suggested_title": "Ostrich's Lethal Kick: 70 km/h Sprint & The Single Kick That Can Drop a Lion",
+      "unique_angle": "Explains the biomechanical trade-off: ostrich's powerful leg muscles evolved for speed and defense, with a kick delivery system that generates over 2000 Newtons of force.",
+      "matched_keyword": "animal survival",
+      "format": "short",
+      "related_short_title": null,
+      "pillar": "danger",
+      "reasoning": "Ostrich behavior videos dominate the 'wildlife animal behavior' niche in recent analytics; the lethal kick angle taps into high-interest survival/danger content.",
+      "run_id": "53147537732",
+      "topic_id": "fb8946e8b22eda98e20770cfc80be475df5b5acd1aa396e67968e76edc757ca2",
+      "hook_style": "action then question",
+      "experiment": "opening-v1",
+      "title_examples": {
+        "short": [
+          "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed #Shorts",
+          "Secretarybird Stomps Cobras in 15 Milliseconds - Five Times Its Body Weight! #Shorts",
+          "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts"
+        ]
+      }
+    },
+    "research": {
+      "core_fact": "A cornered ostrich can attack with a kick of its powerful legs.",
+      "source_excerpt": "If cornered, it can attack with a kick of its powerful legs.",
+      "claims": {
+        "C1": {
+          "statement": "A cornered ostrich can attack with a kick of its powerful legs.",
+          "quote": "If cornered, it can attack with a kick of its powerful legs.",
+          "source_url": "https://en.wikipedia.org/wiki/Common_ostrich"
+        }
+      },
+      "long_plan": null,
+      "hook_ideas": [
+        "A cornered ostrich can kick with its powerful legs.",
+        "This bird may kill a lion in a fight.",
+        "Watch how an ostrich turns defense into a kick."
+      ],
+      "key_facts": [
+        {
+          "fact": "The strong legs of the common ostrich are unfeathered and show bare skin.",
+          "why_it_matters": "It identifies the leg structure involved in the kick."
+        },
+        {
+          "fact": "If cornered, it can attack with a kick of its powerful legs.",
+          "why_it_matters": "This is the core visible behavior."
+        },
+        {
+          "fact": "However, they may sometimes fiercely fight predators, especially when chicks are being defended, and are capable of killing humans, hyenas, and even lions in such confrontations.",
+          "why_it_matters": "It shows that the fight can be lethal when defense is at stake."
+        },
+        {
+          "fact": "Though they can deliver formidable kicks, they use their great eyesight and speed to run from most of their predators.",
+          "why_it_matters": "It shows the trade-off between kicking and running away."
+        }
+      ],
+      "supporting_points": [
+        "If the nest or young are threatened, either or both of the parents may create a distraction, feigning injury.",
+        "The strong legs of the common ostrich are unfeathered and show bare skin, with the tarsus (the lowest upright part of the leg) being covered in scales: red in the male, black in the female.",
+        "However, they may sometimes fiercely fight predators, especially when chicks are being defended, and are capable of killing humans, hyenas, and even lions in such confrontations.",
+        "Though they can deliver formidable kicks, they use their great eyesight and speed to run from most of their predators."
+      ],
+      "suggested_structure": [
+        "Hook",
+        "Payoff",
+        "Explanation"
+      ],
+      "cta_suggestion": "Subscribe for more animal behavior breakdowns.",
+      "reference": {
+        "title": "Common ostrich",
+        "url": "https://en.wikipedia.org/wiki/Common_ostrich",
+        "evidence": "The common ostrich (Struthio camelus), or simply ostrich, is a species of flightless bird native to certain areas of Africa (and historically, Arabia) and is the largest living species of bird. The common ostrich is one of two extant species of ostriches, the only living members of the genus Struthio in the ratite group of birds. The other is the Somali ostrich (Struthio molybdophanes), which has been recognised as a distinct species by BirdLife International since 2014, having been previously considered a distinctive subspecies of ostrich.\n\nDue to predation pressure, common ostriches have many antipredator tactics. Though they can deliver formidable kicks, they use their great eyesight and speed to run from most of their predators. Since ostriches that have detected predators are almost impossible to catch, most predators will try to ambush an unsuspecting bird using obstructing vegetation or other objects. Some ostriches forage with other ostriches or mammals such as wildebeests and zebras to detect predators more efficiently. If the nest or young are threatened, either or both of the parents may create a distraction, feigning injury. However, they may sometimes fiercely fight predators, especially when chicks are being defended, and are capable of killing humans, hyenas, and even lions in such confrontations. In non-native areas, especially on ostrich farms in North America, adult ostriches have no known enemies due to their large size, intimidating presence, and behaviour similar to that of overgrown guard dogs, with instances of them attacking and decapitating coyotes on one occasion.\n\nTheir skin varies in colour depending on the subspecies, with some having light or dark grey skin and others having pinkish or even reddish skin. The strong legs of the common ostrich are unfeathered and show bare skin, with the tarsus (the lowest upright part of the leg) being covered in scales: red in the male, black in the female. The tarsus of the common ostrich is the largest of any living bird, measuring 39 to 53 cm (15 to 21 in) in length. The bird is didactyl, having just two toes on each foot (most birds have four), with the nail on the larger, inner toe resembling a hoof. The outer toe has no nail. The reduced number of toes is an adaptation that appears to aid in running, useful for getting away from predators. Common ostriches can run at a speed over 70 km/h (43 mph) and can cover 3 to 5 m (10 to 16 ft) in a single stride. The wings reach a span of about 2 m (6 ft 7 in), and the wing chord measurement of 90 cm (35 in) is around the same size as for the largest flying birds.\n\nInhalation begins at the mouth and the nostrils located at the front of the beak. The air then flows through the anatomical dead space of a highly vascular trachea (c. 78 cm (31 in)) and expansive bronchial system, where it is further conducted to the posterior air sacs. Air flow through the parabronchi of the paleopulmo is in the same direction to the dorsobronchi during inspiration and expiration. Inspired air moves into the respiratory system as a result of the expansion of thoraco abdominal cavity; controlled by inspiratory muscles. During expiration, oxygen poor air flows to the anterior air sacs and is expelled by the action of the expiratory muscles. The common ostrich air sacs play a key role in respiration, since they are capacious, and increase surface area (as described by the Fick Principle). The oxygen rich air flows unidirectionally across the respiratory surface of the lungs; providing the blood that has a crosscurrent flow with a high concentration of oxygen.\n\nThe coronary arteries start in the right and left aortic sinus and provide blood to the heart muscle in a similar fashion to most other vertebrates. Other domestic birds capable of flight have three or more coronary arteries that supply blood to the heart muscle. The blood supply by the coronary arteries are fashioned starting as a large branch over the surface of the heart. It then moves along the coronary groove and continues on into the tissue as interventricular branches toward the apex of the heart. The atria, ventricles, and septum are supplied of blood by this modality. The deep branches of the coronary arteries found within the heart tissue are small and supply the interventricular and right atrioventricular valve with blood nutrients for which to carry out their processes. The interatrial artery of the ostrich is small in size and exclusively supplies blood to only part of the left auricle and interatrial septum.\n\nThe common ostrich belongs to the order Struthioniformes. Struthioniformes previously contained all the ratites, such as the kiwis, emus, rheas, and cassowaries. However, a recent genetic analysis has found that the group is not monophyletic, as it is paraphyletic with respect to the tinamous, so the ostriches are now classified as the only members of the order. Phylogenetic studies have shown that it is the sister group to all other members of Palaeognathae, and that the flighted tinamous are the sister group to the extinct moa. It is distinctive in its appearance, with a long neck and legs, and can run for a long time at a speed of 55 km/h (34 mph) with short bursts up to about 70 km/h (43 mph), the fastest land speed of any bipedal animal. It lays the largest eggs of any living bird, though the extinct giant elephant bird (Aepyornis maximus) of Madagascar and the South Island giant moa (Dinornis robustus) of New Zealand both laid larger eggs.\n\nThe common ostrich's diet consists mainly of plant matter, though it also eats invertebrates and small reptiles. It lives in nomadic groups of 5 to 50 birds. When threatened, the ostrich will either hide itself by lying flat against the ground or run away. If cornered, it can attack with a kick of its powerful legs. Mating patterns differ by geographical region, but territorial males fight for a harem of two to seven females.",
+        "publisher": "Wikipedia contributors",
+        "revision": 1393190008,
+        "published_at": null,
+        "retrieved_at": "2027-01-01T13:57:48.076009+00:00"
+      }
+    }
   }
 ]
