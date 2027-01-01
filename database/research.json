@@ -5000,5 +5000,55 @@
         "url": "https://en.wikipedia.org/wiki/Hairy_frog"
       }
     }
+  },
+  {
+    "timestamp": "2027-01-01T10:05:58.191131+00:00",
+    "topic": {
+      "chosen_topic": "Star-nosed mole's 22 touch-sensitive nasal tentacles that let it identify and consume prey in under 230 milliseconds",
+      "suggested_title": "World's Fastest Eater: How the Star-Nosed Mole Hunts in 200 Milliseconds #Shorts",
+      "unique_angle": "Focus on the 22 fleshy, star-shaped tentacles packed with 25,000 Eimer's organs that function like high-speed tactile eyes, enabling the mole to find, identify, and swallow food faster than the human eye can blink.",
+      "format": "short",
+      "source_subject": "Star-nosed mole",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Driven by recent viral momentum around star-nosed mole adaptations, this topic delivers high visual shock value and a concrete biomechanical record: it is officially the world's fastest foraging mammal (consuming prey in 227 milliseconds). It introduces a completely fresh sensory mechanism not covered in the channel's recent library."
+    },
+    "research": {
+      "core_fact": "The star-nosed mole can identify and consume an individual prey item in as little as 120 milliseconds.",
+      "source_excerpt": "A report in the journal Nature gives this animal the title of fastest-eating mammal, taking as little as 120 milliseconds (average: 227 ms) to identify and consume individual food items.",
+      "long_plan": null,
+      "hook_ideas": [
+        "This blind creature can find and swallow food faster than a human blink.",
+        "Meet the world's fastest eater: it devours prey in just 120 milliseconds.",
+        "Watch this bizarre 22-tentacled nose inhale food at record-breaking speed."
+      ],
+      "key_facts": [
+        {
+          "fact": "The mole's brain decides whether an object is edible in approximately eight milliseconds.",
+          "why_it_matters": "This reaction speed approaches the physical limit of how fast neurons can transmit information."
+        },
+        {
+          "fact": "Its nose is ringed by 22 fleshy appendages packed with more than 25,000 sensory Eimer's organs.",
+          "why_it_matters": "It creates a high-definition tactile map that completely replaces the need for functional eyes."
+        }
+      ],
+      "supporting_points": [
+        "During rapid foraging, the mole touches between 10 and 15 distinct areas of ground every single second.",
+        "The outer rays act like peripheral vision, quickly shifting the target to the highly sensitive 11th ray pair.",
+        "Specialized tweezer-like front teeth sit directly behind the 11th rays to instantly seize tiny prey.",
+        "This lightning-fast handling time allows the mole to survive on tiny food items other animals cannot profitably catch."
+      ],
+      "suggested_structure": [
+        "Hook: Show high-speed footage of the mole striking and consuming prey in an instant.",
+        "Payoff: Reveal the Guinness-record speed of 120 to 227 milliseconds per meal.",
+        "Explanation: Break down how the 22 tactile rays and 11th-pair fovea guide the tweezer teeth.",
+        "Outro: Conclude on how extreme speed turns tiny prey into a private buffet in the dark."
+      ],
+      "cta_suggestion": "Subscribe to explore more of the animal kingdom's weirdest superpowers!",
+      "reference": {
+        "title": "Star-nosed mole",
+        "url": "https://en.wikipedia.org/wiki/Star-nosed_mole"
+      }
+    }
   }
 ]

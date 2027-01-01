@@ -3843,5 +3843,46 @@
       "action_opening": true
     },
     "long_script": null
+  },
+  {
+    "timestamp": "2027-01-01T10:06:18.619687+00:00",
+    "topic": {
+      "chosen_topic": "Star-nosed mole's 22 touch-sensitive nasal tentacles that let it identify and consume prey in under 230 milliseconds",
+      "suggested_title": "World's Fastest Eater: How the Star-Nosed Mole Hunts in 200 Milliseconds #Shorts",
+      "unique_angle": "Focus on the 22 fleshy, star-shaped tentacles packed with 25,000 Eimer's organs that function like high-speed tactile eyes, enabling the mole to find, identify, and swallow food faster than the human eye can blink.",
+      "format": "short",
+      "source_subject": "Star-nosed mole",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Driven by recent viral momentum around star-nosed mole adaptations, this topic delivers high visual shock value and a concrete biomechanical record: it is officially the world's fastest foraging mammal (consuming prey in 227 milliseconds). It introduces a completely fresh sensory mechanism not covered in the channel's recent library."
+    },
+    "short_script": {
+      "title": "World's Fastest Eater: The Star-Nosed Mole #Shorts",
+      "estimated_word_count": 74,
+      "sections": [
+        {
+          "label": "Hook",
+          "narration": "Meet the world's fastest eater.",
+          "visual_suggestion": "Star-nosed mole catching and eating earthworm"
+        },
+        {
+          "label": "Payoff",
+          "narration": "In slow motion, it devours prey in 120 milliseconds.",
+          "visual_suggestion": "Star-nosed mole eating earthworm in slow motion close-up"
+        },
+        {
+          "label": "Sensory System",
+          "narration": "Twenty-two fleshy nasal tentacles packed with twenty-five thousand Eimer's organs act like tactile eyes. They touch up to fifteen surfaces every second, routing food straight to tweezer-like front teeth.",
+          "visual_suggestion": "Star-nosed mole moving nasal rays rapidly against soil"
+        },
+        {
+          "label": "Neural Record",
+          "narration": "The mole's brain decides if something is edible in eight milliseconds, near the physical speed limit of neurons. Averaging 227 milliseconds per catch, it turns tiny meals into an unbeatable feast.",
+          "visual_suggestion": "Star-nosed mole searching underground tunnel and seizing prey"
+        }
+      ],
+      "action_opening": true
+    },
+    "long_script": null
   }
 ]

@@ -4235,5 +4235,50 @@
       }
     ],
     "long_media": []
+  },
+  {
+    "timestamp": "2027-01-01T10:07:57.605764+00:00",
+    "topic": {
+      "chosen_topic": "Star-nosed mole's 22 touch-sensitive nasal tentacles that let it identify and consume prey in under 230 milliseconds",
+      "suggested_title": "World's Fastest Eater: How the Star-Nosed Mole Hunts in 200 Milliseconds #Shorts",
+      "unique_angle": "Focus on the 22 fleshy, star-shaped tentacles packed with 25,000 Eimer's organs that function like high-speed tactile eyes, enabling the mole to find, identify, and swallow food faster than the human eye can blink.",
+      "format": "short",
+      "source_subject": "Star-nosed mole",
+      "related_short_title": null,
+      "matched_keyword": "amazing animal facts",
+      "reasoning": "Driven by recent viral momentum around star-nosed mole adaptations, this topic delivers high visual shock value and a concrete biomechanical record: it is officially the world's fastest foraging mammal (consuming prey in 227 milliseconds). It introduces a completely fresh sensory mechanism not covered in the channel's recent library."
+    },
+    "short_media": [
+      {
+        "section": 1,
+        "label": "Hook",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Star nosed mole catching and eating"
+      },
+      {
+        "section": 2,
+        "label": "Payoff",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_01.mp4",
+        "query": "Star nosed mole catching and eating",
+        "zoom": 1.2
+      },
+      {
+        "section": 3,
+        "label": "Sensory System",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_03.mp4",
+        "query": "star-nosed mole earthworm mole Star nosed moving"
+      },
+      {
+        "section": 4,
+        "label": "Neural Record",
+        "type": "video",
+        "file": "/home/runner/work/youtube-automation/youtube-automation/agents/../assets/media/short/section_04.mp4",
+        "query": "star-nosed mole earthworm mole Star nosed searching"
+      }
+    ],
+    "long_media": []
   }
 ]
