@@ -1,20 +1,9 @@
-"""
-Media Agent
------------
-Purpose: Take the latest script (database/scripts.json) and, for each section,
-find a matching stock video clip (or photo as fallback) using the Pexels API --
-completely free, no billing, just a free API key.
-
-Downloads media files into assets/media/<short|long>/section_N.<ext> and saves
-a manifest (database/media.json) mapping each section to its downloaded file,
-so the Editor Agent can later stitch everything together with FFmpeg.
-
-Run standalone for testing:
-    python agents/media_agent.py
-"""
+"""Select distinct, attributable Pexels media and verify each shot before rendering."""
 
 import os
-from _pipeline_utils import safe_run, call_json
+import subprocess
+from _content_guard import append_record, receipt, file_sha256, active_formats
+from _pipeline_utils import safe_run
 import re
 import json
 import time
@@ -22,7 +11,7 @@ import datetime
 import requests
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(os.path.join(os.path.dirname(__file__), '..', '.env'))
 
 PEXELS_API_KEY = os.getenv("PEXELS_API_KEY")
 
@@ -44,31 +33,6 @@ def load_latest_scripts():
     return history[-1]
 
 
-
-def get_anchor_keywords(topic_info):
-    """Ask Gemini for 2-3 concrete, filmable subject keywords (e.g. 'bobcat', 'kitten')
-    that we force into EVERY section's search query, so stock footage stays on-topic
-    even when a section's visual_suggestion is vague or abstract."""
-    prompt = f"""Topic: {topic_info.get("chosen_topic")}
-Title: {topic_info.get("suggested_title")}
-
-List 2-3 concrete, filmable nouns that best represent this video's main subject
-(e.g. a specific animal, object, or setting -- not abstract ideas). These will be
-used as stock-footage search keywords, so they must be visual and literal.
-
-Respond ONLY with a JSON array of strings, no markdown, e.g. ["bobcat", "kitten", "veterinarian"]"""
-
-    try:
-        keywords = call_json(prompt, expected_type=list)
-        if isinstance(keywords, list) and keywords:
-            return [str(k) for k in keywords[:3]]
-    except Exception as e:
-        print(f"[Media Agent] WARNING: Could not extract anchor keywords ({e}). "
-              f"Falling back to visual_suggestion text only.")
-
-    return []
-
-
 def clean_query(visual_suggestion, narration, anchor_keywords=None):
     """Turn a visual suggestion into a short, effective search query, always
     grounded with the topic's anchor keywords so results stay on-subject."""
@@ -85,70 +49,56 @@ def clean_query(visual_suggestion, narration, anchor_keywords=None):
     return " ".join(query_words)
 
 
-def search_pexels_video(query, orientation="portrait", max_retries=3):
-    """Search Pexels for a matching video clip. Returns a direct .mp4 URL or None."""
+from functools import lru_cache
+from pathlib import Path
+from _media_checks import probe
+
+ASSETS = {}
+USED = set()
+
+
+@lru_cache(maxsize=128)
+def candidates(query, orientation, kind):
     if not PEXELS_API_KEY:
-        raise ValueError("PEXELS_API_KEY missing. Set it in your .env file.")
-
-    url = "https://api.pexels.com/videos/search"
-    headers = {"Authorization": PEXELS_API_KEY}
-    params = {"query": query, "orientation": orientation, "per_page": 1}
-
-    wait_seconds = 10
-    for attempt in range(1, max_retries + 1):
-        response = requests.get(url, headers=headers, params=params, timeout=30)
-        if response.status_code == 429 and attempt < max_retries:
-            print(f"[Media Agent] Rate limited. Waiting {wait_seconds}s...")
-            time.sleep(wait_seconds)
-            wait_seconds *= 2
-            continue
-        if not response.ok:
-            print(f"[Pexels API Error {response.status_code}]: {response.text}")
-            return None
-        data = response.json()
-        videos = data.get("videos", [])
-        if not videos:
-            return None
-
-        # Pick a reasonably sized mp4 file (avoid huge 4K downloads)
-        video_files = videos[0].get("video_files", [])
-        candidates = [v for v in video_files if v.get("file_type") == "video/mp4"]
-        candidates.sort(key=lambda v: v.get("width", 0))
-        for v in candidates:
-            if v.get("width", 0) >= 720:
-                return v["link"]
-        return candidates[-1]["link"] if candidates else None
-
-    return None
+        raise ValueError('Pexels is not configured.')
+    route = 'videos/search' if kind == 'video' else 'v1/search'
+    for attempt in range(3):
+        response = requests.get('https://api.pexels.com/' + route,
+                                headers={'Authorization': PEXELS_API_KEY},
+                                params={'query': query, 'orientation': orientation, 'per_page': 8},
+                                timeout=30)
+        if response.status_code not in (429, 500, 502, 503, 504):
+            break
+        time.sleep(3 * 2 ** attempt)
+    response.raise_for_status()
+    data = response.json()
+    rows = []
+    for obj in data[kind + 's']:
+        if kind == 'video':
+            choices = [c for c in obj['video_files'] if c.get('file_type') == 'video/mp4'
+                       and min(c.get('width') or 0, c.get('height') or 0) >= 540]
+            if not choices:
+                continue
+            url = min(choices, key=lambda c: abs(max(c['width'], c['height']) - 1920))['link']
+            author = obj['user']['name']
+        else:
+            url, author = obj['src']['large2x'], obj['photographer']
+        text = (obj.get('alt', '') + ' ' + obj['url']).lower().replace('-', ' ')
+        score = sum(w in text for w in set(query.lower().split())) + min(obj.get('duration', 0), 12)/12
+        ASSETS[url] = dict(asset_id=kind + ':' + str(obj['id']), creator=author, source=obj['url'],
+                           license='https://www.pexels.com/license/', relevance=round(score, 2))
+        rows.append((score, url))
+    return [url for score, url in sorted(rows, reverse=True)]
 
 
-def search_pexels_photo(query, orientation="portrait", max_retries=3):
-    """Fallback: search Pexels for a matching photo. Returns a direct image URL or None."""
-    if not PEXELS_API_KEY:
-        raise ValueError("PEXELS_API_KEY missing. Set it in your .env file.")
+def search_pexels_video(query, orientation='portrait'):
+    return next((url for url in candidates(query, orientation, 'video')
+                 if ASSETS[url]['asset_id'] not in USED), None)
 
-    url = "https://api.pexels.com/v1/search"
-    headers = {"Authorization": PEXELS_API_KEY}
-    params = {"query": query, "orientation": orientation, "per_page": 1}
 
-    wait_seconds = 10
-    for attempt in range(1, max_retries + 1):
-        response = requests.get(url, headers=headers, params=params, timeout=30)
-        if response.status_code == 429 and attempt < max_retries:
-            print(f"[Media Agent] Rate limited. Waiting {wait_seconds}s...")
-            time.sleep(wait_seconds)
-            wait_seconds *= 2
-            continue
-        if not response.ok:
-            print(f"[Pexels API Error {response.status_code}]: {response.text}")
-            return None
-        data = response.json()
-        photos = data.get("photos", [])
-        if not photos:
-            return None
-        return photos[0]["src"]["large2x"]
-
-    return None
+def search_pexels_photo(query, orientation='portrait'):
+    return next((url for url in candidates(query, orientation, 'photo')
+                 if ASSETS[url]['asset_id'] not in USED), None)
 
 
 def download_file(url, output_path, max_retries=4):
@@ -178,140 +128,84 @@ def download_file(url, output_path, max_retries=4):
     raise last_error
 
 
-def fetch_media_for_script(script, script_type, orientation, anchor_keywords):
-    """For each section in the script, find + download a matching video (or photo fallback)."""
-    out_dir = os.path.join(MEDIA_DIR, script_type)
-    os.makedirs(out_dir, exist_ok=True)
-
-    action_opening = script_type == "short" and script.get("action_opening")
-    required_queries = script.get("required_footage_queries", []) if script_type == "long" else []
-    if action_opening:
-        hook = script["sections"][0]
-        required_queries = [clean_query(hook["visual_suggestion"], hook["narration"])]
-    required_framings = (orientation, "landscape") if action_opening else (orientation,)
-    required_urls = set()
-    manifest = []
-    for i, section in enumerate(script["sections"], start=1):
-        if action_opening and i == 2:
-            manifest.append({**manifest[0], "section": i, "label": section["label"], "zoom": 1.2})
+def fetch_media_for_script(script, script_type, orientation, anchor_keywords, *, record=None):
+    directory = Path(MEDIA_DIR) / script_type
+    directory.mkdir(parents=True, exist_ok=True)
+    required = script.get('required_footage_queries', [])
+    opening = script_type == 'short' and script.get('action_opening')
+    manifest, used_urls, hashes = [], set(), set()
+    for i, section in enumerate(script['sections'], 1):
+        if opening and i == 2:
+            manifest.append({**manifest[0], 'section': i, 'label': section['label'],
+                             'zoom': 1.2, 'replay_of': 1})
             continue
-        if i <= len(required_queries):
-            query = required_queries[i - 1]
-            file_path = os.path.join(out_dir, f"section_{i:02d}.mp4")
-            for framing in required_framings:
-                video_url = search_pexels_video(query, orientation=framing)
-                if not video_url or video_url in required_urls:
-                    continue
+        required_video = i == 1 or i <= len(required)
+        if i <= len(required):
+            query = required[i - 1]
+        else:
+            query = clean_query(section.get('visual_suggestion', ''), section.get('narration', ''),
+                                [] if opening and i == 1 else anchor_keywords)
+        options = [('video', orientation)]
+        if orientation == 'portrait':
+            options.append(('video', 'landscape'))
+        if not required_video:
+            options.append(('photo', orientation))
+        found = False
+        for kind, framing in options:
+            search = search_pexels_video if kind == 'video' else search_pexels_photo
+            for _ in range(3):
+                url = search(query, orientation=framing)
+                if not url or url in used_urls:
+                    break
+                used_urls.add(url)
+                source = ASSETS.get(url, {})
+                if source:
+                    USED.add(source['asset_id'])
+                dest = directory / ('section_%02d.%s' % (i, 'mp4' if kind == 'video' else 'jpg'))
+                attempt = dest.with_name('pending_' + dest.name)
+                item = dict(section=i, label=section['label'], query=query, type=kind,
+                            file=str(dest), **source)
                 try:
-                    download_file(video_url, file_path)
-                except requests.RequestException:
+                    download_file(url, str(attempt))
+                    if record is not None:
+                        duration = probe(attempt, kind)
+                        digest = file_sha256(attempt)
+                        if digest in hashes or not source.get('creator'):
+                            continue
+                        hashes.add(digest)
+                        attempt.replace(dest)
+                        item['proof'] = receipt(record, script_type, dest, 'media')
+                        item['seconds'] = duration
+                    elif attempt.exists():
+                        attempt.replace(dest)
+                except (OSError, ValueError, requests.RequestException, subprocess.SubprocessError):
                     continue
-                manifest.append({"section": i, "label": section["label"], "type": "video",
-                                 "file": file_path, "query": query})
-                required_urls.add(video_url)
+                manifest.append(item)
+                found = True
                 break
-            else:
-                raise ValueError(f"No distinct required footage found for {script_type} shot {i} ({query!r}).")
-            continue
-
-        query = clean_query(section.get("visual_suggestion", ""), section.get("narration", ""), anchor_keywords)
-        print(f"[Media Agent] ({script_type}) Section {i} [{section['label']}] -> searching: \"{query}\"")
-
-        video_url = search_pexels_video(query, orientation=orientation)
-        photo_url = None if video_url else search_pexels_photo(query, orientation=orientation)
-
-        # If the specific query found nothing, fall back to just the anchor
-        # keywords alone (broader, but still on-topic) before giving up.
-        if not video_url and not photo_url and anchor_keywords:
-            broad_query = " ".join(anchor_keywords)
-            print(f"[Media Agent] ({script_type}) Section {i}: no results, "
-                  f"retrying with broader query: \"{broad_query}\"")
-            video_url = search_pexels_video(broad_query, orientation=orientation)
-            photo_url = None if video_url else search_pexels_photo(broad_query, orientation=orientation)
-            query = broad_query
-
-        if video_url:
-            try:
-                file_path = os.path.join(out_dir, f"section_{i:02d}.mp4")
-                download_file(video_url, file_path)
-                manifest.append({"section": i, "label": section["label"], "type": "video", "file": file_path, "query": query})
-                continue
-            except Exception as e:
-                print(f"[Media Agent] WARNING: Video download ultimately failed for section {i} ({e}). "
-                      f"Trying a photo instead...")
-                photo_url = search_pexels_photo(query, orientation=orientation)
-
-        if photo_url:
-            try:
-                file_path = os.path.join(out_dir, f"section_{i:02d}.jpg")
-                download_file(photo_url, file_path)
-                manifest.append({"section": i, "label": section["label"], "type": "photo", "file": file_path, "query": query})
-                continue
-            except Exception as e:
-                print(f"[Media Agent] WARNING: Photo download also failed for section {i} ({e}).")
-
-        print(f"[Media Agent] WARNING: No usable media for section {i} (\"{query}\"). "
-              f"Editor Agent will use a black clip here instead.")
-        manifest.append({"section": i, "label": section["label"], "type": None, "file": None, "query": query})
-
+            if found:
+                break
+        if not found:
+            raise ValueError(f'No valid distinct footage for {script_type} section {i}.')
     return manifest
 
 
-def save_result(topic_info, short_manifest, long_manifest):
-    os.makedirs(os.path.dirname(MEDIA_DB_PATH), exist_ok=True)
-    record = {
-        "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-        "topic": topic_info,
-        "short_media": short_manifest,
-        "long_media": long_manifest,
-    }
-
-    history = []
-    if os.path.exists(MEDIA_DB_PATH):
-        with open(MEDIA_DB_PATH, "r") as f:
-            try:
-                history = json.load(f)
-            except json.JSONDecodeError:
-                history = []
-
-    history.append(record)
-    with open(MEDIA_DB_PATH, "w") as f:
-        json.dump(history, f, indent=2)
-
-    return record
-
-
 def run():
-    print("[Media Agent] Loading latest scripts...")
+    from _vision import position_subjects
     record = load_latest_scripts()
-    topic_info = record["topic"]
-
-    print("[Media Agent] Extracting anchor keywords to keep every clip on-topic...")
-    anchor_keywords = get_anchor_keywords(topic_info)
-    print(f"[Media Agent] Anchor keywords: {anchor_keywords or '(none -- using visual_suggestion only)'}")
-
-    # Shorts are vertical (9:16), long-form is typically horizontal (16:9)
-    short_manifest = []
-    long_manifest = []
-
-    if record.get("short_script"):
-        print("[Media Agent] Fetching media for SHORT script (vertical)...")
-        short_manifest = fetch_media_for_script(record["short_script"], "short", "portrait", anchor_keywords)
-    else:
-        print("[Media Agent] No short_script -- skipping Short media.")
-
-    if record.get("long_script"):
-        print("[Media Agent] Fetching media for LONG-FORM script (horizontal)...")
-        long_manifest = fetch_media_for_script(record["long_script"], "long", "landscape", anchor_keywords)
-    else:
-        print("[Media Agent] No long_script -- skipping Long media.")
-
-    saved = save_result(topic_info, short_manifest, long_manifest)
-
-    print("\n[Media Agent] Done. Media saved under assets/media/short/ and assets/media/long/")
-    print("Manifest saved to database/media.json")
-    return saved
+    topic = record['topic']
+    anchors = [topic['source_subject'].split('(')[0].strip()]
+    output = dict(timestamp=datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                  topic=topic, script_timestamp=record['timestamp'], short_media=[], long_media=[])
+    for fmt in active_formats(record):
+        script = record[fmt + '_script']
+        items = fetch_media_for_script(script, fmt, 'portrait' if fmt == 'short' else 'landscape',
+                                       anchors, record=record)
+        position_subjects(script, items, topic['source_subject'])
+        output[fmt + '_media'] = items
+    append_record(MEDIA_DB_PATH, output)
+    return output
 
 
-if __name__ == "__main__":
-    safe_run(run, "Media Agent")
+if __name__ == '__main__':
+    safe_run(run, 'Media Agent')

@@ -1,28 +1,4 @@
-"""
-Editor Agent
-------------
-Purpose: Take the voiceover audio (assets/audio/) and matched media clips
-(assets/media/) and assemble them into a final, ready-to-upload .mp4 video
-for both the Short and Long-form versions, using FFmpeg.
-
-How it works:
-1. Load the latest script + media manifest.
-2. Measure the voiceover's total duration.
-3. Split that duration across sections, proportional to each section's word
-   count (a good proxy for how long the narrator spends on it).
-4. For each section, turn its media file (video clip or still photo) into a
-   normalized clip of the right duration, resolution or orientation.
-5. Concatenate all section clips into one silent video track.
-6. Mux that video track with the voiceover audio into the final .mp4.
-
-Requires FFmpeg installed and available on PATH.
-    Windows: https://www.gyan.dev/ffmpeg/builds/ (download "essentials" build,
-    unzip, add the "bin" folder to your PATH, then restart PowerShell).
-    Verify with: ffmpeg -version
-
-Run standalone for testing:
-    python agents/editor_agent.py
-"""
+"""Use speech timings, verified scenes and a subject-aware crop for each format."""
 
 import os
 import json
@@ -30,6 +6,10 @@ import shutil
 import subprocess
 import tempfile
 from _pipeline_utils import safe_run
+from _content_guard import active_formats, read_proof, check_file, save_proof
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
 
 SCRIPTS_DB_PATH = os.path.join(os.path.dirname(__file__), "..", "database", "scripts.json")
 MEDIA_DB_PATH = os.path.join(os.path.dirname(__file__), "..", "database", "media.json")
@@ -89,12 +69,34 @@ def opening_visual_durations(durations):
 
 
 def format_srt_time(seconds):
-    seconds = max(seconds, 0)
-    h = int(seconds // 3600)
-    m = int((seconds % 3600) // 60)
-    s = int(seconds % 60)
-    ms = int(round((seconds - int(seconds)) * 1000))
+    seconds, ms = divmod(max(0, round(seconds * 1000)), 1000)
+    minutes, s = divmod(seconds, 60)
+    h, m = divmod(minutes, 60)
     return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+def timed_captions(cues, size):
+    lines = []
+    for i in range(0, len(cues), size):
+        group = cues[i:i+size]
+        lines.extend([str(i//size + 1),
+                      format_srt_time(group[0][0]) + ' --> ' + format_srt_time(group[-1][1]),
+                      ' '.join(c[2] for c in group), ''])
+    return '\n'.join(lines)
+
+
+def beat_durations(sections, cues, duration):
+    # Locate each boundary among the provider's actual word timestamps.
+    counts = [len(s['narration'].split()) for s in sections]
+    edges = [0]
+    for i in range(1, len(counts)):
+        at = min(len(cues)-1, round(len(cues)*sum(counts[:i])/sum(counts)))
+        edges.append(cues[at][0])
+    edges.append(duration)
+    lengths = [b-a for a, b in zip(edges, edges[1:])]
+    if min(lengths) < .15:
+        raise ValueError('Missing speech for a scene.')
+    return lengths
 
 
 def chunk_words(narration, max_words=5):
@@ -138,8 +140,9 @@ def build_section_clip(media_item, duration, resolution, temp_dir, index):
     zoom = media_item.get("zoom", 1)
     zoom_width = round(width * zoom / 2) * 2
     zoom_height = round(height * zoom / 2) * 2
+    cx, cy = media_item.get("center", [.5, .5])
     scale_filter = (f"scale={zoom_width}:{zoom_height}:force_original_aspect_ratio=increase,"
-                    f"crop={width}:{height}")
+                    f"crop={width}:{height}:x='clip(iw*{cx}-ow/2,0,iw-ow)':y='clip(ih*{cy}-oh/2,0,ih-oh)',setsar=1")
 
     if media_item["type"] == "video" and media_item["file"]:
         cmd = [
@@ -160,15 +163,7 @@ def build_section_clip(media_item, duration, resolution, temp_dir, index):
             output_path,
         ]
     else:
-        # No media found for this section -- generate a plain black clip so the
-        # video still assembles correctly instead of crashing.
-        cmd = [
-            "ffmpeg", "-y",
-            "-f", "lavfi", "-i", f"color=c=black:s={width}x{height}:d={duration}",
-            "-vf", "fps=30",
-            "-pix_fmt", "yuv420p",
-            output_path,
-        ]
+        raise ValueError(f'No usable footage for section {index}.')
 
     subprocess.run(cmd, capture_output=True, check=True)
     return output_path
@@ -216,6 +211,7 @@ def mux_audio_video_with_captions(video_filename, audio_path, captions_filename,
         "-filter_complex", f"[0:v]subtitles={captions_filename}:force_style='{style}'[v]",
         "-map", "[v]", "-map", "1:a:0",
         "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+        "-af", "loudnorm=I=-16:TP=-1.5:LRA=9", "-ar", "48000",
         "-c:a", "aac", "-b:a", "192k", "-ac", "2",
         "-shortest",
         output_path,
@@ -223,15 +219,17 @@ def mux_audio_video_with_captions(video_filename, audio_path, captions_filename,
     subprocess.run(cmd, capture_output=True, check=True, cwd=cwd)
 
 
-def assemble_video(script, media_manifest, audio_path, script_type):
+def assemble_video(script, media_manifest, audio_path, script_type, cues):
     resolution = RESOLUTIONS[script_type]
     sections = script["sections"]
 
     print(f"[Editor Agent] ({script_type}) Measuring voiceover duration...")
     total_duration = get_audio_duration(audio_path)
-    durations = compute_section_durations(sections, total_duration)
+    durations = beat_durations(sections, cues, total_duration)
 
     media_by_section = {m["section"]: m for m in media_manifest}
+    if len(media_manifest) != len(sections) or set(media_by_section) != set(range(1, len(sections)+1)):
+        raise ValueError('Missing or duplicate media section.')
     visual_durations = durations
     if script_type == "short" and script.get("action_opening"):
         for index in (1, 2):
@@ -254,9 +252,7 @@ def assemble_video(script, media_manifest, audio_path, script_type):
         concat_clips(clip_paths, temp_dir, silent_video_path)
 
         print(f"[Editor Agent] ({script_type}) Generating captions...")
-        captions_content = build_srt_captions(
-            sections, durations, max_words=3 if script_type == "short" else 5,
-        )
+        captions_content = timed_captions(cues, 3 if script_type == 'short' else 5)
         captions_path = os.path.join(temp_dir, "captions.srt")
         with open(captions_path, "w", encoding="utf-8") as f:
             f.write(captions_content)
@@ -270,42 +266,33 @@ def assemble_video(script, media_manifest, audio_path, script_type):
             final_path, script_type, cwd=temp_dir,
         )
 
-    return final_path
+    return final_path, visual_durations
+
+
+def validate_media(record, fmt, items):
+    if not record[fmt + '_script'].get('reviewed'):
+        raise ValueError('Missing editorial approval.')
+    for item in items:
+        if not all(item.get(k) for k in ('creator', 'asset_id', 'license', 'source', 'visual_pass')):
+            raise ValueError('Missing rights or visual review.')
+        check_file(record, fmt, item['file'], item['proof'], 'media')
 
 
 def run():
     check_ffmpeg()
-
-    print("[Editor Agent] Loading latest scripts + media manifest...")
-    script_record = load_latest(SCRIPTS_DB_PATH, "scripts")
-    media_record = load_latest(MEDIA_DB_PATH, "media")
-
-    short_audio = os.path.join(AUDIO_DIR, "latest_voiceover_short.mp3")
-    long_audio = os.path.join(AUDIO_DIR, "latest_voiceover_long.mp3")
-
-    results = {}
-
-    if script_record.get("short_script") and os.path.exists(short_audio):
-        results["short"] = assemble_video(
-            script_record["short_script"], media_record.get("short_media", []), short_audio, "short"
-        )
-    else:
-        print("[Editor Agent] No short_script/audio -- skipping Short video.")
-
-    if script_record.get("long_script") and os.path.exists(long_audio):
-        results["long"] = assemble_video(
-            script_record["long_script"], media_record.get("long_media", []), long_audio, "long"
-        )
-    else:
-        print("[Editor Agent] No long_script/audio -- skipping Long video.")
-
-    if not results:
-        raise FileNotFoundError("Nothing to assemble -- no script+audio pair found for either format.")
-
-    print("\n[Editor Agent] Done! Final videos:")
-    for kind, path in results.items():
-        print(f"  - {kind}: {path}")
+    record = load_latest(SCRIPTS_DB_PATH, 'scripts')
+    media = load_latest(MEDIA_DB_PATH, 'media')
+    if media['script_timestamp'] != record['timestamp']:
+        raise ValueError('Mismatched media manifest.')
+    for fmt in active_formats(record):
+        path = Path(AUDIO_DIR) / f'latest_voiceover_{fmt}.mp3'
+        voice = read_proof(ROOT, record, fmt, path, 'voice')
+        items = media[fmt + '_media']
+        validate_media(record, fmt, items)
+        output, durations = assemble_video(record[fmt + '_script'], items, str(path), fmt, voice['cues'])
+        save_proof(ROOT, record, fmt, output, 'render', voice_hash=voice['sha256'],
+                   scenes=[{'seconds': d, 'type': item['type']} for d, item in zip(durations, items)])
 
 
 if __name__ == "__main__":
-    safe_run(run, "Topic Agent")
+    safe_run(run, "Editor Agent")

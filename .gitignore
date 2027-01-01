@@ -35,3 +35,11 @@ reports/growth_report.md
 /reports/private/
 token_*.backup*.pickle
 token_*.new.pickle
+
+# Per-run proofs, local recovery copies and private metrics
+/assets/run_state/
+/database/*.bak
+/database/*.lock
+/database/*.tmp
+/reports/private/
+/assets/analytics/

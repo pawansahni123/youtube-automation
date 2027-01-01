@@ -1,41 +1,15 @@
-"""
-QA Agent
---------
-Purpose: Run right after the Editor Agent and inspect the final videos
-(assets/final_videos/) for signs that something went wrong during editing --
-before Upload Agent ever gets a chance to publish a broken video.
-
-Two layers of checks:
-1. TECHNICAL checks (fast, free, via ffprobe/ffmpeg):
-   - Does the file have both a video and an audio stream?
-   - Is the resolution correct for its format (1080x1920 short / 1920x1080 long)?
-   - Is the duration reasonable (not near-zero, roughly matches the voiceover)?
-   - Is too much of the video a solid black screen (a sign media/clips failed
-     to download and Editor Agent silently fell back to black filler)?
-
-2. AI VISUAL SPOT-CHECK (Gemini Vision, optional -- only runs if a Gemini key
-   is configured): samples a few frames and asks Gemini whether they look like
-   normal, intentional video content or broken/blank frames.
-
-If ANY check fails, this agent raises an error with a clear, specific message
--- which (via safe_run) stops the pipeline before Thumbnail/SEO/Upload run,
-so a bad edit never reaches YouTube. All results are logged to
-database/qa_reports.json regardless of pass/fail, so you can review history.
-
-Run standalone for testing:
-    python agents/qa_agent.py
+"""Check the final streams, narration, scene timing and subject after cropping.
+Production scripts require positive visual review. Legacy records cannot be uploaded.
 """
 
 import os
-from _pipeline_utils import safe_run, GEMINI_API_KEYS, GEMINI_MODEL_NAME
-from _content_guard import active_formats, file_sha256, load_history, write_json_atomic
+from _pipeline_utils import safe_run, GEMINI_API_KEYS
+from _content_guard import active_formats, file_sha256, load_history, binding, read_proof, append_record
 import re
 import json
-import base64
 import subprocess
 import datetime
-import tempfile
-import requests
+from _vision import review, frame
 
 PROJECT_ROOT = os.path.join(os.path.dirname(__file__), "..")
 FINAL_VIDEOS_DIR = os.path.join(PROJECT_ROOT, "assets", "final_videos")
@@ -50,15 +24,11 @@ EXPECTED_RESOLUTIONS = {
 
 # If more than this fraction of the video is solid black, treat it as a
 # likely media-download failure rather than intentional content.
-MAX_BLACK_RATIO = 0.35
+MAX_BLACK_RATIO = 0.0
 
 # How much the final video's duration is allowed to differ from the
 # voiceover's duration before we flag it as a mismatch (seconds).
-MAX_DURATION_DRIFT_SECONDS = 3.0
-
-# How many evenly-spaced frames to sample for the optional AI visual check.
-AI_SAMPLE_FRAME_COUNT = 3
-
+MAX_DURATION_DRIFT_SECONDS = 1.0
 
 def run_ffprobe_json(path):
     result = subprocess.run(
@@ -145,88 +115,22 @@ def check_black_screen_ratio(path, format_name, total_duration, issues):
         )
 
 
-def extract_sample_frames(path, total_duration, count=AI_SAMPLE_FRAME_COUNT, *, timestamps=None):
-    """Extract evenly spaced or explicitly timed frames as base64 JPEG strings."""
-    frames = []
-    if total_duration <= 0:
-        return frames
-
-    if timestamps is None:
-        timestamps = [total_duration * (i + 1) / (count + 1) for i in range(count)]
-    with tempfile.TemporaryDirectory() as temp_dir:
-        for i, timestamp in enumerate(timestamps):
-            frame_path = os.path.join(temp_dir, f"frame_{i}.jpg")
-            subprocess.run(
-                ["ffmpeg", "-y", "-ss", str(timestamp), "-i", path, "-frames:v", "1", frame_path],
-                capture_output=True,
-            )
-            if os.path.exists(frame_path):
-                with open(frame_path, "rb") as f:
-                    frames.append(base64.b64encode(f.read()).decode("utf-8"))
-
-    return frames
-
-
-def ai_visual_spot_check(path, format_name, total_duration, issues, opening_shot=None):
-    """Optional: ask Gemini Vision whether sampled frames look like normal,
-    intentional content. Skips silently if no Gemini key is configured or
-    the vision call fails for any reason -- this check is a bonus, not a
-    hard requirement, since the technical checks already catch the main
-    failure modes."""
-    if not GEMINI_API_KEYS:
-        return
-
-    try:
-        timestamps = [0.3, 4.5, total_duration * 0.7] if opening_shot else None
-        frames_b64 = extract_sample_frames(path, total_duration, timestamps=timestamps)
-        if not frames_b64:
-            return
-
-        opening_instruction = (
-            f"The first two images are the opening shot and replay. Expected subject and action: "
-            f"{json.dumps(opening_shot)}. Set opening_matches to false if those pictures clearly "
-            "show a different subject or unrelated action. A still frame alone may not prove motion.\n"
-            if opening_shot and len(frames_b64) == len(timestamps) else ""
-        )
-        parts = [{
-            "text": (
-                "These are sample frames from a YouTube video. For EACH frame, judge whether "
-                "it looks like normal, intentional "
-                "video content (any real photo/video footage, with or without text captions) "
-                "versus a broken frame (solid black, solid color, heavy visual glitches/corruption, "
-                "or completely blank). Minor captions overlapping the edge of the frame is fine "
-                "and should NOT count as broken.\n\n"
-                f"{opening_instruction}"
-                "Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:\n"
-                '{"all_frames_look_normal": true or false, "opening_matches": true or false, '
-                '"notes": "brief explanation, '
-                'especially if any frame looks broken"}'
-            )
-        }]
-        for b64 in frames_b64:
-            parts.append({"inline_data": {"mime_type": "image/jpeg", "data": b64}})
-
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL_NAME}:generateContent"
-        body = {"contents": [{"parts": parts}]}
-
-        response = requests.post(url, params={"key": GEMINI_API_KEYS[0]}, json=body, timeout=60)
-        if not response.ok:
-            print(f"[QA Agent] ({format_name}) AI visual check skipped (Gemini error {response.status_code}).")
-            return
-
-        data = response.json()
-        text = data["candidates"][0]["content"]["parts"][0]["text"]
-        clean_text = text.replace("```json", "").replace("```", "").strip()
-        result = json.loads(clean_text)
-
-        if opening_instruction and result.get("opening_matches") is False:
-            issues.append(f"[{format_name}] Visual review found that the opening doesn't match the intended shot.")
-        if not result.get("all_frames_look_normal", True):
-            issues.append(f"[{format_name}] AI visual check flagged a problem: {result.get('notes')}")
-
-    except Exception as e:
-        print(f"[QA Agent] ({format_name}) AI visual check skipped ({type(e).__name__}). "
-              f"Relying on technical checks only.")
+def final_review(path, fmt, record, scenes):
+    subject = record['topic']['source_subject']
+    elapsed = 0
+    times = []
+    for scene in scenes:
+        times.append(elapsed + min(scene['seconds'] * .5, 1.5))
+        elapsed += scene['seconds']
+    for start in range(0, len(times), 6):
+        frames = [frame(path, t) for t in times[start:start+6]]
+        sections = record[fmt + '_script']['sections'][start:start+6]
+        result = review('Review the cropped, captioned frames in order. Reject blank or corrupt footage, '
+                        'a badly cut off subject, wrong animal, misleading action or illegible text. '
+                        'Allow habitat scenes where appropriate. Return JSON {"passed":true} only if all pass. '
+                        + json.dumps([subject, [s['narration'] for s in sections]]), frames)
+        if result.get('passed') is not True:
+            raise ValueError('Cropped visual review failed.')
 
 
 def check_video(format_name, opening_shot=None):
@@ -243,26 +147,41 @@ def check_video(format_name, opening_shot=None):
         check_duration_matches_audio(duration, format_name, issues)
         print(f"[QA Agent] Checking {format_name} video: black-screen ratio...")
         check_black_screen_ratio(path, format_name, duration, issues)
-        print(f"[QA Agent] Checking {format_name} video: AI visual spot-check...")
-        ai_visual_spot_check(path, format_name, duration, issues, opening_shot)
 
     return issues, True
 
 
-def save_report(all_issues, checked_formats, script_record, hashes):
-    os.makedirs(os.path.dirname(QA_DB_PATH), exist_ok=True)
-    record = {
-        "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-        "checked_formats": checked_formats,
-        "passed": len(all_issues) == 0,
-        "issues": all_issues,
-        "script_timestamp": script_record['timestamp'],
-        "video_sha256": hashes,
-    }
+def production_checks(record, fmt, path):
+    voice = read_proof(PROJECT_ROOT, record, fmt, os.path.join(AUDIO_DIR, f'latest_voiceover_{fmt}.mp3'), 'voice')
+    render = read_proof(PROJECT_ROOT, record, fmt, path, 'render')
+    if render['voice_hash'] != voice['sha256'] or not record[fmt + '_script'].get('reviewed'):
+        raise ValueError('Narration or script changed after approval.')
+    final_review(path, fmt, record, render['scenes'])
+    result = subprocess.run(['ffmpeg', '-nostdin', '-v', 'info', '-xerror', '-i', path,
+                             '-af', 'silencedetect=n=-45dB:d=3,volumedetect',
+                             '-vf', 'freezedetect=n=-55dB:d=2', '-f', 'null', '-'],
+                            capture_output=True, text=True, timeout=300, check=True)
+    stats = result.stderr
+    peak = re.search(r'max_volume: ([\d.-]+) dB', stats)
+    if not peak or float(peak[1]) < -32 or 'silence_start:' in stats:
+        raise ValueError('Voice is too quiet or contains a long silence.')
+    for start in re.findall(r'freeze_start: ([\d.]+)', stats):
+        end = 0
+        for scene in render['scenes']:
+            end += scene['seconds']
+            if end > float(start) + .1:
+                if scene['type'] == 'video':
+                    raise ValueError('Frozen video requires review.')
+                break
 
-    history = load_history(QA_DB_PATH)
-    history.append(record)
-    write_json_atomic(QA_DB_PATH, history)
+
+def save_report(all_issues, checked_formats, script_record, hashes):
+    record = dict(timestamp=datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                  checked_formats=checked_formats, passed=not all_issues, issues=all_issues,
+                  script_timestamp=script_record['timestamp'], video_sha256=hashes)
+    if 'run_id' in script_record:
+        record['bindings'] = {fmt: binding(script_record, fmt) for fmt in checked_formats}
+    append_record(QA_DB_PATH, record)
 
 
 def run():
@@ -286,6 +205,11 @@ def run():
             checked_formats.append(format_name)
             path = os.path.join(FINAL_VIDEOS_DIR, f'final_{format_name}.mp4')
             hashes[format_name] = file_sha256(path)
+            if 'run_id' in script_record:
+                try:
+                    production_checks(script_record, format_name, path)
+                except (ValueError, KeyError, OSError, subprocess.SubprocessError) as error:
+                    issues.append(f'[{format_name}] Production QA failed: {error}')
             script_time = datetime.datetime.fromisoformat(script_record['timestamp'])
             if script_time.tzinfo is None:
                 raise ValueError('Script timestamp must include a timezone.')

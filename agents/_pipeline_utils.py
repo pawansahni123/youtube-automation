@@ -12,9 +12,9 @@ import sys
 import time
 import requests
 from dotenv import load_dotenv
-from _content_guard import load_history, write_json_atomic
+from _content_guard import append_record
 
-load_dotenv()
+load_dotenv(os.path.join(os.path.dirname(__file__), '..', '.env'))
 PROJECT_ROOT = os.path.join(os.path.dirname(__file__), '..')
 ERRORS_DB_PATH = os.path.join(PROJECT_ROOT, 'database', 'errors.json')
 GEMINI_MODEL_NAME = 'gemini-flash-latest'
@@ -163,14 +163,23 @@ def _redact(message):
 
 
 def log_error(agent_name, exc):
-    history = load_history(ERRORS_DB_PATH)
-    history.append({'timestamp': datetime.datetime.now(datetime.timezone.utc).isoformat(),
+    append_record(ERRORS_DB_PATH, {'timestamp': datetime.datetime.now(datetime.timezone.utc).isoformat(),
                     'agent': agent_name, 'error_type': type(exc).__name__,
                     'error_message': _redact(exc)})
-    write_json_atomic(ERRORS_DB_PATH, history)
+
 
 
 def safe_run(run_func, agent_name):
+    started = time.monotonic()
+    attempts = []
+    request = requests.sessions.Session.send
+
+    def measured(session, prepared, **options):
+        from urllib.parse import urlsplit
+        attempts.append(urlsplit(prepared.url).hostname)
+        return request(session, prepared, **options)
+
+    requests.sessions.Session.send = measured
     try:
         run_func()
     except Exception as exc:
@@ -181,3 +190,7 @@ def safe_run(run_func, agent_name):
         except Exception as log_error_exception:
             print(f'[{agent_name}] Could not write error log: {_redact(log_error_exception)}')
         sys.exit(1)
+    finally:
+        requests.sessions.Session.send = request
+        from collections import Counter
+        print(f'[{agent_name}] elapsed={time.monotonic()-started:.1f}s, HTTP attempts={dict(Counter(attempts))}')

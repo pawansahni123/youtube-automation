@@ -1,22 +1,7 @@
-"""
-Strategy Agent
---------------
-Purpose: The "brain" that looks at ALL performance history (database/analytics.json,
-database/uploads.json) over time and decides how the channel should adjust:
-  - How to split effort between Short vs Long-form (a focus ratio)
-  - Whether the current niche is working, or it's time to test a new angle
-  - Specific topic-pattern recommendations based on what has actually performed
-
-When enough data + confidence exists, this agent AUTOMATICALLY updates
-NICHE_KEYWORDS in .env so future runs pivot without you manually editing
-anything. Every change is logged to database/strategy_changelog.json so you
-always have a full history and can revert if needed.
-
-Run standalone for testing:
-    python agents/strategy_agent.py
-"""
+"""Advisory strategy based on public examples. Never auto-apply topic changes."""
 
 import os
+from _content_guard import append_record, load_history
 from _pipeline_utils import safe_run, call_json
 import re
 import json
@@ -25,7 +10,7 @@ import datetime
 import requests
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(os.path.join(os.path.dirname(__file__), '..', '.env'))
 
 
 PROJECT_ROOT = os.path.join(os.path.dirname(__file__), "..")
@@ -41,13 +26,7 @@ AUTO_APPLY_CONFIDENCE_LEVELS = {"medium", "high"}
 
 
 def load_json(path, default=None):
-    if not os.path.exists(path):
-        return default if default is not None else []
-    with open(path, "r") as f:
-        try:
-            return json.load(f)
-        except json.JSONDecodeError:
-            return default if default is not None else []
+    return load_history(path)
 
 
 def build_prompt(uploads, latest_analytics, total_video_count):
@@ -90,10 +69,11 @@ Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:
 
 
 def generate_strategy(uploads, analytics_history):
-    latest_analytics = analytics_history[-1] if analytics_history else None
+    latest_analytics = None  # Private metrics never enter provider prompts.
     total_video_count = len(uploads)
 
-    prompt = build_prompt(uploads, latest_analytics, total_video_count)
+    examples = [{k: row.get(k) for k in ("format", "topic", "title")} for row in uploads[-30:]]
+    prompt = build_prompt(examples, latest_analytics, total_video_count)
     return call_json(prompt)
 
 
@@ -125,90 +105,6 @@ def strategy_to_plain_text(strategy, total_video_count):
     return "\n".join(lines)
 
 
-def get_current_niche_keywords():
-    if not os.path.exists(ENV_PATH):
-        return None
-    with open(ENV_PATH, "r", encoding="utf-8") as f:
-        for line in f:
-            if line.strip().startswith("NICHE_KEYWORDS="):
-                return line.strip().split("=", 1)[1]
-    return None
-
-
-def update_niche_keywords_in_env(new_keywords_line):
-    """Rewrite the NICHE_KEYWORDS= line in .env, leaving everything else untouched."""
-    with open(ENV_PATH, "r", encoding="utf-8") as f:
-        lines = f.readlines()
-
-    updated = False
-    for i, line in enumerate(lines):
-        if line.strip().startswith("NICHE_KEYWORDS="):
-            lines[i] = f"NICHE_KEYWORDS={new_keywords_line}\n"
-            updated = True
-            break
-
-    if not updated:
-        lines.append(f"NICHE_KEYWORDS={new_keywords_line}\n")
-
-    with open(ENV_PATH, "w", encoding="utf-8") as f:
-        f.writelines(lines)
-
-
-def log_changelog_entry(entry):
-    history = load_json(CHANGELOG_PATH, [])
-    history.append(entry)
-    with open(CHANGELOG_PATH, "w", encoding="utf-8") as f:
-        json.dump(history, f, indent=2)
-
-
-def maybe_auto_apply_niche_change(strategy, total_video_count):
-    """Automatically updates NICHE_KEYWORDS in .env when the Strategy Agent has
-    enough data and confidence to justify it. Every change is logged so nothing
-    happens silently -- check database/strategy_changelog.json for full history."""
-    niche_status = strategy.get("niche_status")
-    confidence = strategy.get("confidence_level")
-    suggested_keywords = strategy.get("suggested_niche_keywords")
-
-    if niche_status == "keep_current":
-        print("[Strategy Agent] Niche status: keep_current -- no changes applied.")
-        return False
-
-    if total_video_count < NICHE_PIVOT_MIN_VIDEOS:
-        print(f"[Strategy Agent] Only {total_video_count} videos so far (need "
-              f"{NICHE_PIVOT_MIN_VIDEOS}+) -- recommendation saved but NOT auto-applied yet.")
-        return False
-
-    if confidence not in AUTO_APPLY_CONFIDENCE_LEVELS:
-        print(f"[Strategy Agent] Confidence is '{confidence}' -- too low to auto-apply. "
-              f"Recommendation saved for your review instead.")
-        return False
-
-    if not suggested_keywords:
-        print("[Strategy Agent] No concrete keyword suggestion provided -- nothing to apply.")
-        return False
-
-    old_keywords = get_current_niche_keywords()
-    new_keywords_line = ", ".join(suggested_keywords)
-
-    print(f"[Strategy Agent] AUTO-APPLYING niche change:")
-    print(f"  OLD: {old_keywords}")
-    print(f"  NEW: {new_keywords_line}")
-    update_niche_keywords_in_env(new_keywords_line)
-
-    log_changelog_entry({
-        "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-        "action": "niche_keywords_updated",
-        "old_value": old_keywords,
-        "new_value": new_keywords_line,
-        "reasoning": strategy.get("niche_reasoning"),
-        "confidence_level": confidence,
-        "total_video_count": total_video_count,
-    })
-
-    print("[Strategy Agent] .env updated. Change logged to database/strategy_changelog.json.")
-    return True
-
-
 def save_result(strategy, total_video_count):
     os.makedirs(os.path.dirname(STRATEGY_DB_PATH), exist_ok=True)
     os.makedirs(STRATEGY_DIR, exist_ok=True)
@@ -219,10 +115,7 @@ def save_result(strategy, total_video_count):
         "strategy": strategy,
     }
 
-    history = load_json(STRATEGY_DB_PATH, [])
-    history.append(record)
-    with open(STRATEGY_DB_PATH, "w") as f:
-        json.dump(history, f, indent=2)
+    append_record(STRATEGY_DB_PATH, record)
 
     with open(os.path.join(STRATEGY_DIR, "latest_strategy.txt"), "w", encoding="utf-8") as f:
         f.write(strategy_to_plain_text(strategy, total_video_count))

@@ -82,12 +82,21 @@ def build_report(snapshot, goals):
         f"total channel views: {int(stats.get('viewCount', 0)):,}.", '',
         'These are lifetime public counts. They do not establish monthly revenue, audience country, '
         'retention, CTR, eligible watch hours, Shorts engaged views, or YPP approval.', '',
-        '## Performance by title label', '',
+        '## Formats from the upload log', '',
+        'Only matched public video IDs are counted here. Counts are lifetime public views.', '',
+        '| Format | Videos | Median views |', '|---|---:|---:|',
+    ]
+    for fmt in ('short', 'long', 'unknown'):
+        values = [int(v.get('statistics', {}).get('viewCount', 0)) for v in videos
+                  if v.get('pipeline_format', 'unknown') == fmt]
+        typical = statistics.median(values) if values else 'n/a'
+        lines.append(f'| {fmt} | {len(values)} | {typical} |')
+    lines.extend(['', '## Performance by title label', '',
         'The #Shorts label below is a heuristic, not an authoritative YouTube format classification. '
         'Counts are lifetime views per video, not views earned during a common measurement window.', '',
         '| Title label | Videos | Total video views | Median views/video |',
         '|---|---:|---:|---:|',
-    ]
+    ])
     for label, selected in (
         ('Contains #Shorts', [v for v in videos if '#shorts' in v['snippet']['title'].lower()]),
         ('Other titles', [v for v in videos if '#shorts' not in v['snippet']['title'].lower()]),
@@ -143,6 +152,10 @@ def main():
         write_json_atomic(args.snapshot, snapshot)
     else:
         snapshot = json.loads(args.snapshot.read_text(encoding='utf-8'))
+    from _content_guard import load_history
+    indexed = {r['video_id']: r.get('format') for r in load_history(ROOT / 'database/uploads.json')}
+    for video in snapshot['videos']:
+        video['pipeline_format'] = indexed.get(video['id']) or 'unknown'
     report = build_report(snapshot, goals)
     output = ROOT / 'reports' / ('growth_report.md' if args.include_income else 'channel_growth.md')
     output.parent.mkdir(parents=True, exist_ok=True)

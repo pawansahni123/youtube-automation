@@ -1,23 +1,7 @@
-"""
-Analytics Agent
-----------------
-Purpose: Pull real performance data (views, watch time, likes, retention) for
-every video we've uploaded (database/uploads.json) from the YouTube Analytics
-API, then ask Gemini to turn those numbers into plain-English insights and
-concrete recommendations for what topic/format/style to try next.
-
-Uses a SEPARATE OAuth token from the Upload Agent because it needs a
-different, read-only scope (yt-analytics.readonly) rather than the upload
-scope. First run will open a browser once for this new permission.
-
-Saves results to database/analytics.json and a readable summary to
-assets/analytics/latest_insights.txt.
-
-Run standalone for testing:
-    python agents/analytics_agent.py
-"""
+"""Private, local export of video totals. Use channel_analytics.py for cohort comparisons."""
 
 import os
+from _content_guard import append_record
 from _pipeline_utils import safe_run, call_json
 import json
 import time
@@ -29,7 +13,7 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from google.auth.transport.requests import Request
 from googleapiclient.discovery import build
 
-load_dotenv()
+load_dotenv(os.path.join(os.path.dirname(__file__), '..', '.env'))
 
 PROJECT_ROOT = os.path.join(os.path.dirname(__file__), "..")
 CLIENT_SECRETS_FILE = os.path.join(PROJECT_ROOT, "client_secret.json")
@@ -38,8 +22,8 @@ ANALYTICS_TOKEN_FILE = os.path.join(PROJECT_ROOT, "token_analytics.pickle")
 SCOPES = ["https://www.googleapis.com/auth/yt-analytics.readonly"]
 
 UPLOADS_DB_PATH = os.path.join(PROJECT_ROOT, "database", "uploads.json")
-ANALYTICS_DB_PATH = os.path.join(PROJECT_ROOT, "database", "analytics.json")
-ANALYTICS_DIR = os.path.join(PROJECT_ROOT, "assets", "analytics")
+ANALYTICS_DB_PATH = os.path.join(PROJECT_ROOT, "reports", "private", "analytics.json")
+ANALYTICS_DIR = os.path.join(PROJECT_ROOT, "reports", "private", "summaries")
 
 
 def load_uploads():
@@ -103,28 +87,6 @@ def fetch_video_stats(analytics, video_id, upload_timestamp):
     return dict(zip(column_headers, values))
 
 
-def generate_insights(performance_data):
-    prompt = f"""You are a YouTube growth strategist analyzing performance data for a
-faceless automation channel.
-
-Here is the performance data for every video uploaded so far (topic, format, and stats):
-{json.dumps(performance_data, indent=2)}
-
-Note: some videos may have very low or zero views if they are new or still private --
-that's expected and not necessarily a bad sign, just note it as "too early to tell".
-
-Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:
-{{
-  "summary": "2-3 sentence plain-English summary of how things are going so far",
-  "best_performing": "which video/topic is doing best and a guess at why (or 'not enough data yet')",
-  "worst_performing": "which video/topic is doing worst and a guess at why (or 'not enough data yet')",
-  "patterns_noticed": ["short bullet observations about format, topic type, retention, etc."],
-  "recommendations_for_next_topic": ["3-5 concrete, actionable suggestions for what niche_keywords or angle to try next"]
-}}"""
-
-    return call_json(prompt)
-
-
 def insights_to_plain_text(insights, performance_data):
     lines = ["=== PERFORMANCE SUMMARY ===", insights["summary"], ""]
     lines.append(f"Best performing: {insights['best_performing']}")
@@ -154,17 +116,8 @@ def save_result(insights, performance_data):
         "insights": insights,
     }
 
-    history = []
-    if os.path.exists(ANALYTICS_DB_PATH):
-        with open(ANALYTICS_DB_PATH, "r") as f:
-            try:
-                history = json.load(f)
-            except json.JSONDecodeError:
-                history = []
+    append_record(ANALYTICS_DB_PATH, record)
 
-    history.append(record)
-    with open(ANALYTICS_DB_PATH, "w") as f:
-        json.dump(history, f, indent=2)
 
     with open(os.path.join(ANALYTICS_DIR, "latest_insights.txt"), "w", encoding="utf-8") as f:
         f.write(insights_to_plain_text(insights, performance_data))
@@ -190,8 +143,9 @@ def run():
             "stats": stats or {"note": "no data yet (too new, or still private)"},
         })
 
-    print("[Analytics Agent] Asking Gemini to generate insights + recommendations...")
-    insights = generate_insights(performance_data)
+    insights = {"summary": "Private per-video export. Use channel_analytics.py for comparative windows.",
+                "best_performing": "Compare at equal age.", "worst_performing": "Check processed coverage.",
+                "patterns_noticed": [], "recommendations_for_next_topic": []}
 
     save_result(insights, performance_data)
 

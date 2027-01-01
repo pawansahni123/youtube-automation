@@ -14,6 +14,7 @@ Run standalone for testing:
 """
 
 import os
+from _content_guard import append_record, load_history
 from _pipeline_utils import safe_run, call_ai, parse_json_response
 import json
 import time
@@ -23,7 +24,7 @@ from urllib.parse import quote
 import requests
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(os.path.join(os.path.dirname(__file__), '..', '.env'))
 
 TOPICS_DB_PATH = os.path.join(os.path.dirname(__file__), "..", "database", "topics.json")
 RESEARCH_DB_PATH = os.path.join(os.path.dirname(__file__), "..", "database", "research.json")
@@ -53,6 +54,12 @@ def find_reference(topic_info):
     if not subject or "|" in subject:
         raise ValueError("The reference subject must be a single name or two names in parentheses.")
 
+    for previous in reversed(load_history(RESEARCH_DB_PATH)[-40:]):
+        ref = previous.get("research", {}).get("reference", {})
+        if ref.get("evidence") and previous["topic"].get("source_subject") == subject:
+            age = datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(ref["retrieved_at"])
+            if 0 <= age.total_seconds() < 86400:
+                return ref
     titles = [subject]
     aliases = re.fullmatch(r"([^()]+?)\s*\(([^()]+)\)", subject)
     if aliases:
@@ -64,7 +71,7 @@ def find_reference(topic_info):
                 "https://en.wikipedia.org/w/api.php",
                 params={
                     "action": "query", "titles": candidate, "redirects": 1,
-                    "prop": "extracts|pageprops", "explaintext": 1, "format": "json", "formatversion": 2,
+                    "prop": "extracts|pageprops|info", "explaintext": 1, "format": "json", "formatversion": 2,
                 },
                 headers={"User-Agent": "WildFactsDailyTV/1.0 (https://www.youtube.com/@WildFactsDailyTV)"},
                 timeout=12,
@@ -91,7 +98,9 @@ def find_reference(topic_info):
     ), reverse=True)
     evidence = "\n\n".join(paragraphs[:1] + ranked[:6])[:6500] or article[:6500]
     return {"title": title, "url": f"https://en.wikipedia.org/wiki/{quote(title.replace(' ', '_'), safe='')}",
-            "evidence": evidence}
+            "evidence": evidence, "publisher": "Wikipedia contributors",
+            "revision": page.get("lastrevid"), "published_at": None,
+            "retrieved_at": datetime.datetime.now(datetime.timezone.utc).isoformat()}
 
 
 def research_topic(topic_info):
@@ -126,6 +135,7 @@ Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:
 {{
   "core_fact": "one specific visual fact",
   "source_excerpt": "one verbatim supporting sentence from the supplied reference",
+  "claims": [{{"statement":"one supported claim", "quote":"exact supporting sentence from the article"}}],
   "long_plan": {{"angle": "a distinct explanatory question", "footage_queries": ["three specific stock search queries"]}},
   "hook_ideas": ["3 strong opening lines/hooks under 15 words each"],
   "key_facts": [
@@ -136,6 +146,8 @@ Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:
   "cta_suggestion": "a natural call-to-action line for the end of the video"
 }}
 
+Include 3-6 independent observations with direct evidence, or fewer if needed.
+Avoid superlatives, dangerous advice, unverifiable measurements and invented animal motives.
 Keep supporting points tied to the same mechanism. Do not invent statistics or studies."""
 
     def parse_notes(value):
@@ -147,7 +159,19 @@ Keep supporting points tied to the same mechanism. Do not invent statistics or s
             if (not isinstance(fact, str) or not fact.strip() or not isinstance(excerpt, str)
                     or len(excerpt.strip()) < 20 or " ".join(excerpt.split()) not in passage):
                 raise ValueError("Research must quote a supporting sentence from the supplied reference.")
-            notes["reference"] = {"title": reference["title"], "url": reference["url"]}
+            notes["reference"] = reference
+            claims = [{"statement": fact, "quote": excerpt}] + notes.get("claims", [])
+            unique = {}
+            for item in claims:
+                statement = item.get("statement", "").strip()
+                quote_text = " ".join(item.get("quote", "").split())
+                if not statement or len(quote_text) < 20 or quote_text not in passage:
+                    raise ValueError("Unsupported research claim.")
+                if set(re.findall(r"\d+(?:\.\d+)?", statement)) - set(re.findall(r"\d+(?:\.\d+)?", quote_text)):
+                    raise ValueError("Unsupported measurement.")
+                unique.setdefault(quote_text, {"statement": statement, "quote": quote_text,
+                                              "source_url": reference["url"]})
+            notes["claims"] = {f"C{i}": claim for i, claim in enumerate(unique.values(), 1)}
         return notes
 
     return call_ai(prompt, response_parser=parse_notes)
@@ -161,17 +185,8 @@ def save_result(topic_info, research):
         "research": research,
     }
 
-    history = []
-    if os.path.exists(RESEARCH_DB_PATH):
-        with open(RESEARCH_DB_PATH, "r") as f:
-            try:
-                history = json.load(f)
-            except json.JSONDecodeError:
-                history = []
+    append_record(RESEARCH_DB_PATH, record)
 
-    history.append(record)
-    with open(RESEARCH_DB_PATH, "w") as f:
-        json.dump(history, f, indent=2)
 
     return record
 
@@ -181,6 +196,8 @@ def run():
     topic_info = load_latest_topic()
     print(f"[Research Agent] Researching: {topic_info.get('chosen_topic')}")
 
+    if not topic_info.get('run_id') or not topic_info.get('source_subject'):
+        raise ValueError('A fresh wildlife topic is required.')
     research = research_topic(topic_info)
     record = save_result(topic_info, research)
 

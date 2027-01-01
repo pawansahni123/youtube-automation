@@ -18,6 +18,7 @@ from _content_guard import load_history, normalize_title
 ROOT = Path(__file__).resolve().parents[1]
 REPORT_PATH = ROOT / "reports" / "private" / "channel_analytics.json"
 CHANNEL_ID = "UCuTo_47D9JNduAByXvR4utg"
+SIGNALS = []  # Memory only. Numerical performance never enters public history or prompts.
 SHORT_LABEL = re.compile(r"(?<!\w)#shorts\b", re.IGNORECASE)
 REPORT_SHORT_FORMATS = {"short_pipeline_label", "shorts_title_label", "shorts_confirmed_by_analytics"}
 
@@ -53,6 +54,8 @@ def report_titles(path, today):
         if attention is None:
             attention = metrics.get("views", 0)
         examples.append((video["title"], attention, metrics.get("subscribersGained") or 0))
+        SIGNALS.append((video["title"], attention, metrics.get("subscribersGained") or 0,
+                        metrics.get("averageViewPercentage")))
     return rank_titles(examples)
 
 
@@ -73,7 +76,7 @@ def cloud_titles(today):
     }
     try:
         response = analytics.reports().query(
-            **query, metrics="engagedViews,subscribersGained", sort="-engagedViews",
+            **query, metrics="engagedViews,subscribersGained,averageViewPercentage", sort="-engagedViews",
         ).execute()
     except HttpError as error:
         if error.resp.status != 400:
@@ -81,7 +84,7 @@ def cloud_titles(today):
         response = analytics.reports().query(
             **query, metrics="views,subscribersGained", sort="-views",
         ).execute()
-    metrics = {video_id: (attention, gained) for video_id, attention, gained in response.get("rows", [])}
+    metrics = {row[0]: row[1:] for row in response.get('rows', [])}
     if not metrics:
         return []
 
@@ -100,11 +103,14 @@ def cloud_titles(today):
         if (video["snippet"]["channelId"] == CHANNEL_ID
                 and video["status"].get("privacyStatus") == "public"
                 and (video_id in known_shorts or SHORT_LABEL.search(title))):
-            examples.append((title, *metrics[video_id]))
+            attention, gained, *apv = metrics[video_id]
+            examples.append((title, attention, gained))
+            SIGNALS.append((title, attention, gained, apv[0] if apv else None))
     return rank_titles(examples)
 
 
 def load_short_examples():
+    SIGNALS.clear()
     today = dt.datetime.now(dt.timezone.utc).date()
     try:
         titles = report_titles(REPORT_PATH, today)

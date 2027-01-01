@@ -1,28 +1,14 @@
-"""
-Topic Agent
------------
-Purpose: Find currently trending video topics (US audience) for a given niche,
-using real YouTube data (not guesses), then ask Gemini to pick the single best
-topic + suggest an angle for our channel.
-
-How it decides "trending":
-    velocity_score = views / hours_since_published
-This avoids the trap of an old viral video looking "hot" just because it has
-a huge total view count.
-
-DIVERSITY: Also loads the last several chosen topics from topics.json and
-tells Gemini to avoid repeating the same subject/niche category too often,
-so the channel doesn't end up publishing the same type of video every time
-just because it has the highest velocity on a given day.
-
-Run standalone for testing:
-    python agents/topic_agent.py
-"""
+"""Choose original wildlife topics with recent public view deltas and private audience signals."""
 
 import os
+from _content_guard import append_record
 from _pipeline_utils import safe_run, call_ai, parse_json_response
 from _content_guard import load_history, normalize_title
-from _shorts_feedback import load_short_examples
+from _shorts_feedback import load_short_examples, SIGNALS
+from _performance import choose, growth_deltas
+from _content_guard import fingerprint
+from pathlib import Path
+import uuid
 import json
 import time
 import datetime
@@ -30,11 +16,11 @@ import requests
 from dotenv import load_dotenv
 from googleapiclient.discovery import build
 
-load_dotenv()
+load_dotenv(os.path.join(os.path.dirname(__file__), '..', '.env'))
 
 YOUTUBE_API_KEY = os.getenv("YOUTUBE_API_KEY")
 REGION_CODE = os.getenv("REGION_CODE", "US")
-NICHE_KEYWORDS = [k.strip() for k in os.getenv("NICHE_KEYWORDS", "facts").split(",")]
+NICHE_KEYWORDS = ["wildlife animal behavior", "strange animal facts", "animal survival"]
 
 DB_PATH = os.path.join(os.path.dirname(__file__), "..", "database", "topics.json")
 UPLOADS_DB_PATH = os.path.join(os.path.dirname(__file__), "..", "database", "uploads.json")
@@ -60,7 +46,7 @@ def search_recent_videos(youtube, keyword, hours_back=48, max_results=15):
         q=keyword,
         part="id",
         type="video",
-        order="viewCount",
+        order="date" if keyword == NICHE_KEYWORDS[-1] else "viewCount",
         publishedAfter=published_after,
         regionCode=REGION_CODE,
         maxResults=max_results,
@@ -128,7 +114,18 @@ def collect_trending_candidates(top_n=8):
             unique_candidates.append(c)
 
     unique_candidates.sort(key=lambda x: x["velocity_score"], reverse=True)
-    return unique_candidates[:top_n]
+    history = load_history(DB_PATH)
+    if history:
+        prior = [v['video_id'] for v in history[-1]['candidates_considered']
+                 if v['video_id'] not in seen][:12]
+        for video in get_video_stats(youtube, prior):
+            if video['hours_since_published'] <= 48:
+                unique_candidates.append(video)
+    growth_deltas(unique_candidates, history, datetime.datetime.now(datetime.timezone.utc))
+    growing = sorted((row for row in unique_candidates if row['growth_per_hour'] is not None),
+                     key=lambda row: row['growth_per_hour'], reverse=True)[:top_n]
+    fresh = [row for row in unique_candidates if row not in growing]
+    return growing + fresh[:top_n + 6 - len(growing)]
 
 
 def load_recent_chosen_topics():
@@ -153,7 +150,7 @@ def load_recent_chosen_topics():
 def ask_gemini_to_pick_best_topic(candidates, short_examples=()):
     """Send the top trending videos to Gemini and get back one recommended topic + angle."""
     titles_block = "\n".join(
-        f"- \"{c['title']}\" (channel: {c['channel']}, velocity: {c['velocity_score']} views/hr, "
+        f"- \"{c['title']}\" (channel: {c['channel']}, lifetime average: {c['velocity_score']} views/hr, recent delta/hr: {c.get('growth_per_hour')}, "
         f"matched niche keyword: \"{c['matched_keyword']}\")"
         for c in candidates
     )
@@ -168,7 +165,7 @@ def ask_gemini_to_pick_best_topic(candidates, short_examples=()):
     prompt = f"""You are a YouTube content strategist for a faceless channel targeting a US audience,
 covering these niche keywords: {", ".join(NICHE_KEYWORDS)}.
 
-Here are currently trending videos (by views-per-hour velocity, not just total views),
+Public US-region discovery leads, audience geography unconfirmed. A missing delta is unknown,
 each tagged with which niche keyword it matched:
 {titles_block}
 
@@ -182,7 +179,7 @@ An empty list means to work from the available trends and upload history.
 {examples_block}
 
 Task:
-1. Choose one unusual behavior or natural mechanism within the configured
+1. For each option, choose one unusual behavior or natural mechanism within the configured
    niches. Prefer a wildlife action when the audience examples and trends
    support it. Choose a specific action likely to have stock video of the
    action itself, even if a competing trend is faster.
@@ -192,8 +189,13 @@ Task:
 4. Set related_short_title to the exact title of a supplied example only if it
    shows a closely related audience interest. Otherwise use null.
 
-Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:
+Cover only real wildlife, no unrelated entertainment or invented rescues. Pick three distinct
+species from the data. Return ONLY JSON with an "options" list of three objects,
+each in this shape:
 {{
+  "wildlife": true,
+  "pillar": "one of abilities, danger, strange, intelligence, survival",
+  "footage_confidence": 0.7,
   "chosen_topic": "...",
   "suggested_title": "...",
   "unique_angle": "...",
@@ -205,7 +207,17 @@ Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:
 }}"""
 
     def parse_topic(value):
-        chosen = parse_json_response(value)
+        response = parse_json_response(value)
+        chosen = response
+        if candidates:
+            recent = [entry['chosen'] for entry in load_history(DB_PATH)[-8:]]
+            try:
+                chosen, ranking = choose(response.get("options", []), candidates, SIGNALS, recent)
+            except (TypeError, KeyError, AttributeError) as error:
+                raise ValueError('Invalid wildlife proposal.') from error
+            append_record(Path(DB_PATH).parent.parent / 'reports/private/topic_scores.json',
+                          dict(topic=chosen['chosen_topic'], score=ranking,
+                               at=datetime.datetime.now(datetime.timezone.utc).isoformat()))
         required = ("chosen_topic", "suggested_title", "unique_angle", "source_subject")
         if any(not isinstance(chosen.get(key), str) or not chosen[key].strip() for key in required):
             raise ValueError("Topic selection must include a title, angle and reference subject.")
@@ -225,17 +237,8 @@ def save_result(candidates, chosen):
         "chosen": chosen,
     }
 
-    history = []
-    if os.path.exists(DB_PATH):
-        with open(DB_PATH, "r") as f:
-            try:
-                history = json.load(f)
-            except json.JSONDecodeError:
-                history = []
+    append_record(DB_PATH, record)
 
-    history.append(record)
-    with open(DB_PATH, "w") as f:
-        json.dump(history, f, indent=2)
 
     return record
 
@@ -255,6 +258,14 @@ def run():
     if not title or any(normalize_title(r.get('title', '')) == title for r in load_history(UPLOADS_DB_PATH)):
         raise ValueError('Suggested title is empty or already published; select a fresh topic.')
 
+    # Only allow public editorial fields into production history.
+    chosen = {k: chosen.get(k) for k in ('chosen_topic','source_subject','suggested_title',
+              'unique_angle','matched_keyword','format','related_short_title','pillar','reasoning')}
+    chosen['run_id'] = os.getenv('GITHUB_RUN_ID') or uuid.uuid4().hex
+    chosen['topic_id'] = fingerprint([chosen['source_subject'], chosen['unique_angle']])
+    chosen['hook_style'] = ('action then question' if len(load_history(DB_PATH)) % 2 else 'action then statement')
+    chosen['experiment'] = 'opening-v1'
+    chosen['title_examples'] = {'short': short_examples[:3]}
     record = save_result(candidates, chosen)
     print("[Topic Agent] Done. Chosen topic:")
     print(json.dumps(chosen, indent=2))

@@ -1,133 +1,99 @@
-"""
-Voice Agent
------------
-Purpose: Take the latest script (database/scripts.json) and convert the narration
-into an actual voiceover audio file (.mp3) for both the Short and Long-form scripts.
-
-Uses edge-tts (Microsoft Edge's neural text-to-speech) by default -- completely
-free, no API key, no billing, and noticeably more natural-sounding than gTTS.
-
-Upgrade path (optional, even better voice quality/control): set ELEVENLABS_API_KEY
-in .env and this script will automatically use ElevenLabs instead.
-
-Run standalone for testing:
-    python agents/voice_agent.py
-"""
-
-import os
-from _pipeline_utils import safe_run
-import json
-import time
+"""US narration, with provider timing and per-script validation."""
 import asyncio
-import requests
-from dotenv import load_dotenv
+import base64
+import os
+from pathlib import Path
+import re
+import time
+
 import edge_tts
+import requests
 
-load_dotenv()
+from _content_guard import active_formats, latest, save_proof
+from _pipeline_utils import safe_run
+from _media_checks import probe
 
-ELEVENLABS_API_KEY = os.getenv("ELEVENLABS_API_KEY")  # optional upgrade
-ELEVENLABS_VOICE_ID = os.getenv("ELEVENLABS_VOICE_ID", "21m00Tcm4TlvDq8ikWAM")  # default: "Rachel"
-
-# Natural-sounding US English neural voice. Browse more with: edge-tts --list-voices
-EDGE_TTS_VOICE = os.getenv("EDGE_TTS_VOICE", "en-US-GuyNeural")
-
-SCRIPTS_DB_PATH = os.path.join(os.path.dirname(__file__), "..", "database", "scripts.json")
-AUDIO_DIR = os.path.join(os.path.dirname(__file__), "..", "assets", "audio")
-
-
-def load_latest_scripts():
-    if not os.path.exists(SCRIPTS_DB_PATH):
-        raise FileNotFoundError("No scripts.json found. Run script_agent.py first.")
-
-    with open(SCRIPTS_DB_PATH, "r") as f:
-        history = json.load(f)
-
-    if not history:
-        raise ValueError("scripts.json is empty. Run script_agent.py first.")
-
-    return history[-1]  # most recent run
+ROOT = Path(__file__).resolve().parents[1]
+VOICE = os.getenv('EDGE_TTS_VOICE', 'en-US-GuyNeural')
+RATES = {'short': os.getenv('EDGE_TTS_SHORT_RATE', '+5%'),
+         'long': os.getenv('EDGE_TTS_LONG_RATE', '-3%')}
 
 
-def script_to_narration_text(script):
-    """Join every section's narration into one continuous voiceover script."""
-    return " ".join(section["narration"] for section in script["sections"])
+async def edge(text, path, fmt):
+    # Keep the speaker consistent, vary pace and let punctuation control pauses.
+    stream = edge_tts.Communicate(text, VOICE, rate=RATES[fmt], boundary='WordBoundary',
+                                  receive_timeout=120)
+    cues = []
+    with path.open('wb') as output:
+        async for part in stream.stream():
+            if part['type'] == 'audio':
+                output.write(part['data'])
+            elif part['type'] == 'WordBoundary':
+                start = part['offset'] / 1e7
+                cues.append([start, start + part['duration'] / 1e7, part['text']])
+    return cues
 
 
-async def _edge_tts_save(text, output_path, voice):
-    communicate = edge_tts.Communicate(text, voice)
-    await communicate.save(output_path)
-
-
-def generate_audio_edge_tts(text, output_path):
-    asyncio.run(_edge_tts_save(text, output_path, EDGE_TTS_VOICE))
-
-
-def generate_audio_elevenlabs(text, output_path, max_retries=3):
-    url = f"https://api.elevenlabs.io/v1/text-to-speech/{ELEVENLABS_VOICE_ID}"
-    headers = {
-        "xi-api-key": ELEVENLABS_API_KEY,
-        "Content-Type": "application/json",
-    }
-    body = {
-        "text": text,
-        "model_id": "eleven_multilingual_v2",
-        "voice_settings": {"stability": 0.5, "similarity_boost": 0.75},
-    }
-
-    wait_seconds = 10
-    for attempt in range(1, max_retries + 1):
-        response = requests.post(url, headers=headers, json=body, timeout=60)
-        if response.status_code == 429 and attempt < max_retries:
-            print(f"[Voice Agent] ElevenLabs rate limited. Waiting {wait_seconds}s...")
-            time.sleep(wait_seconds)
-            wait_seconds *= 2
+def eleven(text, path, fmt):
+    voice = os.getenv('ELEVENLABS_VOICE_ID', '21m00Tcm4TlvDq8ikWAM')
+    url = f'https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps'
+    body = {'text': text, 'model_id': 'eleven_multilingual_v2',
+            'voice_settings': {'stability': 0.43 if fmt == 'short' else 0.58, 'similarity_boost': 0.75}}
+    for attempt in range(3):
+        response = requests.post(url, headers={'xi-api-key': os.environ['ELEVENLABS_API_KEY']},
+                                 json=body, timeout=(12, 240 if fmt == 'long' else 90))
+        if response.status_code == 429 and attempt < 2:
+            time.sleep(10 * (2 ** attempt))
             continue
-        if not response.ok:
-            print(f"[ElevenLabs Error {response.status_code}]: {response.text}")
-        response.raise_for_status()
-        with open(output_path, "wb") as f:
-            f.write(response.content)
-        return
+        response.raise_for_status()  # An ambiguous paid request is never resubmitted.
+        obj = response.json()
+        path.write_bytes(base64.b64decode(obj['audio_base64'], validate=True))
+        timing = obj['alignment']
+        return [[timing['character_start_times_seconds'][match.start()],
+                 timing['character_end_times_seconds'][match.end() - 1], match.group()]
+                for match in re.finditer(r'\S+', ''.join(timing['characters']))]
 
-    raise RuntimeError("ElevenLabs API failed after all retries.")
 
-
-def generate_voiceover(text, output_path):
-    if ELEVENLABS_API_KEY:
-        print(f"[Voice Agent] Using ElevenLabs for {os.path.basename(output_path)}...")
-        generate_audio_elevenlabs(text, output_path)
-    else:
-        print(f"[Voice Agent] Using free edge-tts ({EDGE_TTS_VOICE}) for {os.path.basename(output_path)}...")
-        generate_audio_edge_tts(text, output_path)
+def validate_timing(duration, cues, words, fmt):
+    low, high = (30, 50) if fmt == 'short' else (300, 480)
+    if not low <= duration <= high or not 95 <= 60 * words / duration <= 215:
+        raise ValueError(f'{fmt} pacing or duration outside target ({duration:.1f}s).')
+    if not cues or cues[0][0] > 1 or abs(duration - cues[-1][1]) > 2:
+        raise ValueError('Narration lacks usable speech boundaries.')
+    last = -1
+    for start, end, word in cues:
+        if not (0 <= start < end <= duration + .5 and start >= last and word.strip()):
+            raise ValueError('Invalid speech timing.')
+        last = start
 
 
 def run():
-    os.makedirs(AUDIO_DIR, exist_ok=True)
+    record = latest(ROOT / 'database/scripts.json')
+    directory = ROOT / 'assets/audio'
+    directory.mkdir(parents=True, exist_ok=True)
+    for fmt in active_formats(record):
+        script = record[fmt + '_script']
+        text = ' '.join(s['narration'].strip() for s in script['sections'])
+        output = directory / f'latest_voiceover_{fmt}.mp3'
+        temporary = output.with_suffix('.partial.mp3')
+        provider = 'elevenlabs' if os.getenv('ELEVENLABS_API_KEY') else 'edge'
+        if provider == 'elevenlabs':
+            cues = eleven(text, temporary, fmt)
+        else:
+            for attempt in range(3):
+                try:
+                    cues = asyncio.run(edge(text, temporary, fmt))
+                    break
+                except (OSError, asyncio.TimeoutError, edge_tts.exceptions.EdgeTTSException):
+                    if attempt == 2:
+                        raise
+                    time.sleep(3 * (attempt + 1))
+        duration = probe(temporary, 'audio')
+        validate_timing(duration, cues, len(text.split()), fmt)
+        temporary.replace(output)
+        save_proof(ROOT, record, fmt, output, 'voice', provider=provider, duration=duration, cues=cues)
+        print(f'{fmt} narration verified: {provider}, {duration:.1f}s')
 
-    print("[Voice Agent] Loading latest scripts...")
-    record = load_latest_scripts()
 
-    short_path = os.path.join(AUDIO_DIR, "latest_voiceover_short.mp3")
-    long_path = os.path.join(AUDIO_DIR, "latest_voiceover_long.mp3")
-
-    if record.get("short_script"):
-        short_text = script_to_narration_text(record["short_script"])
-        generate_voiceover(short_text, short_path)
-    else:
-        print("[Voice Agent] No short_script in latest record -- skipping Short audio.")
-
-    if record.get("long_script"):
-        long_text = script_to_narration_text(record["long_script"])
-        generate_voiceover(long_text, long_path)
-    else:
-        print("[Voice Agent] No long_script in latest record -- skipping Long audio.")
-
-    print("\n[Voice Agent] Done. Audio files saved:")
-    if record.get("short_script"):
-        print(f"  - {short_path}")
-    if record.get("long_script"):
-        print(f"  - {long_path}")
-
-
-if __name__ == "__main__":
-    safe_run(run, "Voice Agent")
+if __name__ == '__main__':
+    safe_run(run, 'Voice Agent')

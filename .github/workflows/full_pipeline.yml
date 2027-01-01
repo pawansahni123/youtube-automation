@@ -21,6 +21,7 @@ concurrency:
 
 jobs:
   run-pipeline:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 60
 
@@ -48,16 +49,15 @@ jobs:
           echo "GEMINI_API_KEY=${{ secrets.GEMINI_API_KEY }}" >> .env
           echo "OPENROUTER_API_KEY=${{ secrets.OPENROUTER_API_KEY }}" >> .env
           echo "PEXELS_API_KEY=${{ secrets.PEXELS_API_KEY }}" >> .env
-          echo "NICHE_KEYWORDS=${{ secrets.NICHE_KEYWORDS }}" >> .env
           echo "REGION_CODE=US" >> .env
           echo "${{ secrets.CLIENT_SECRET_JSON_B64 }}" | base64 -d > client_secret.json
           echo "${{ secrets.TOKEN_PICKLE_B64 }}" | base64 -d > token.pickle
           echo "${{ secrets.TOKEN_ANALYTICS_PICKLE_B64 }}" | base64 -d > token_analytics.pickle
-          echo "NICHE_KEYWORDS=${{ secrets.NICHE_KEYWORDS }}" >> .env
           echo "UPLOAD_PRIVACY_STATUS=${{ secrets.UPLOAD_PRIVACY_STATUS }}" >> .env
 
       - name: Produce the scheduled Short
         run: |
+          python agents/upload_agent.py --preflight
           python agents/topic_agent.py
           python agents/research_agent.py
           python agents/script_agent.py short
@@ -92,6 +92,8 @@ jobs:
           name: full-run-history-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             database/uploads.json
+            database/publish_state.json
+            assets/thumbnails/latest_thumbnail.jpg
             database/topics.json
             database/research.json
             database/scripts.json
@@ -105,7 +107,7 @@ jobs:
         run: |
           git config user.name "YouTube Automation Bot"
           git config user.email "actions@github.com"
-          for file in database/{uploads,topics,research,scripts,media,seo,qa_reports}.json; do
+          for file in database/{uploads,publish_state,topics,research,scripts,media,seo,qa_reports}.json; do
             if [ -f "$file" ]; then git add -f -- "$file"; fi
           done
           git diff --staged --quiet || git commit -m "Log new upload [skip ci]"
