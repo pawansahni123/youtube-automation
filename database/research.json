@@ -5131,5 +5131,80 @@
         "retrieved_at": "2027-01-01T13:57:48.076009+00:00"
       }
     }
+  },
+  {
+    "timestamp": "2027-01-01T14:24:09.502455+00:00",
+    "topic": {
+      "chosen_topic": "Common chimpanzee stripping a stem and using it to fish for termites",
+      "source_subject": "Common chimpanzee",
+      "suggested_title": "Chimpanzees Fish for Termites with Stripped Sticks \u2013 Tool Use in the Wild #Shorts",
+      "unique_angle": "Show the chimp stripping leaves from a stem, inserting it into a termite mound, and pulling out insects, emphasizing learned tool preparation rather than accidental behavior.",
+      "matched_keyword": "strange animal facts",
+      "format": "short",
+      "related_short_title": null,
+      "pillar": "intelligence",
+      "reasoning": "Chimpanzee content surfaced under strange animal facts in the discovery data, and tool-assisted termite fishing is a documented, observable wild behavior rather than staged entertainment. Ample stock footage exists of chimps preparing and using stick tools, and this angle avoids repeating the channel\u2019s existing animal-mechanic topics.",
+      "run_id": "53149641286",
+      "topic_id": "88b18f4f6ba79c0f22637260a0fd80db6c201855a72d0f655ed360b43ac51b68",
+      "hook_style": "action then statement",
+      "experiment": "opening-v1",
+      "title_examples": {
+        "short": [
+          "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed #Shorts",
+          "Secretarybird Stomps Cobras in 15 Milliseconds - Five Times Its Body Weight! #Shorts",
+          "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts"
+        ]
+      }
+    },
+    "research": {
+      "core_fact": "A chimpanzee strips leaves from a stem and inserts it into a termite mound to extract termites.",
+      "source_excerpt": "In 1960, a chimpanzee from the Kasakela chimpanzee community was the first nonhuman animal reported making a tool, by modifying a twig to use as an instrument for extracting termites from their mound.",
+      "claims": {
+        "C1": {
+          "statement": "A chimpanzee strips leaves from a stem and inserts it into a termite mound to extract termites.",
+          "quote": "In 1960, a chimpanzee from the Kasakela chimpanzee community was the first nonhuman animal reported making a tool, by modifying a twig to use as an instrument for extracting termites from their mound.",
+          "source_url": "https://en.wikipedia.org/wiki/Chimpanzee"
+        }
+      },
+      "long_plan": null,
+      "hook_ideas": [
+        "Watch a chimp turn a stick into a termite fishing rod.",
+        "This chimpanzee strips a stem to fish for dinner.",
+        "See a wild chimp make a tool before your eyes."
+      ],
+      "key_facts": [
+        {
+          "fact": "Chimpanzees strip leaves from stems to create tools for termite fishing.",
+          "why_it_matters": "It shows deliberate tool preparation rather than accidental behavior."
+        },
+        {
+          "fact": "This termite-fishing tool use was first reported in 1960 in Tanzania.",
+          "why_it_matters": "It was one of the earliest observations of a nonhuman animal making a tool."
+        }
+      ],
+      "supporting_points": [
+        "The chimpanzee removes leaves from the stem to make a straight probe.",
+        "It inserts the stripped stem into an opening in the termite mound.",
+        "Termites climb onto the stem and are pulled out to be eaten.",
+        "Some chimpanzee groups extract termites by hand instead of using sticks.",
+        "Similar stick techniques are used to fish for ants.",
+        "Chimpanzees may select specific plants to make more flexible tools."
+      ],
+      "suggested_structure": [
+        "Hook: chimp stripping stem",
+        "Payoff: pulling termites from mound",
+        "Explanation: deliberate tool preparation observed in wild"
+      ],
+      "cta_suggestion": "Subscribe for more wild animal behavior shorts.",
+      "reference": {
+        "title": "Chimpanzee",
+        "url": "https://en.wikipedia.org/wiki/Chimpanzee",
+        "evidence": "The chimpanzee (; Pan troglodytes), commonly abbreviated to chimp, is a medium-sized great ape species found in the forests and savannas of equatorial Africa. It has four confirmed subspecies and a fifth proposed one. The chimpanzee shares the genus Pan with the bonobo. Evidence from fossils and DNA sequencing shows that the two species are humans' closest living relatives. The chimpanzee is bigger and more robust than the bonobo. It is covered in coarse black hair but has a bare face, fingers, toes, palms of the hands, and soles of the feet.\n\nIn 1960, a chimpanzee from the Kasakela chimpanzee community was the first nonhuman animal reported making a tool, by modifying a twig to use as an instrument for extracting termites from their mound. Chimpanzees living in Tanzania were found to deliberately choose plants that provide materials that produce more flexible tools for termite fishing. At Ta\u00ef, chimpanzees simply use their hands to extract termites. When foraging for honey, chimpanzees use longer sticks when extracting honey from the hives of dangerous African honeybees, as opposed to those of stingless bees. Chimpanzees also fish for ants using the same tactic. West African chimpanzees crack open hard nuts with stones or branches. Some pre-planning in the gathering of these tools is apparent, as they are not found together or where the nuts are collected. Both nut cracking and ant dipping are difficult to learn. Chimpanzees also use leaves as sponges or spoons to drink water.\n\nThe chimpanzee primarily eats fruit, but also consumes leaves, seeds, blossoms, stems, pith, bark, and resin. A study in Budongo Forest, Uganda found that chimpanzees concentrate the majority of their feeding time (64.5%) on fruits (84.6% of which being ripe), particularly those from two species of Ficus, Maesopsis eminii, and Celtis gomphophylla. In addition, 19% of feeding time was spent on arboreal leaves, mostly Broussonetia papyrifera and Celtis mildbraedii. The consumption of woody material such as bark appears to have a supplemental or medicinal function rather than just being an alternative food source during scarcity. In savanna habitats, chimpanzees have adapted to eating seeds and unripe fruits. The chimpanzee also eats non-plant material like honey, soil, clay, insects, birds and their eggs, and small to medium-sized mammals, including other primates. Insect species consumed include the weaver ant species Oecophylla longinoda,  termites of the genus Macrotermes, and honey bees.\n\nChimpanzees primarily eat fruit, but will also consume other plant material, as well as insects and will even hunt monkeys. The species lives in groups which can number over 200 members, although individuals travel and forage in much smaller groups during the day. They live in a strict male-dominated hierarchy, where disputes are generally settled without the need for violence. They will sometimes attack other groups for control of resources and mates. Nearly all chimpanzee populations have been recorded using tools, modifying sticks, rocks, grass and leaves and using them for hunting and acquiring honey, termites, ants, nuts and water. Gestation in the species lasts eight months. The infant is weaned at about three years old but usually maintains a close relationship with its mother for several years more. Chimpanzees communicate with a variety of vocalisations, facial expressions, gestures and body postures.\n\nChimpanzees and bonobos are estimated to have split from the human lineage 7\u201310 mya, and from each other close to 2 mya. A 2016 genetic study suggests ancient gene flow (introgression) between 200,000 and 550,000 years ago from the bonobo into the ancestors of central and eastern chimpanzees. Paleoanthropologist Gerhard Roth has noted that after the separation of the chimpanzee-bonobo line from the human-neanderthal line that the rates of growth of brain volume compared to body weight has been markedly different for these two lines, showing much sharper rate of growth for the human line rather than the chimpanzee-bonobo line.\n\nLess than half the parasite and microbial species that infest chimpanzees also infest humans, however, humans show much more overlap with omnivorous, savanna-dwelling baboons. The chimpanzee is host to the louse species Pediculus schaeffi, a close relative of P. humanus, which lives in human head and body hair. By contrast, the human pubic louse Pthirus pubis is closely related to Pthirus gorillae, which infests gorillas. The mite species Sarcoptes scabiei may infest chimpanzees and cause mange. A 2023 study of chimpanzees in Kibale identified seven species of ticks as parasites, the most numerous being the species Haemaphysalis parmata. A 2017 study of gastrointestinal parasites of wild chimpanzees in degraded forest in Uganda found nine species of protozoa, five nematodes, one cestode, and one trematode. The most prevalent species was the protozoan Troglodytella abrassarti. The bacteria species Streptococcus pneumoniae and S. pyogenes cause respiratory diseases in chimpanzees, which are recorded to be the most common cause of disease related deaths in the Kasekela community. A study found that chimpanzee nests contain fewer skin bacteria and external parasites, but higher microbial diversity from the surrounding environment, compared to human beds.\n\nChimpanzees beat their hands and feet against the trunks of large trees, an act that is known as \"drumming\". They also do this when traveling, displaying, begging and when they see individuals from other communities. The most common vocalisation in chimpanzee adults is the \"pant-hoot\", which can be made in numerous contexts including meetings, feedings and travelling. Pant-hoots are made of four parts, starting with soft \"hoos\", the introduction; that gets louder and louder, the build-up; and climax into screams and sometimes barks; these die down back to soft \"hoos\" during the letdown phase as the call ends. Grunting is made in situations like feeding and greeting. Submissive individuals make \"pant-grunts\" towards their superiors. Whimpering is made by young chimpanzees as a form of begging or when lost from the group. Chimpanzees use distance calls to draw attention to danger, food sources, or other community members needing aid. \"Barks\" come in two forms: \"short barks\" which are made during hunts and \"tonal barks\" which are a reaction to large snakes.",
+        "publisher": "Wikipedia contributors",
+        "revision": 1392638578,
+        "published_at": null,
+        "retrieved_at": "2027-01-01T14:23:35.827443+00:00"
+      }
+    }
   }
 ]
