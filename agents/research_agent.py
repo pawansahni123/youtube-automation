@@ -103,9 +103,53 @@ def find_reference(topic_info):
             "retrieved_at": datetime.datetime.now(datetime.timezone.utc).isoformat()}
 
 
+def research_long(topic, reference):
+    """Use sentence IDs so the model cannot fabricate citations or silently shorten quotes."""
+    if not reference:
+        raise ValueError('Standalone Long requires an article.')
+    sentences = re.split(r'(?<=[.!?])\s+(?=[A-Z])|\n+', reference['evidence'])
+    evidence = {f'S{i}': s.strip() for i, s in enumerate(sentences, 1)
+                if 45 <= len(s.strip()) <= 550 and s.strip().endswith(('.', '!', '?'))}
+    if len(evidence) < 3:
+        raise ValueError('Insufficient source material for a standalone Long.')
+    prompt = """Plan one original, connected US wildlife documentary of 5-8 minutes.
+Select 6-12 distinct supporting sentence IDs in story order. At least three must directly
+support the central mystery. Use only supplied evidence. No invented numbers or motives.
+Give three distinct stock searches for the first three shots. Each names the animal and
+a visible action. Give the discovery sequence, surprising midpoint and final explanation.
+Return JSON only with this shape:
+{"angle":"one focused question","ids":["S1","S3","S4"],
+"footage_queries":["query one","query two","query three"],"hook_ideas":["..."],
+"outline":["opening","discovery","midpoint","resolution"],"ending":"viewer question"}
+""" + json.dumps({'topic': topic['chosen_topic'], 'subject': topic['source_subject'],
+                   'angle': topic['unique_angle'], 'sentences': evidence})
+
+    def parse(text):
+        plan = parse_json_response(text)
+        ids = plan.get('ids')
+        queries = plan.get('footage_queries')
+        if (not isinstance(ids, list) or not all(isinstance(i, str) and i in evidence for i in ids)
+                or len({evidence[i] for i in ids}) < 3):
+            raise ValueError('Long requires at least three distinct source sentences.')
+        if (not isinstance(queries, list) or len(queries) != 3
+                or not all(isinstance(q, str) and q.strip() for q in queries)
+                or len({q.strip().lower() for q in queries}) != 3
+                or not isinstance(plan.get('angle'), str) or not plan['angle'].strip()):
+            raise ValueError('Long needs a question and three distinct shots.')
+        claims = {f'C{i}': dict(statement=evidence[key], quote=evidence[key], source_url=reference['url'])
+                  for i, key in enumerate(dict.fromkeys(ids), 1)}
+        return dict(reference=reference, claims=claims, core_fact=claims['C1']['statement'],
+                    source_excerpt=claims['C1']['quote'], hook_ideas=plan.get('hook_ideas', []),
+                    suggested_structure=plan.get('outline', []), cta_suggestion=plan.get('ending'),
+                    long_plan=dict(angle=plan['angle'], footage_queries=queries))
+    return call_ai(prompt, response_parser=parse)
+
+
 def research_topic(topic_info):
     """Ask Gemini to produce structured research notes for the chosen topic."""
     reference = find_reference(topic_info)
+    if topic_info.get('format') == 'long':
+        return research_long(topic_info, reference)
     source_instruction = (
         "Use this public reference as factual evidence. Choose one observable core_fact directly "
         "supported by it and copy one complete supporting sentence verbatim into source_excerpt. "

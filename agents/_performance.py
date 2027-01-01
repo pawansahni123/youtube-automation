@@ -28,8 +28,8 @@ def score_topic(topic, candidates, signals):
     def match(title):
         return bool(subject & set(normalize_title(title).split()))
     peers = [x for x in candidates if match(x['title'])]
-    speeds = [x['growth_per_hour'] for x in peers if x['growth_per_hour'] is not None]
-    pool = [x['growth_per_hour'] for x in candidates if x['growth_per_hour'] is not None]
+    speeds = [x['growth_per_hour'] for x in peers if x.get('growth_per_hour') is not None]
+    pool = [x['growth_per_hour'] for x in candidates if x.get('growth_per_hour') is not None]
     related = [row for row in signals if row[1] and match(row[0])]
     retention = [row[3] for row in related if row[3] is not None]
     def percentile(value, values):

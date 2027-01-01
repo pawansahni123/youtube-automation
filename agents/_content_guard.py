@@ -146,6 +146,8 @@ def short_title(title):
 
 def active_formats(script_record):
     formats = [fmt for fmt in ('short', 'long') if script_record.get(fmt + '_script')]
+    if os.getenv('WILDFACTS_FORMAT') == 'long' and formats != ['long']:
+        raise ValueError('Only Long requires exactly one Long and no Short.')
     if not formats:
         raise ValueError('Latest script has no active formats.')
     return formats

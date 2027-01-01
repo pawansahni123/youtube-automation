@@ -1,0 +1,113 @@
+name: Only Long
+
+on:
+  workflow_dispatch:
+
+env:
+  WILDFACTS_FORMAT: long
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-publishing
+  cancel-in-progress: false
+
+jobs:
+  long-video:
+    name: Produce one standalone wildlife Long
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore secrets and credentials
+        run: |
+          echo "YOUTUBE_API_KEY=${{ secrets.YOUTUBE_API_KEY }}" >> .env
+          echo "GEMINI_API_KEY=${{ secrets.GEMINI_API_KEY }}" >> .env
+          echo "OPENROUTER_API_KEY=${{ secrets.OPENROUTER_API_KEY }}" >> .env
+          echo "PEXELS_API_KEY=${{ secrets.PEXELS_API_KEY }}" >> .env
+          echo "REGION_CODE=US" >> .env
+          echo "${{ secrets.CLIENT_SECRET_JSON_B64 }}" | base64 -d > client_secret.json
+          echo "${{ secrets.TOKEN_PICKLE_B64 }}" | base64 -d > token.pickle
+          echo "${{ secrets.TOKEN_ANALYTICS_PICKLE_B64 }}" | base64 -d > token_analytics.pickle
+          echo "UPLOAD_PRIVACY_STATUS=${{ secrets.UPLOAD_PRIVACY_STATUS }}" >> .env
+
+      - name: Check for prior upload attempts
+        run: python agents/upload_agent.py --preflight
+
+      - name: Choose a standalone wildlife question
+        run: python agents/topic_agent.py
+
+      - name: Collect evidence for a Long story
+        run: python agents/research_agent.py
+
+      - name: Write only the Long script
+        run: python agents/script_agent.py long
+
+      - name: Narrate and validate 5-8 minutes
+        run: python agents/voice_agent.py
+
+      - name: Verify landscape footage and credits
+        run: python agents/media_agent.py
+
+      - name: Render 1920x1080 with synced captions
+        run: python agents/editor_agent.py
+
+      - name: Check the Long video
+        run: python agents/qa_agent.py
+
+      - name: Create Long thumbnail
+        run: python agents/thumbnail_agent.py
+
+      - name: Generate Long metadata
+        run: python agents/seo_agent.py
+
+      - name: Upload the verified Long only
+        run: python agents/upload_agent.py
+
+      - name: Preserve run history for recovery
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: long-run-history-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            database/uploads.json
+            database/publish_state.json
+            assets/thumbnails/latest_thumbnail.jpg
+            database/topics.json
+            database/research.json
+            database/scripts.json
+            database/media.json
+            database/seo.json
+            database/qa_reports.json
+          retention-days: 30
+
+      - name: Save run history back to repo
+        if: always()
+        run: |
+          git config user.name "YouTube Automation Bot"
+          git config user.email "actions@github.com"
+          for file in database/{uploads,publish_state,topics,research,scripts,media,seo,qa_reports}.json; do
+            if [ -f "$file" ]; then git add -f -- "$file"; fi
+          done
+          git diff --staged --quiet || git commit -m "Record standalone Long run [skip ci]"
+          git pull --rebase --autostash origin "${{ github.ref_name }}"
+          git push

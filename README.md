@@ -5,6 +5,15 @@ The two publishing workflows share a concurrency group. Monday's first slot can 
 Long if there is a related public Short, an independent story and three distinct candidate
 clips. A manual run of a publishing workflow can also upload. Use the regression checks for testing.
 
+## Only Long
+
+Use **Actions > Only Long > Run workflow** on main to produce one 5-8 minute landscape
+video. This manual workflow has no cron schedule. It chooses a standalone wildlife question,
+builds a fresh evidence map, and passes only a Long script through narration, media,
+rendering, QA, thumbnail, SEO and upload. No prior Short or Monday slot is required.
+It shares the publishing queue, upload privacy setting and retry ledger with other jobs.
+A manual run can publish to YouTube. Use the offline regression suite for testing.
+
 ## Local verification
 
 Install Python 3.12, FFmpeg with libass, FFprobe and the packages in requirements.txt.

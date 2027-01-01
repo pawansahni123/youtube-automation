@@ -75,6 +75,8 @@ def build_prompt(topic_info, research, script_type):
                 "searches in order for the first three scenes. Include a 2-5 word thumbnail_phrase."
             )
 
+    example_id = 'C2' if 'C2' in research.get('claims', {}) else 'C1'
+    second_label = 'Payoff' if script_type == 'short' else 'Mystery'
     return f"""You are a professional YouTube scriptwriter for a faceless channel (US audience).
 
 Topic: {topic_info.get("chosen_topic")}
@@ -109,11 +111,12 @@ Respond ONLY in valid JSON, no markdown, no preamble, in this exact shape:
   "thumbnail_phrase": "2-5 specific, true words under 32 characters",
   "sections": [
     {{"label": "Hook", "claim_ids":["C1"], "narration": "...", "visual_suggestion": "short note on what to show on screen"}},
-    {{"label": "Fact 1", "claim_ids":["C2"], "narration": "...", "visual_suggestion": "..."}}
+    {{"label": "{second_label}", "claim_ids":["{example_id}"], "narration": "...", "visual_suggestion": "..."}}
   ]
 }}
 
-Use one section object per beat. For the Short the first two labels must be Hook and Payoff."""
+Use one object per beat. Paraphrase the facts in your own words. Never read out citations.
+Use only IDs from the verified claim map. An ID can support more than one beat."""
 
 
 def validate_script(script, research, fmt):
@@ -265,12 +268,22 @@ def run():
     if format_mode not in ("both", "short", "long", "long-if-ready"):
         raise ValueError("Unknown format. No scripts created.")
 
+    standalone = os.getenv('WILDFACTS_FORMAT') == 'long'
+    if standalone and format_mode != 'long':
+        raise ValueError('Only Long requires explicit long mode.')
     print("[Script Agent] Loading latest research...")
     record = load_latest_research()
     topic_info = record["topic"]
     research = record["research"]
 
     required_footage = []
+    if standalone:
+        if (topic_info.get('format') != 'long' or not topic_info.get('run_id')
+                or (os.getenv('GITHUB_RUN_ID') and os.environ['GITHUB_RUN_ID'] != topic_info['run_id'])):
+            raise ValueError('Standalone Long requires fresh research from this run.')
+        required_footage = (research.get('long_plan') or {}).get('footage_queries') or []
+        if len(required_footage) != 3 or len(research.get('claims', {})) < 3:
+            raise ValueError('Long needs three supporting claims and three planned shots.')
     if format_mode == "long-if-ready":
         required_footage = long_plan_queries(topic_info, research)
         if not required_footage:

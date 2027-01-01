@@ -206,6 +206,13 @@ each in this shape:
   "reasoning": "..."
 }}"""
 
+    long_only = os.getenv('WILDFACTS_FORMAT') == 'long'
+    if long_only:
+        prompt += """
+Standalone Long assignment. Return format long and related_short_title null in every option.
+Choose a question that can sustain a 5-8 minute documentary. Prefer common, well-documented
+animals with abundant landscape footage showing a range of behaviours. Build an explanatory
+arc across at least three discoveries. No prior Short or related video is needed."""
     def parse_topic(value):
         response = parse_json_response(value)
         chosen = response
@@ -221,7 +228,7 @@ each in this shape:
         required = ("chosen_topic", "suggested_title", "unique_angle", "source_subject")
         if any(not isinstance(chosen.get(key), str) or not chosen[key].strip() for key in required):
             raise ValueError("Topic selection must include a title, angle and reference subject.")
-        chosen["format"] = "short"
+        chosen["format"] = "long" if long_only else "short"
         if chosen.get("related_short_title") not in short_examples:
             chosen["related_short_title"] = None
         return chosen
@@ -252,7 +259,8 @@ def run():
 
     print(f"[Topic Agent] Found {len(candidates)} candidates. Asking Gemini to choose the best one "
           f"(with diversity in mind)...")
-    short_examples = load_short_examples()
+    long_only = os.getenv('WILDFACTS_FORMAT') == 'long'
+    short_examples = [] if long_only else load_short_examples()
     chosen = ask_gemini_to_pick_best_topic(candidates, short_examples)
     title = normalize_title(chosen.get('suggested_title', ''))
     if not title or any(normalize_title(r.get('title', '')) == title for r in load_history(UPLOADS_DB_PATH)):
@@ -263,9 +271,13 @@ def run():
               'unique_angle','matched_keyword','format','related_short_title','pillar','reasoning')}
     chosen['run_id'] = os.getenv('GITHUB_RUN_ID') or uuid.uuid4().hex
     chosen['topic_id'] = fingerprint([chosen['source_subject'], chosen['unique_angle']])
-    chosen['hook_style'] = ('action then question' if len(load_history(DB_PATH)) % 2 else 'action then statement')
-    chosen['experiment'] = 'opening-v1'
-    chosen['title_examples'] = {'short': short_examples[:3]}
+    if long_only:
+        chosen['hook_style'] = 'central mystery'
+        chosen['related_short_title'] = None
+    else:
+        chosen['hook_style'] = ('action then question' if len(load_history(DB_PATH)) % 2 else 'action then statement')
+        chosen['experiment'] = 'opening-v1'
+        chosen['title_examples'] = {'short': short_examples[:3]}
     record = save_result(candidates, chosen)
     print("[Topic Agent] Done. Chosen topic:")
     print(json.dumps(chosen, indent=2))
