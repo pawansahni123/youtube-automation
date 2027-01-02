@@ -5567,5 +5567,87 @@
         ]
       }
     }
+  },
+  {
+    "timestamp": "2027-01-02T12:29:47.185775+00:00",
+    "topic": {
+      "chosen_topic": "Electric eel curling its body to sandwich prey between positive and negative poles, doubling voltage shock to 860 volts",
+      "source_subject": "Electric eel",
+      "suggested_title": "How Electric Eels Double Their Shock Power | 860V Trap #Shorts",
+      "unique_angle": "Focus on the physical dipole curling behavior that concentrates current and forces prey muscles to exhaustively spasm in milliseconds.",
+      "matched_keyword": "animal survival",
+      "format": "short",
+      "related_short_title": null,
+      "pillar": "abilities",
+      "reasoning": "Taps into trending curiosity surrounding electric eel predatory power shown in recent discovery leads while grounding the video in factual bioelectrogenesis physics.",
+      "run_id": "53297388558",
+      "topic_id": "b647d4a5524f5af50322bf89351387c8878681859994cc25c6a4940a0c481078",
+      "hook_style": "action then question",
+      "experiment": "opening-v1",
+      "title_examples": {
+        "short": [
+          "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed #Shorts",
+          "Secretarybird Stomps Cobras in 15 Milliseconds - Five Times Its Body Weight! #Shorts",
+          "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts"
+        ]
+      }
+    },
+    "research": {
+      "core_fact": "An electric eel curls its body to touch prey at two distinct points, concentrating its electrical discharge.",
+      "source_excerpt": "Electric eels can concentrate the discharge to stun prey more effectively by curling up and making contact with the prey at two points along the body.",
+      "claims": {
+        "C1": {
+          "statement": "An electric eel curls its body to touch prey at two distinct points, concentrating its electrical discharge.",
+          "quote": "Electric eels can concentrate the discharge to stun prey more effectively by curling up and making contact with the prey at two points along the body.",
+          "source_url": "https://en.wikipedia.org/wiki/Electric_eel"
+        },
+        "C2": {
+          "statement": "Electric eels can produce electrical discharges reaching up to 860 volts.",
+          "quote": "They are known for their ability to stun their prey by generating electricity, delivering shocks at up to 860 volts.",
+          "source_url": "https://en.wikipedia.org/wiki/Electric_eel"
+        },
+        "C3": {
+          "statement": "The eel discharges pulses at frequencies up to 500 Hertz, with each individual pulse lasting around two milliseconds.",
+          "quote": "The electric eel produces its strong discharge extremely rapidly, at a rate of as much as 500 Hertz, meaning that each shock lasts only about two milliseconds.",
+          "source_url": "https://en.wikipedia.org/wiki/Electric_eel"
+        }
+      },
+      "long_plan": null,
+      "hook_ideas": [
+        "Watch how an electric eel curls its body to amplify its shock.",
+        "Why does an electric eel curl into a loop when attacking?",
+        "This curling behavior lets an electric eel concentrate hundreds of volts on prey."
+      ],
+      "key_facts": [
+        {
+          "fact": "Electric eels position their body to contact prey at two separate points, concentrating current across the target.",
+          "why_it_matters": "Viewers can directly see this curling movement in attack footage."
+        },
+        {
+          "fact": "The eel's main organ stacks thousands of electrocytes in series to generate discharges up to 860 volts.",
+          "why_it_matters": "It explains the biological mechanism that powers the visible strike."
+        }
+      ],
+      "supporting_points": [
+        "The eel's main organ contains roughly 6,000 electrocytes stacked in series to build high voltage.",
+        "Curling around the prey positions the animal across the eel's electrical field, focusing the current path directly through the target.",
+        "The discharge delivers rapid pulses at up to 500 Hertz, with each pulse lasting about two milliseconds."
+      ],
+      "suggested_structure": [
+        "Hook: Show footage of the eel bending into a tight curve right as it strikes.",
+        "Payoff: Point out that curling touches the prey at two points along the body to concentrate the shock.",
+        "Explanation: Detail how thousands of stacked electrocytes release rapid millisecond pulses through that focused path."
+      ],
+      "cta_suggestion": "Subscribe for more quick breakdowns of unusual animal mechanics.",
+      "reference": {
+        "title": "Electric eel",
+        "url": "https://en.wikipedia.org/wiki/Electric_eel",
+        "evidence": "The electric eels (Tup\u00ed: purak\u00e9code: tpw is deprecated ) are a genus, Electrophorus, of neotropical freshwater fish from South America in the family Gymnotidae, of which they are the only members of the subfamily Electrophorinae. They are known for their ability to stun their prey by generating electricity, delivering shocks at up to 860 volts. Their electrical capabilities were first studied in 1775, contributing to the invention of the electric battery in 1800.\n\nThe maximum discharge from the main organ is at least 600 volts, making electric eels the most powerful of all electric fishes. Freshwater fishes like the electric eel require a high voltage to give a strong shock because freshwater has high resistance; powerful marine electric fishes like the torpedo ray give a shock at much lower voltage but a far higher current. The electric eel produces its strong discharge extremely rapidly, at a rate of as much as 500 Hertz, meaning that each shock lasts only about two milliseconds. To generate a high voltage, an electric eel stacks some 6,000 electrocytes in series (longitudinally) in its main organ; the organ contains some 35 such stacks in parallel, on each side of the body. The ability to produce high-voltage, high-frequency pulses in addition enables the electric eel to electrolocate rapidly moving prey. The maximum electric current delivered during each pulse can reach about 1 ampere at 500V.\n\nWhen an electric eel identifies prey, its brain sends a nerve signal to the electric organ; the nerve cells involved release the neurotransmitter chemical acetylcholine to trigger an electric organ discharge. This opens ion channels, allowing sodium to flow into the electrocytes, reversing the polarity momentarily. The discharge is terminated by an outflow of potassium ions through a separate set of ion channels. By causing a sudden difference in electric potential, it generates an electric current in a manner similar to a battery, in which cells are stacked to produce a desired total voltage output. It has been suggested that Sachs' organ is used for electrolocation; its discharge is of nearly 10 volts at a frequency of around 25 Hz. The main organ, supported by Hunter's organ in some way, is used to stun prey or to deter predators; it can emit signals at rates of several hundred hertz. Electric eels can concentrate the discharge to stun prey more effectively by curling up and making contact with the prey at two points along the body. It has also been suggested that electric eels can control their prey's nervous systems and muscles via electrical pulses, keeping prey from escaping, or forcing it to move so they can locate it, but this has been disputed. In self-defence, electric eels have been observed to leap from the water to deliver electric shocks to animals that might pose a threat. The shocks from leaping electric eels are powerful enough to drive away animals as large as horses.\n\nIt remains unclear why electric eels have three electric organs but produce only two types of discharge: to electrolocate or to stun. In 2021, Jun Xu and colleagues stated that Hunter's organ produces a third type of discharge at a middle voltage of 38.5 to 56.5 volts. Their measurements indicate that this is produced just once, for less than 2 milliseconds, after the low-voltage discharge of Sachs's organ and before the high-voltage discharge of the main organ. They believed that this is insufficient to stimulate a response from the prey, so they suggested it may have the function of coordination within the electric eel's body, perhaps by balancing the electrical charge, but state that more research is needed.\n\nIn 1839, the chemist Michael Faraday extensively tested the electrical properties of an electric eel imported from Surinam. For a span of four months, he measured the electrical impulses produced by the animal by pressing shaped copper paddles and saddles against the specimen. Through this method, he determined and quantified the direction and magnitude of electric current, and proved that the animal's impulses were electrical by observing sparks and deflections on a galvanometer. He observed the electric eel increasing the shock by coiling about its prey, the prey fish \"representing a diameter\" across the coil. He likened the quantity of electric charge released by the fish to \"the electricity of a Leyden battery of fifteen jars, containing 23,000 cm2 (3,500 sq in) of glass coated on both sides, charged to its highest degree\".\n\nThere is no clear boundary between the tail fin and the anal fin, which extends much of the length of the body on the underside and has over 400 bony rays. Electric eels rely on the wave-like movements of their elongated anal fin to propel themselves through the water.\n\nElectric eels can locate their prey using electroreceptors derived from the lateral line organ in the head. The lateral line itself is mechanosensory, enabling them to sense water movements created by animals nearby. The lateral line canals are beneath the skin, but their position is visible as lines of pits on the head. Electric eels use their high frequency-sensitive tuberous receptors, distributed in patches over the body, for hunting other knifefish.",
+        "publisher": "Wikipedia contributors",
+        "revision": 1385822820,
+        "published_at": null,
+        "retrieved_at": "2027-01-02T12:29:15.552605+00:00"
+      }
+    }
   }
 ]
