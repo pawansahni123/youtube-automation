@@ -5397,5 +5397,88 @@
         "retrieved_at": "2027-01-01T21:25:19.193322+00:00"
       }
     }
+  },
+  {
+    "timestamp": "2027-01-02T09:44:46.251903+00:00",
+    "topic": {
+      "chosen_topic": "Chevrotain (Mouse Deer) \u2014 primitive ruminant with elongated canine fangs used for territorial slashing and a unique escape behavior of diving into water and walking on the riverbed to evade predators.",
+      "source_subject": "Chevrotain",
+      "suggested_title": "This Tiny Deer Has Vampire Fangs And Walks Underwater #Shorts",
+      "unique_angle": "Contrast the 'cute mouse deer' appearance with terrifying fangs and a survival mechanism \u2014 submerging completely to walk on the bottom \u2014 that defies typical ungulate behavior, framing it as a 'living fossil' glitch in the mammal matrix.",
+      "matched_keyword": "strange animal facts",
+      "format": "short",
+      "related_short_title": null,
+      "pillar": "strange",
+      "reasoning": "The discovery lead 'Mouse Deer Funny Facts In Tamil' shows exceptional velocity (12.5k recent delta/hr) for 'strange animal facts', yet the species is absent from the 30+ recently published topics. The fanged, water-walking traits deliver high visual novelty and 'unbelievable fact' retention hooks ideal for Shorts.",
+      "run_id": "53278630373",
+      "topic_id": "9529c0a16e18cb3f2946bf9a5a2f750e8d114be155c17eb82bad013bab3e72a8",
+      "hook_style": "action then question",
+      "experiment": "opening-v1",
+      "title_examples": {
+        "short": [
+          "Ostrich's Lethal Kick Can Kill a Lion \u2013 Speed & Power Revealed #Shorts",
+          "Secretarybird Stomps Cobras in 15 Milliseconds - Five Times Its Body Weight! #Shorts",
+          "Why This Lizard Runs on Two Legs Like a Dinosaur #Shorts"
+        ]
+      }
+    },
+    "research": {
+      "core_fact": "Chevrotains evade predators by remaining fully submerged underwater for extended periods.",
+      "source_excerpt": "Some of the species show a remarkable affinity with water, often remaining submerged for prolonged periods to evade predators or other unwelcome intrusions.",
+      "claims": {
+        "C1": {
+          "statement": "Chevrotains evade predators by remaining fully submerged underwater for extended periods.",
+          "quote": "Some of the species show a remarkable affinity with water, often remaining submerged for prolonged periods to evade predators or other unwelcome intrusions.",
+          "source_url": "https://en.wikipedia.org/wiki/Chevrotain"
+        },
+        "C2": {
+          "statement": "Male chevrotains possess elongated canine teeth used for fighting.",
+          "quote": "All species in the family lack antlers and horns, but both sexes have elongated canine teeth. These are especially prominent in males, where they project out on either side of the lower jaw, and are used in fights.",
+          "source_url": "https://en.wikipedia.org/wiki/Chevrotain"
+        },
+        "C3": {
+          "statement": "Chevrotains are the smallest hoofed mammals in the world.",
+          "quote": "Chevrotains are the smallest hoofed mammals in the world.",
+          "source_url": "https://en.wikipedia.org/wiki/Chevrotain"
+        }
+      },
+      "long_plan": null,
+      "hook_ideas": [
+        "This deer has fangs and hides underwater.",
+        "Meet the mouse deer that thinks it's a hippo.",
+        "Tiny deer, vampire teeth, underwater escape artist."
+      ],
+      "key_facts": [
+        {
+          "fact": "Chevrotains can stay submerged for prolonged periods to avoid predators.",
+          "why_it_matters": "Defies typical ungulate behavior; looks like a deer but survives like a semi-aquatic mammal."
+        },
+        {
+          "fact": "Males slash with long, protruding canine teeth during territorial fights.",
+          "why_it_matters": "Replaces antlers with fangs \u2014 a primitive trait lost in modern deer."
+        }
+      ],
+      "supporting_points": [
+        "They lack antlers and horns entirely, unlike true deer.",
+        "Their pig-like traits include four toes per foot and sharp premolars.",
+        "The water chevrotain (African species) is the most aquatic of the group.",
+        "This behavior supports hypotheses linking early whales to deer-like ancestors."
+      ],
+      "suggested_structure": [
+        "Hook: Show chevrotain underwater with fangs visible",
+        "Payoff: Reveal it's a deer that dives and fights with teeth",
+        "Explanation: Primitive traits \u2014 fangs for fighting, water for escape"
+      ],
+      "cta_suggestion": "Subscribe for more nature glitches that break the rules.",
+      "reference": {
+        "title": "Chevrotain",
+        "url": "https://en.wikipedia.org/wiki/Chevrotain",
+        "evidence": "Chevrotains, or mouse-deer, are small, even-toed ungulates that make up the family Tragulidae, and are the only living members of the infraorder Tragulina. The 10 extant species are placed in three genera, but several species also are known only from fossils. The extant species are found in forests in South and Southeast Asia; a single species, the water chevrotain, is found in the rainforests of Central and West Africa. In November 2019, conservation scientists announced that they had photographed silver-backed chevrotains (Tragulus versicolor) in a Vietnamese forest for the first time since the last confirmed sightings in 1990.\n\nThey are solitary, or live in loose groupings or pairs, and feed almost exclusively on plant material. Chevrotains are the smallest hoofed mammals in the world. The Asian species weigh between 1\u20134 kg (2\u20139 lb), while the African chevrotain is considerably larger, at 7\u201316 kg (15\u201335 lb). With an average length of 45 cm (18 in) and an average height of 30 cm (12 in), the Java mouse-deer is the smallest surviving ungulate (hoofed) mammal, as well as the smallest artiodactyl (even-toed ungulate). Despite their common name of \"mouse-deer\", they are not closely related to true deer, hence the orthographic distinction by means of the hyphen.\n\nSome of the species show a remarkable affinity with water, often remaining submerged for prolonged periods to evade predators or other unwelcome intrusions. This has also lent support to the idea that whales evolved from water-loving creatures that looked like small deer.\n\nThe single African species is consistently known as \"chevrotain\". The names \"chevrotain\" and \"mouse-deer\" have been used interchangeably among the Asian species, though recent authorities typically have preferred chevrotain for the species in the genus Moschiola and mouse-deer for the species in the genus Tragulus. Consequently, all species with pale-spotted or -striped upper parts are known as \"chevrotain\" and without are known as \"mouse-deer\".\n\nIn other respects, however, they have primitive features, closer to nonruminants such as pigs. All species in the family lack antlers and horns, but both sexes have elongated canine teeth. These are especially prominent in males, where they project out on either side of the lower jaw, and are used in fights. Their legs are short and thin, which leave them lacking in agility, but also helps to maintain a smaller profile to aid in running through the dense foliage of their environments. Other pig-like features include the presence of four toes on each foot, the absence of facial scent glands, premolars with sharp crowns, and the form of their sexual behaviour and copulation.\n\nThe Telugu name for the Indian spotted chevrotain is jarini pandi, which literally means \"a deer and a pig\". The Tamil term is \u0b9a\u0bb0\u0bc1\u0b95\u0bc1 \u0bae\u0bbe\u0ba9\u0bcd sarukum\u0101\u1e49 \"leaf-pile deer\". The Sinhala name meeminna roughly translates to \"mouse-like deer\". This was used in the scientific name of the Sri Lankan spotted chevrotain, M. meminna.\n\nAccording to the Malay Annals, King Parameswara, seeking a place to found a new city, came to a place where he saw a mouse-deer (kancil in Malay) kicking his hunting dog into the river. He thought this boded well, remarking, \"This place is excellent. Even the mouse deer is formidable. It is best that we establish a kingdom here\". This became the Malacca Sultanate and Malacca its capital. In memory of this founding legend, the coat of arms of Malacca depicts two mouse-deer.",
+        "publisher": "Wikipedia contributors",
+        "revision": 1381775262,
+        "published_at": null,
+        "retrieved_at": "2027-01-02T09:39:42.143357+00:00"
+      }
+    }
   }
 ]
