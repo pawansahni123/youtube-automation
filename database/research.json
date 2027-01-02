@@ -5480,5 +5480,92 @@
         "retrieved_at": "2027-01-02T09:39:42.143357+00:00"
       }
     }
+  },
+  {
+    "timestamp": "2027-01-02T09:58:13.610103+00:00",
+    "topic": {
+      "chosen_topic": "Ostrich lethal kick",
+      "source_subject": "Ostrich",
+      "suggested_title": "Ostrich's 70 km/h Kick: How the World's Fastest Bird Can Kill a Lion",
+      "unique_angle": "Explore the powerful leg muscles, speed, and evolutionary pressure that drive the ostrich's deadly kick, showing how it can incapacitate a lion and the biomechanics behind such force.",
+      "matched_keyword": "wildlife animal behavior",
+      "format": "long",
+      "related_short_title": null,
+      "pillar": "danger",
+      "reasoning": "Recent titles and analytics show strong audience interest in ostrich kick videos, confirming demand for a detailed look at this dangerous behavior.",
+      "run_id": "53280876302",
+      "topic_id": "4dfb5277388d5673e6a40576c084bf489c7980d3a97b1e85cf1fa10c747e0ef1",
+      "hook_style": "central mystery"
+    },
+    "research": {
+      "reference": {
+        "title": "Ostrich",
+        "url": "https://en.wikipedia.org/wiki/Ostrich",
+        "evidence": "Ostriches are large flightless birds. Two living species are recognised: the common ostrich, native to large parts of Sub-Saharan Africa, and the Somali ostrich, native to the Horn of Africa.\n\nThe earliest fossils of the genus Struthio are from the early Miocene ~21 million years ago in Namibia in Africa; as such, it is proposed that genus is of African origin. By the middle to late Miocene (5\u201313 mya) they had spread to and become widespread across Eurasia. While the relationship of the African fossil species is comparatively straightforward, many Asian species of ostrich have been described from fragmentary remains, and their interrelationships and how they relate to the African ostriches are confusing. In India, Mongolia and China, ostriches are known to have become extinct only around, or even after, the end of the last ice age; images of ostriches have been found in prehistoric Chinese pottery and petroglyphs.\n\nThey are the heaviest and largest living birds, with adult common ostriches weighing anywhere between 63.5\u2013145 kg (140\u2013320 lb), and laying the largest eggs of any living land animal. With the ability to run at 70 km/h (43 mph), they are the fastest birds on land. They are farmed worldwide, with significant industries in the Philippines and in Namibia. South Africa produces about 70% of global ostrich products, with the industry largely centered around the town of Oudtshoorn. Ostrich leather is a lucrative commodity, and the large feathers are used as plumes for the decoration of ceremonial headgear. Ancient Egyptians created royal fans with the feathers. Ostrich eggs and meat have been used by humans for millennia. Ostrich oil is another product that is made using ostrich fat.\n\nToday, ostriches are only found naturally in the wild in Africa, where they occur in a range of open arid and semi-arid habitats such as savannas and the Sahel, both north and south of the equatorial forest zone. The Somali ostrich occurs in the Horn of Africa, having evolved isolated from the common ostrich by the geographic barrier of the East African Rift. In some areas, the common ostrich's Masai subspecies occurs alongside the Somali ostrich, but they are kept from interbreeding by behavioural and ecological differences. The Arabian ostriches in Asia Minor and Arabia were hunted to extinction by the middle of the twentieth century; in Israel, attempts to introduce North African ostriches to fill their ecological role have failed. Escaped common ostriches in Australia have established feral populations.\n\nIn 2008, S. linxiaensis was transferred to the genus Orientornis. Three additional species, S. pannonicus, S. dmanisensis, and S. transcaucasicus, were transferred to the genus Pachystruthio in 2019. Several additional fossil forms are ichnotaxa (that is, classified according to the organism's trace fossils such as footprints rather than its body) and their association with those described from distinctive bones is contentious and in need of revision pending more good material.\n\nOstriches belong to the genus Struthio in the order Struthioniformes, part of the infra-class Palaeognathae, a diverse group of flightless and weakly-flying birds also known as ratites that includes the cassowaries, emus, rheas, kiwi, tinamous, and the extinct elephant birds and moa.\n\nThe common ostrich was historically native to the Arabian Peninsula. Further, ostriches were present across Asia as far east as China and Mongolia during the Late Pleistocene and possibly into the Holocene.",
+        "publisher": "Wikipedia contributors",
+        "revision": 1393629840,
+        "published_at": null,
+        "retrieved_at": "2027-01-02T09:57:41.370353+00:00"
+      },
+      "claims": {
+        "C1": {
+          "statement": "The earliest fossils of the genus Struthio are from the early Miocene ~21 million years ago in Namibia in Africa; as such, it is proposed that genus is of African origin.",
+          "quote": "The earliest fossils of the genus Struthio are from the early Miocene ~21 million years ago in Namibia in Africa; as such, it is proposed that genus is of African origin.",
+          "source_url": "https://en.wikipedia.org/wiki/Ostrich"
+        },
+        "C2": {
+          "statement": "By the middle to late Miocene (5\u201313 mya) they had spread to and become widespread across Eurasia.",
+          "quote": "By the middle to late Miocene (5\u201313 mya) they had spread to and become widespread across Eurasia.",
+          "source_url": "https://en.wikipedia.org/wiki/Ostrich"
+        },
+        "C3": {
+          "statement": "Further, ostriches were present across Asia as far east as China and Mongolia during the Late Pleistocene and possibly into the Holocene.",
+          "quote": "Further, ostriches were present across Asia as far east as China and Mongolia during the Late Pleistocene and possibly into the Holocene.",
+          "source_url": "https://en.wikipedia.org/wiki/Ostrich"
+        },
+        "C4": {
+          "statement": "In India, Mongolia and China, ostriches are known to have become extinct only around, or even after, the end of the last ice age; images of ostriches have been found in prehistoric Chinese pottery and petroglyphs.",
+          "quote": "In India, Mongolia and China, ostriches are known to have become extinct only around, or even after, the end of the last ice age; images of ostriches have been found in prehistoric Chinese pottery and petroglyphs.",
+          "source_url": "https://en.wikipedia.org/wiki/Ostrich"
+        },
+        "C5": {
+          "statement": "The Arabian ostriches in Asia Minor and Arabia were hunted to extinction by the middle of the twentieth century; in Israel, attempts to introduce North African ostriches to fill their ecological role have failed.",
+          "quote": "The Arabian ostriches in Asia Minor and Arabia were hunted to extinction by the middle of the twentieth century; in Israel, attempts to introduce North African ostriches to fill their ecological role have failed.",
+          "source_url": "https://en.wikipedia.org/wiki/Ostrich"
+        },
+        "C6": {
+          "statement": "Today, ostriches are only found naturally in the wild in Africa, where they occur in a range of open arid and semi-arid habitats such as savannas and the Sahel, both north and south of the equatorial forest zone.",
+          "quote": "Today, ostriches are only found naturally in the wild in Africa, where they occur in a range of open arid and semi-arid habitats such as savannas and the Sahel, both north and south of the equatorial forest zone.",
+          "source_url": "https://en.wikipedia.org/wiki/Ostrich"
+        },
+        "C7": {
+          "statement": "Escaped common ostriches in Australia have established feral populations.",
+          "quote": "Escaped common ostriches in Australia have established feral populations.",
+          "source_url": "https://en.wikipedia.org/wiki/Ostrich"
+        }
+      },
+      "core_fact": "The earliest fossils of the genus Struthio are from the early Miocene ~21 million years ago in Namibia in Africa; as such, it is proposed that genus is of African origin.",
+      "source_excerpt": "The earliest fossils of the genus Struthio are from the early Miocene ~21 million years ago in Namibia in Africa; as such, it is proposed that genus is of African origin.",
+      "hook_ideas": [
+        "Ostrich fossils trace a path from Namibia across Eurasia, yet today the bird survives wild only in Africa.",
+        "Ancient Chinese pottery and petroglyphs prove ostriches lived alongside humans in Asia\u2014until they vanished.",
+        "A modern attempt to return ostriches to the Arabian Peninsula ended in failure."
+      ],
+      "suggested_structure": [
+        "Introduce the ostrich as Africa's giant bird, then reveal fossils and records proving it once ranged across Europe and Asia.",
+        "Present archaeological and fossil evidence that ostriches persisted in India, China, Mongolia, and Arabia well into the human era.",
+        "Reveal the Arabian ostrich was hunted to extinction by the middle of the twentieth century and a reintroduction effort in Israel failed.",
+        "Conclude that Africa is the only remaining wild homeland, while escaped ostriches survive elsewhere only as feral populations, such as in Australia."
+      ],
+      "cta_suggestion": "Why is Africa the only continent where ostriches still live wild?",
+      "long_plan": {
+        "angle": "Why are ostriches found in the wild only in Africa today when they once lived across Europe and Asia?",
+        "footage_queries": [
+          "ostrich running across open savanna",
+          "ostrich sitting on nest in dry grass",
+          "ostrich flock walking through arid scrubland"
+        ]
+      }
+    }
   }
 ]
